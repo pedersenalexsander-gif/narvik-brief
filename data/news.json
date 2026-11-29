@@ -1,6 +1,6 @@
 {
-  "updatedAt": "29.11.2026 kl. 02:33",
-  "updatedISO": "2026-11-29T02:33:00.630783+01:00",
+  "updatedAt": "29.11.2026 kl. 10:29",
+  "updatedISO": "2026-11-29T10:29:32.407146+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,48 +22,69 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/srsLIOLDNUiMG9mVOC1wzwTx1kby16iRl_n7-0nfy13Q.jpg",
       "localImage": "assets/news/df14d9cc8efa0e.jpg",
-      "score": 15
+      "score": 14
     },
     {
-      "id": "5041aeeba02ee8",
+      "id": "3a0db3e7c854e2",
       "category": "Norge",
-      "published": "28.11. 22:02",
-      "publishedISO": "2026-11-28T22:02:21+01:00",
-      "title": "Sør-Vest politidistrikt får flere henvendelser om Foxtrot og unge kriminelle",
-      "summary": "Kriminelle nettverk lokker sårbare tenåringer med raske penger og status. – Når du først er involvert, er det vanskelig å komme seg ut, advarer politiet etter flere alvorlige rettssaker. Vi får henvendelser om dette fra både skoler og andre som arbeider tett på ungdom, sier Siri Torbjørnsen, avsnittsleder forebyggende i Sør-Vest politidistrikt i Stavanger. Sør-Vest politidistrikt har opprettet en egen vurderingsgruppe som kontaktes dersom politiet får informasjon som kan indikere at ungdom er involvert i VaaS-oppdrag.",
+      "published": "29.11. 08:39",
+      "publishedISO": "2026-11-29T08:39:23+01:00",
+      "title": "Stengt for togtrafikk mellom Oslo S og Lillestrøm på Gardermobanen",
+      "summary": "Like før klokken ti var feilen rettet, og togene går igjen mellom Oslo S og Lillestrøm. – Du må fortsatt regne med forsinkelser og innstillinger, står det i meldingen fra Bane Nor. Tidligere søndag morgen var togtilbudet redusert. – Noen av togene vil fortsatt kjøre mellom Oslo S og Lillestrøm, men får ny kjørerute, skriver Vy i en trafikkmelding. Reisende må regne med forsinkelser og at noen tog kan bli innstilt. – Det er enkelte tog som da går fortsatt mellom Oslo og Lillestrøm, men da via Hovedbanen, sier Korslund og fortsetter: – Men tilbudet er jo ikke sånn som det normalt pleier å være når vi har full drift både på Gardermobanen gjennom Romeriksporten og Hovedbanen.",
       "keyPoints": [
-        "Vi får henvendelser om dette fra både skoler og andre som arbeider tett på ungdom, sier Siri Torbjørnsen, avsnittsleder forebyggende i Sør-Vest politidistrikt i Stavanger.",
-        "Sør-Vest politidistrikt har opprettet en egen vurderingsgruppe som kontaktes dersom politiet får informasjon som kan indikere at ungdom er involvert i VaaS-oppdrag.",
-        "Kriminelle nettverk lokker sårbare tenåringer med raske penger og status. – Når du først er involvert, er det vanskelig å komme seg ut, advarer politiet etter flere alvorlige rettssaker.",
-        "Politiet har lagt om måten de jobber på i kjølvannet av flere alvorlige saker hvor ungdom blir rekruttert av kriminelle nettverk."
+        "Reisende må regne med forsinkelser og at noen tog kan bli innstilt. – Det er enkelte tog som da går fortsatt mellom Oslo og Lillestrøm, men da via Hovedbanen, sier Korslund og fortsetter: – Men tilbudet er jo ikke sånn som det normalt pleier å være når vi har full drift både på Gardermobanen gjennom Romeriksporten og Hovedbanen.",
+        "Like før klokken ti var feilen rettet, og togene går igjen mellom Oslo S og Lillestrøm. – Du må fortsatt regne med forsinkelser og innstillinger, står det i meldingen fra Bane Nor.",
+        "Tidligere søndag morgen var togtilbudet redusert. – Noen av togene vil fortsatt kjøre mellom Oslo S og Lillestrøm, men får ny kjørerute, skriver Vy i en trafikkmelding.",
+        "Flere tog mellom Oslo S og Lillestrøm ble hindret av signalfeil ved Romeriksporten, men er nå åpnet igjen."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/rogaland/sor-vest-politidistrikt-far-flere-henvendelser-om-foxtrot-og-unge-kriminelle-1.18073473",
+      "url": "https://www.nrk.no/stor-oslo/stengt-for-togtrafikk-mellom-oslo-s-og-lillestrom-pa-gardermobanen-1.18090370",
       "source": "nrk.no",
-      "image": "https://gfx.nrk.no/50uKzB8Guhtby9WnH9HLogdJj2u15X7pqPssXXTSjRRg.jpg",
-      "localImage": "assets/news/5041aeeba02ee8.jpg",
+      "image": "https://gfx.nrk.no/yyeJCeOi6KRoy6CZysvYtgqN8X4FC05OanqjYMqvVBsA.jpg",
+      "localImage": "assets/news/3a0db3e7c854e2.jpg",
       "score": 13
     },
     {
-      "id": "dd7c1a18dad932",
+      "id": "7d2e306a00363f",
       "category": "Verden",
-      "published": "28.11. 17:53",
-      "publishedISO": "2026-11-28T17:53:20+01:00",
-      "title": "Myanmar: Dozens killed in military strikes on wedding venue and school",
-      "summary": "Et bryllupssted i Myanmars sørlige Shan-stat ble rammet av streikene Luftangrep fra Myanmars militære har drept dusinvis av mennesker over hele den sørøstasiatiske nasjonen, inkludert på et bryllupssted og en skole. Torsdag ble minst 20 sivile drept, inkludert elever, unge munker og lærere, da et luftangrep traff en skole i landsbyen In Yon, i Magway-regionen i sentrum av Myanmar, hvor motstandsstyrker er aktive, ifølge Myanmars eksilstyrte nasjonale enhetsregjering (NUG). Myanmars militær tok over landet ved et kupp i 2021. Militære luftangrep har skjedd nesten daglig over hele landet siden et kupp i 2021 styrtet den valgte sivile regjeringen ledet av tidligere leder Aung San Suu Kyi, noe som resulterte i en langvarig borgerkrig.",
+      "published": "29.11. 03:28",
+      "publishedISO": "2026-11-29T03:28:05+01:00",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "summary": "Google har stoppet det belgiske myndigheter kalte den \"ulovlige konstruksjonen\" av et datasenter for kunstig intelligens (AI). Det er et økende tilbakeslag mot byggingen av datasentrene i hjertet av AI-boomen over bekymringer om mengden energi de bruker. Stort, støyende og kommer til en by nær deg – hvorfor tilbakeslaget fra datasenteret vokser. Hvilken rolle spilte datasentre i det amerikanske midtveisvalget?",
       "keyPoints": [
-        "Et bryllupssted i Myanmars sørlige Shan-stat ble rammet av streikene Luftangrep fra Myanmars militære har drept dusinvis av mennesker over hele den sørøstasiatiske nasjonen, inkludert på et bryllupssted og en skole.",
-        "On Thursday at least 20 civilians were killed, including students, young monks and teachers, when an air strike hit a school at In Yon village, in central Myanmar's Magway region where resistance forces are active, according to Myanmar's exiled National Unity Government (NUG).",
-        "Myanmars militær tok over landet ved et kupp i 2021. Militære luftangrep har skjedd nesten daglig over hele landet siden et kupp i 2021 styrtet den valgte sivile regjeringen ledet av tidligere leder Aung San Suu Kyi, noe som resulterte i en langvarig borgerkrig.",
-        "A 2017 military crackdown killed thousands and forced more than 700,000 to flee, but Myanmar denied committing genocide - saying its forces had responded to attacks by armed groups."
+        "Google har stoppet det belgiske myndigheter kalte den \"ulovlige konstruksjonen\" av et datasenter for kunstig intelligens (AI).",
+        "Det er et økende tilbakeslag mot byggingen av datasentrene i hjertet av AI-boomen over bekymringer om mengden energi de bruker.",
+        "Stort, støyende og kommer til en by nær deg – hvorfor tilbakeslaget fra datasenteret vokser. Hvilken rolle spilte datasentre i det amerikanske midtveisvalget?",
+        "I denne sammenhengen kan ikke byggingen av energislukende datasentre forbli under radaren,\" la han til."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
-      "localImage": "assets/news/dd7c1a18dad932.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+      "localImage": "assets/news/7d2e306a00363f.jpg",
+      "score": 12
+    },
+    {
+      "id": "a80f89537e0eac",
+      "category": "USA",
+      "published": "29.11. 03:00",
+      "publishedISO": "2026-11-29T03:00:28+01:00",
+      "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake",
+      "summary": "Se: Flasker med alkohol knuste i LA-butikken under jordskjelv og etterskjelv Boccato's Groceries i Hermosa Beach, California, tapte på lørdag rundt $45 000 (£34 000) med vin under det en butikkansatt kalte \"en-to slag\" av et jordskjelv og etterskjelv. Hundrevis av flasker ble knust på butikkgulvet da et jordskjelv med styrke 5,0 rammet Los Angeles-området, en hendelse fanget i en video som pisket rundt sosiale medier. Butikker og husholdninger omtrent 48 km sørvest for Los Angeles sentrum plukket opp bitene etter å ha ristet etter et jordskjelv utenfor kysten av Manhattan Beach, California, lørdag morgen lokal tid, ifølge United States Geological Survey (USGS).",
+      "keyPoints": [
+        "Se: Flasker med alkohol knuste i LA-butikken under jordskjelv og etterskjelv Boccato's Groceries i Hermosa Beach, California, tapte på lørdag rundt $45 000 (£34 000) med vin under det en butikkansatt kalte \"en-to slag\" av et jordskjelv og etterskjelv.",
+        "Hundrevis av flasker ble knust på butikkgulvet da et jordskjelv med styrke 5,0 rammet Los Angeles-området, en hendelse fanget i en video som pisket rundt sosiale medier.",
+        "Butikker og husholdninger omtrent 48 km sørvest for Los Angeles sentrum plukket opp bitene etter å ha ristet etter et jordskjelv utenfor kysten av Manhattan Beach, California, lørdag morgen lokal tid, ifølge United States Geological Survey (USGS).",
+        "Herron sa at han ikke kan huske et jordskjelv som dette siden Northridge-jordskjelvet i 1994 - et jordskjelv med styrke 6,7 som drepte 57 mennesker og ødela veier og bygninger."
+      ],
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/36e1/live/d4c8fb90-eb92-11f1-a094-5fdc692f3e33.jpg",
+      "localImage": "assets/news/a80f89537e0eac.jpg",
       "score": 12
     },
     {
@@ -85,7 +106,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/987eef4d-235f-36f4-81b2-84b6432e8b9d?fit=crop&h=675&upscale=true&w=1200&s=231796c4abe014142c5b9b8760ec77dc8cb5e787",
       "localImage": "assets/news/e530b9ccf90cb7.jpg",
-      "score": 20
+      "score": 18
     },
     {
       "id": "2321c451ba8aa1",
@@ -106,27 +127,6 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/1eef8c58-8026-3904-97ac-c4430eb8fc3e?fit=crop&h=675&upscale=true&w=1200&s=9bb24e021ac8e883c8ef79f413a90cf6edefbf11",
       "localImage": "assets/news/2321c451ba8aa1.jpg",
-      "score": 16
-    },
-    {
-      "id": "0f3132747ae170",
-      "category": "Økonomi",
-      "published": "28.11. 11:58",
-      "publishedISO": "2026-11-28T11:58:55+01:00",
-      "title": "USA: Største bankkollaps på to år",
-      "summary": "Ved utgangen av september satt United Fidelity på verdier for over 5,9 milliarder dollar – eller nesten 58 milliarder norske kroner. Det gjør kollapsen til den største av sitt slag i USA på flere år, siden Republic Bank gikk over ende i april 2024, ifølge CNN og Reuters. Nå overtar en annen amerikansk bank, First Citizens, alle utlånene og mesteparten av innskuddene og eiendelene – og gjenåpner 22 filialer under eget navn i løpet av helgen.",
-      "keyPoints": [
-        "Det gjør kollapsen til den største av sitt slag i USA på flere år, siden Republic Bank gikk over ende i april 2024, ifølge CNN og Reuters.",
-        "Ved utgangen av september satt United Fidelity på verdier for over 5,9 milliarder dollar – eller nesten 58 milliarder norske kroner.",
-        "Nå overtar en annen amerikansk bank, First Citizens, alle utlånene og mesteparten av innskuddene og eiendelene – og gjenåpner 22 filialer under eget navn i løpet av helgen.",
-        "Banksikringsfondet FDIC opplyser at kundene får beholde pengene sine, og anslår at konkursen vil koste fondet over 1,8 milliarder dollar."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/VxqRel/usa-stoerste-bankkollaps-paa-to-aar",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/782a6455-80f8-37bc-a024-036e385d008d?fit=crop&h=675&upscale=true&w=1200&s=eea547c5d499caeadf3347b198a5efae204c76b3",
-      "localImage": "assets/news/0f3132747ae170.jpg",
       "score": 15
     },
     {
@@ -148,70 +148,70 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/e1f93a88-4dff-3966-bc84-70f9a6ef296c?fit=crop&h=675&upscale=true&w=1200&s=d64c4cd29c0f1f26a14f14b85126df6ce0d79acb",
       "localImage": "assets/news/3a9bd8e0069a90.jpg",
-      "score": 15
+      "score": 14
     },
     {
-      "id": "b495abef314cc1",
-      "category": "Norge",
-      "published": "27.11. 09:51",
-      "publishedISO": "2026-11-27T09:51:28+01:00",
-      "title": "Mann tok seg inn i boligen til Høiby – nå er saken henlagt",
-      "summary": "Politiet har etterforsket saken der en mann tok seg inn til Marius Borg Høiby på Skaugum og har besluttet å henlegge saken etter bevisets stilling. I tillegg er det gjennomført en primærpsykiatrisk undersøkelse av siktede og innhentet rapporter, ifølge politiet. – Det var politiet som opprettet saken, og det har ingen betydning for oss at dette blir henlagt. Mannen i 30-årene avviser å ha gjort noe ulovlig i boligen til Marius Borg Høiby.",
+      "id": "093ac8ff2772ab",
+      "category": "Økonomi",
+      "published": "29.11. 09:54",
+      "publishedISO": "2026-11-29T09:54:20+01:00",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "summary": "Se: Storbritannia kan se enda høyere energipriser, sier IEA-sjefen. Lederen for Det internasjonale energibyrået har advart om at «enda høyere» energipriser kan være på vei hvis det blir en «hard vinter» i Europa. Imidlertid advarte Birol at engrosprisene kan gå enda høyere hvis konflikten, som han kalte \"den største trusselen om energisikkerhet i historien\", ikke blir løst. Høyere globale priser går gjennom til britiske innenlandske energiregninger og påvirker den bredere økonomien, gjennom drivstoffpriser og andre økende kostnader. \"Oljepriser, gasspriser, naturgasspriser, gjødsel, alle av dem økte betydelig,\" sa Birol. \"Vasen er ødelagt.",
       "keyPoints": [
-        "Politiet har etterforsket saken der en mann tok seg inn til Marius Borg Høiby på Skaugum og har besluttet å henlegge saken etter bevisets stilling.",
-        "Mannen i 30-årene avviser å ha gjort noe ulovlig i boligen til Marius Borg Høiby.",
-        "I tillegg er det gjennomført en primærpsykiatrisk undersøkelse av siktede og innhentet rapporter, ifølge politiet. – Det var politiet som opprettet saken, og det har ingen betydning for oss at dette blir henlagt.",
-        "Det viktigste for oss er at hans sikkerhet er ivaretatt, noe Høiby opplever at den er, sier Høibys forsvarer Alexander Greaker i en uttalelse til VG."
+        "Se: Storbritannia kan se enda høyere energipriser, sier IEA-sjefen. Lederen for Det internasjonale energibyrået har advart om at «enda høyere» energipriser kan være på vei hvis det blir en «hard vinter» i Europa.",
+        "However, Birol warned wholesale prices could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not resolved.",
+        "Høyere globale priser går gjennom til britiske innenlandske energiregninger og påvirker den bredere økonomien, gjennom drivstoffpriser og andre økende kostnader. \"Oljepriser, gasspriser, naturgasspriser, gjødsel, alle av dem økte betydelig,\" sa Birol. \"Vasen er ødelagt.",
+        "Energiregningene er satt til å stige med 26 % for millioner av britiske husholdninger i januar 2027 etter at en økning i gassprisene siden krigen startet i februar i år presset opp taket for innenlandske kunder."
       ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/nyheter/mann-tok-seg-inn-i-boligen-til-hoiby-_-na-er-saken-henlagt-1.18089585",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/NPvLlauuBZYyk6ZBBdpeegnMfcTOAVjJ7u-j6Xqo-FaQ.jpg",
-      "localImage": "assets/news/b495abef314cc1.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+      "localImage": "assets/news/093ac8ff2772ab.jpg",
       "score": 13
     },
     {
-      "id": "f7838cec2b707e",
+      "id": "ac66922c21f447",
       "category": "Norge",
-      "published": "28.11. 20:11",
-      "publishedISO": "2026-11-28T20:11:20+01:00",
-      "title": "Freyr Alexandersson trolig ferdig som Rosenborg-trener – på vei mot Swansea City",
-      "summary": "TÅREVÅTT: En tydelig preget Freyr Alexandersson etter 2-1-seieren mot Molde hjemme på Lerkendal. – Det har vært en veldig, veldig vanskelig uke på grunn av forhandlingene mellom Rosenborg og Swansea. Jonathan Hartmann og Freyr Alexandersson har samarbeidet som assistenttrener og hovedtrener i flere klubber. Alexandersson bekreftet også tidligere i uken at Swansea også har meldt interesse for hans assistenttrener Jonathan Hartmann, som han har samarbeidet med i mange år.",
+      "published": "29.11. 08:32",
+      "publishedISO": "2026-11-29T08:32:57+01:00",
+      "title": "Krasjet inn i kiosk og kjørte videre",
+      "summary": "Det er store skader 7-Eleven på Helleland i Eigersund etter en bil krasjet inn i fasaden. – Butikken var åpen og vi har sikret kameraovervåkning som viser at bilen kjører ganske langt inn i lokalet før den kjører ut igjen, sier operasjonsleder Jostein Jaarvik Reiestad til NRK. Politiet rykket søndag morgen ut til en 7-Eleven-kiosk i Eigersund etter at en ansatt varslet om at en bil hadde kjørt inn i en kiosk langs E39. Han bekrefter at det ikke har vært noen personskader eller kunder i butikken da bilen kjørte inn. – Nattevakten hadde heldigvis flaks.",
       "keyPoints": [
-        "TÅREVÅTT: En tydelig preget Freyr Alexandersson etter 2-1-seieren mot Molde hjemme på Lerkendal. – Det har vært en veldig, veldig vanskelig uke på grunn av forhandlingene mellom Rosenborg og Swansea.",
-        "Alexandersson bekreftet også tidligere i uken at Swansea også har meldt interesse for hans assistenttrener Jonathan Hartmann, som han har samarbeidet med i mange år.",
-        "Jonathan Hartmann og Freyr Alexandersson har samarbeidet som assistenttrener og hovedtrener i flere klubber.",
-        "Det var først nå at jeg fikk beskjed om at klubbene er enige, sier Alexandersson til TV 2."
+        "Det er store skader 7-Eleven på Helleland i Eigersund etter en bil krasjet inn i fasaden. – Butikken var åpen og vi har sikret kameraovervåkning som viser at bilen kjører ganske langt inn i lokalet før den kjører ut igjen, sier operasjonsleder Jostein Jaarvik Reiestad til NRK.",
+        "Politiet rykket søndag morgen ut til en 7-Eleven-kiosk i Eigersund etter at en ansatt varslet om at en bil hadde kjørt inn i en kiosk langs E39.",
+        "Han bekrefter at det ikke har vært noen personskader eller kunder i butikken da bilen kjørte inn. – Nattevakten hadde heldigvis flaks.",
+        "Den aktuelle bilen kjørte fra stedet etter hendelsen, men ble stanset av politiet ved Ålgård med punktert dekk og store skader."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/trondelag/freyr-alexandersson-trolig-ferdig-som-rosenborg-trener-_-pa-vei-mot-swansea-city-1.18090217",
+      "url": "https://www.nrk.no/rogaland/krasjet-inn-i-kiosk-og-kjorte-videre-1.18090369",
       "source": "nrk.no",
-      "image": "https://gfx.nrk.no/nx2N4U0cQs0WyiZP-5AuyA6RI2GfbonoydpGfg_8Aw4w.jpg",
-      "localImage": "assets/news/f7838cec2b707e.jpg",
-      "score": 12
+      "image": "https://gfx.nrk.no/IKbY141NSAQeVsMRgWLtVga6Czsq10SLuMCNfTsE7JXw",
+      "localImage": "assets/news/ac66922c21f447.jpg",
+      "score": 13
     },
     {
-      "id": "ff5d1ba2ced81d",
-      "category": "Nord-Norge",
-      "published": "28.11. 18:45",
-      "publishedISO": "2026-11-28T18:45:40+01:00",
-      "title": "Advarer om glatte og sporete veier – flere trafikkuhell lørdag",
-      "summary": "To biler med til sammen fire personer er involvert i et trafikkuhell på Sortland lørdag kveld litt over halv syv. Også på Mørkved i Bodø har det lørdag ettermiddag skjedd trafikkuhell da en personbil mistet kontroll og kolliderte med en lastebil. Det er overgangen fra kulde til mildvær som kan skape utfordringer i trafikken. – Spesielt lørdag er det en mulighet for at man kan få glatte veier, fordi det har vært kaldt på bakken ganske lenge.",
+      "id": "0f3132747ae170",
+      "category": "Økonomi",
+      "published": "28.11. 11:58",
+      "publishedISO": "2026-11-28T11:58:55+01:00",
+      "title": "USA: Største bankkollaps på to år",
+      "summary": "Ved utgangen av september satt United Fidelity på verdier for over 5,9 milliarder dollar – eller nesten 58 milliarder norske kroner. Det gjør kollapsen til den største av sitt slag i USA på flere år, siden Republic Bank gikk over ende i april 2024, ifølge CNN og Reuters. Nå overtar en annen amerikansk bank, First Citizens, alle utlånene og mesteparten av innskuddene og eiendelene – og gjenåpner 22 filialer under eget navn i løpet av helgen.",
       "keyPoints": [
-        "Det er overgangen fra kulde til mildvær som kan skape utfordringer i trafikken. – Spesielt lørdag er det en mulighet for at man kan få glatte veier, fordi det har vært kaldt på bakken ganske lenge.",
-        "To biler med til sammen fire personer er involvert i et trafikkuhell på Sortland lørdag kveld litt over halv syv.",
-        "Også på Mørkved i Bodø har det lørdag ettermiddag skjedd trafikkuhell da en personbil mistet kontroll og kolliderte med en lastebil.",
-        "Statsmeteorolog ved Meteorologisk institutt, Mette Sundvor Skjerdal, advarte fredag om glatte veier i helgen."
+        "Det gjør kollapsen til den største av sitt slag i USA på flere år, siden Republic Bank gikk over ende i april 2024, ifølge CNN og Reuters.",
+        "Ved utgangen av september satt United Fidelity på verdier for over 5,9 milliarder dollar – eller nesten 58 milliarder norske kroner.",
+        "Nå overtar en annen amerikansk bank, First Citizens, alle utlånene og mesteparten av innskuddene og eiendelene – og gjenåpner 22 filialer under eget navn i løpet av helgen.",
+        "Banksikringsfondet FDIC opplyser at kundene får beholde pengene sine, og anslår at konkursen vil koste fondet over 1,8 milliarder dollar."
       ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/nordland/advarer-om-glatte-og-sporete-veier-_-flere-trafikkuhell-lordag-1.18090270",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/kwN9B0xQgh-poGiHsc-mOw2nYuZjm18M9k3afxKAK9Fw.jpg",
-      "localImage": "assets/news/ff5d1ba2ced81d.jpg",
-      "score": 12
+      "url": "https://e24.no/boers-og-finans/i/VxqRel/usa-stoerste-bankkollaps-paa-to-aar",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/782a6455-80f8-37bc-a024-036e385d008d?fit=crop&h=675&upscale=true&w=1200&s=eea547c5d499caeadf3347b198a5efae204c76b3",
+      "localImage": "assets/news/0f3132747ae170.jpg",
+      "score": 13
     }
   ]
 }
