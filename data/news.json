@@ -1,6 +1,6 @@
 {
-  "updatedAt": "28.11.2026 kl. 21:29",
-  "updatedISO": "2026-11-28T21:29:19.553486+01:00",
+  "updatedAt": "29.11.2026 kl. 02:33",
+  "updatedISO": "2026-11-29T02:33:00.630783+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,28 +22,28 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/srsLIOLDNUiMG9mVOC1wzwTx1kby16iRl_n7-0nfy13Q.jpg",
       "localImage": "assets/news/df14d9cc8efa0e.jpg",
-      "score": 16
+      "score": 15
     },
     {
-      "id": "b495abef314cc1",
+      "id": "5041aeeba02ee8",
       "category": "Norge",
-      "published": "27.11. 09:51",
-      "publishedISO": "2026-11-27T09:51:28+01:00",
-      "title": "Mann tok seg inn i boligen til Høiby – nå er saken henlagt",
-      "summary": "Politiet har etterforsket saken der en mann tok seg inn til Marius Borg Høiby på Skaugum og har besluttet å henlegge saken etter bevisets stilling. I tillegg er det gjennomført en primærpsykiatrisk undersøkelse av siktede og innhentet rapporter, ifølge politiet. – Det var politiet som opprettet saken, og det har ingen betydning for oss at dette blir henlagt. Mannen i 30-årene avviser å ha gjort noe ulovlig i boligen til Marius Borg Høiby.",
+      "published": "28.11. 22:02",
+      "publishedISO": "2026-11-28T22:02:21+01:00",
+      "title": "Sør-Vest politidistrikt får flere henvendelser om Foxtrot og unge kriminelle",
+      "summary": "Kriminelle nettverk lokker sårbare tenåringer med raske penger og status. – Når du først er involvert, er det vanskelig å komme seg ut, advarer politiet etter flere alvorlige rettssaker. Vi får henvendelser om dette fra både skoler og andre som arbeider tett på ungdom, sier Siri Torbjørnsen, avsnittsleder forebyggende i Sør-Vest politidistrikt i Stavanger. Sør-Vest politidistrikt har opprettet en egen vurderingsgruppe som kontaktes dersom politiet får informasjon som kan indikere at ungdom er involvert i VaaS-oppdrag.",
       "keyPoints": [
-        "Politiet har etterforsket saken der en mann tok seg inn til Marius Borg Høiby på Skaugum og har besluttet å henlegge saken etter bevisets stilling.",
-        "Mannen i 30-årene avviser å ha gjort noe ulovlig i boligen til Marius Borg Høiby.",
-        "I tillegg er det gjennomført en primærpsykiatrisk undersøkelse av siktede og innhentet rapporter, ifølge politiet. – Det var politiet som opprettet saken, og det har ingen betydning for oss at dette blir henlagt.",
-        "Det viktigste for oss er at hans sikkerhet er ivaretatt, noe Høiby opplever at den er, sier Høibys forsvarer Alexander Greaker i en uttalelse til VG."
+        "Vi får henvendelser om dette fra både skoler og andre som arbeider tett på ungdom, sier Siri Torbjørnsen, avsnittsleder forebyggende i Sør-Vest politidistrikt i Stavanger.",
+        "Sør-Vest politidistrikt har opprettet en egen vurderingsgruppe som kontaktes dersom politiet får informasjon som kan indikere at ungdom er involvert i VaaS-oppdrag.",
+        "Kriminelle nettverk lokker sårbare tenåringer med raske penger og status. – Når du først er involvert, er det vanskelig å komme seg ut, advarer politiet etter flere alvorlige rettssaker.",
+        "Politiet har lagt om måten de jobber på i kjølvannet av flere alvorlige saker hvor ungdom blir rekruttert av kriminelle nettverk."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/nyheter/mann-tok-seg-inn-i-boligen-til-hoiby-_-na-er-saken-henlagt-1.18089585",
+      "url": "https://www.nrk.no/rogaland/sor-vest-politidistrikt-far-flere-henvendelser-om-foxtrot-og-unge-kriminelle-1.18073473",
       "source": "nrk.no",
-      "image": "https://gfx.nrk.no/NPvLlauuBZYyk6ZBBdpeegnMfcTOAVjJ7u-j6Xqo-FaQ.jpg",
-      "localImage": "assets/news/b495abef314cc1.jpg",
-      "score": 14
+      "image": "https://gfx.nrk.no/50uKzB8Guhtby9WnH9HLogdJj2u15X7pqPssXXTSjRRg.jpg",
+      "localImage": "assets/news/5041aeeba02ee8.jpg",
+      "score": 13
     },
     {
       "id": "dd7c1a18dad932",
@@ -64,7 +64,7 @@
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
       "localImage": "assets/news/dd7c1a18dad932.jpg",
-      "score": 13
+      "score": 12
     },
     {
       "id": "e530b9ccf90cb7",
@@ -85,7 +85,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/987eef4d-235f-36f4-81b2-84b6432e8b9d?fit=crop&h=675&upscale=true&w=1200&s=231796c4abe014142c5b9b8760ec77dc8cb5e787",
       "localImage": "assets/news/e530b9ccf90cb7.jpg",
-      "score": 21
+      "score": 20
     },
     {
       "id": "2321c451ba8aa1",
@@ -106,28 +106,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/1eef8c58-8026-3904-97ac-c4430eb8fc3e?fit=crop&h=675&upscale=true&w=1200&s=9bb24e021ac8e883c8ef79f413a90cf6edefbf11",
       "localImage": "assets/news/2321c451ba8aa1.jpg",
-      "score": 17
-    },
-    {
-      "id": "3a9bd8e0069a90",
-      "category": "Økonomi",
-      "published": "27.11. 15:32",
-      "publishedISO": "2026-11-27T15:32:17+01:00",
-      "title": "USA-børsene steg: Anthropic hoppet kraftig",
-      "summary": "Teknologiindeksen Nasdaq steg kraftig mandag, fulgt av en nedtur tirsdag og onsdag. Av andre teknologiaksjer steg Sandisk nesten 16 prosent, Micron syv prosent og Coreweave opp tre prosent. Amazon steg nær fire prosent og Google-eier Alphabet steg 0,54 prosent.",
-      "keyPoints": [
-        "Teknologiindeksen Nasdaq steg kraftig mandag, fulgt av en nedtur tirsdag og onsdag.",
-        "Av andre teknologiaksjer steg Sandisk nesten 16 prosent, Micron syv prosent og Coreweave opp tre prosent.",
-        "Amazon steg nær fire prosent og Google-eier Alphabet steg 0,54 prosent.",
-        "Nvidia-aksjen steg over 30 prosent på mandag etter at Jensen Huang gjorde comeback som sjef."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/JnJWob/usa-boersene-stiger",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/e1f93a88-4dff-3966-bc84-70f9a6ef296c?fit=crop&h=675&upscale=true&w=1200&s=d64c4cd29c0f1f26a14f14b85126df6ce0d79acb",
-      "localImage": "assets/news/3a9bd8e0069a90.jpg",
-      "score": 17
+      "score": 16
     },
     {
       "id": "0f3132747ae170",
@@ -148,7 +127,49 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/782a6455-80f8-37bc-a024-036e385d008d?fit=crop&h=675&upscale=true&w=1200&s=eea547c5d499caeadf3347b198a5efae204c76b3",
       "localImage": "assets/news/0f3132747ae170.jpg",
-      "score": 16
+      "score": 15
+    },
+    {
+      "id": "3a9bd8e0069a90",
+      "category": "Økonomi",
+      "published": "27.11. 15:32",
+      "publishedISO": "2026-11-27T15:32:17+01:00",
+      "title": "USA-børsene steg: Anthropic hoppet kraftig",
+      "summary": "Teknologiindeksen Nasdaq steg kraftig mandag, fulgt av en nedtur tirsdag og onsdag. Av andre teknologiaksjer steg Sandisk nesten 16 prosent, Micron syv prosent og Coreweave opp tre prosent. Amazon steg nær fire prosent og Google-eier Alphabet steg 0,54 prosent.",
+      "keyPoints": [
+        "Teknologiindeksen Nasdaq steg kraftig mandag, fulgt av en nedtur tirsdag og onsdag.",
+        "Av andre teknologiaksjer steg Sandisk nesten 16 prosent, Micron syv prosent og Coreweave opp tre prosent.",
+        "Amazon steg nær fire prosent og Google-eier Alphabet steg 0,54 prosent.",
+        "Nvidia-aksjen steg over 30 prosent på mandag etter at Jensen Huang gjorde comeback som sjef."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/JnJWob/usa-boersene-stiger",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/e1f93a88-4dff-3966-bc84-70f9a6ef296c?fit=crop&h=675&upscale=true&w=1200&s=d64c4cd29c0f1f26a14f14b85126df6ce0d79acb",
+      "localImage": "assets/news/3a9bd8e0069a90.jpg",
+      "score": 15
+    },
+    {
+      "id": "b495abef314cc1",
+      "category": "Norge",
+      "published": "27.11. 09:51",
+      "publishedISO": "2026-11-27T09:51:28+01:00",
+      "title": "Mann tok seg inn i boligen til Høiby – nå er saken henlagt",
+      "summary": "Politiet har etterforsket saken der en mann tok seg inn til Marius Borg Høiby på Skaugum og har besluttet å henlegge saken etter bevisets stilling. I tillegg er det gjennomført en primærpsykiatrisk undersøkelse av siktede og innhentet rapporter, ifølge politiet. – Det var politiet som opprettet saken, og det har ingen betydning for oss at dette blir henlagt. Mannen i 30-årene avviser å ha gjort noe ulovlig i boligen til Marius Borg Høiby.",
+      "keyPoints": [
+        "Politiet har etterforsket saken der en mann tok seg inn til Marius Borg Høiby på Skaugum og har besluttet å henlegge saken etter bevisets stilling.",
+        "Mannen i 30-årene avviser å ha gjort noe ulovlig i boligen til Marius Borg Høiby.",
+        "I tillegg er det gjennomført en primærpsykiatrisk undersøkelse av siktede og innhentet rapporter, ifølge politiet. – Det var politiet som opprettet saken, og det har ingen betydning for oss at dette blir henlagt.",
+        "Det viktigste for oss er at hans sikkerhet er ivaretatt, noe Høiby opplever at den er, sier Høibys forsvarer Alexander Greaker i en uttalelse til VG."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/nyheter/mann-tok-seg-inn-i-boligen-til-hoiby-_-na-er-saken-henlagt-1.18089585",
+      "source": "nrk.no",
+      "image": "https://gfx.nrk.no/NPvLlauuBZYyk6ZBBdpeegnMfcTOAVjJ7u-j6Xqo-FaQ.jpg",
+      "localImage": "assets/news/b495abef314cc1.jpg",
+      "score": 13
     },
     {
       "id": "f7838cec2b707e",
@@ -169,7 +190,7 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/nx2N4U0cQs0WyiZP-5AuyA6RI2GfbonoydpGfg_8Aw4w.jpg",
       "localImage": "assets/news/f7838cec2b707e.jpg",
-      "score": 13
+      "score": 12
     },
     {
       "id": "ff5d1ba2ced81d",
@@ -190,28 +211,7 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/kwN9B0xQgh-poGiHsc-mOw2nYuZjm18M9k3afxKAK9Fw.jpg",
       "localImage": "assets/news/ff5d1ba2ced81d.jpg",
-      "score": 13
-    },
-    {
-      "id": "185c0e1b9dc4e6",
-      "category": "Norge",
-      "published": "28.11. 17:54",
-      "publishedISO": "2026-11-28T17:54:58+01:00",
-      "title": "Mann alvorleg skadd i eksplosjon i Rauma – bombegruppa er på veg",
-      "summary": "Olavs hospital med alvorlege skadar i ei hand etter ei eksplosjonsulykke i Rauma. Helikopteret fraktar den skadde mannen frå Rauma til St. Politiet har bede om hjelp frå bombegruppa i Oslo, som er på veg til Rauma for å bistå i vurderinga og handteringa av situasjonen.",
-      "keyPoints": [
-        "Politiet har bede om hjelp frå bombegruppa i Oslo, som er på veg til Rauma for å bistå i vurderinga og handteringa av situasjonen.",
-        "Olavs hospital med alvorlege skadar i ei hand etter ei eksplosjonsulykke i Rauma.",
-        "Helikopteret fraktar den skadde mannen frå Rauma til St.",
-        "Ifølge Åndalsnes avis blei mannen henta med helikopter rundt klokka 15."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/mr/mann-alvorleg-skadd-i-eksplosjon-i-rauma-_-bombegruppa-er-pa-veg-1.18090257",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/X32T1jltuaevQBagNMSisA2YjY0ELrAgoe5HfqicEgxQ.jpg",
-      "localImage": "assets/news/185c0e1b9dc4e6.jpg",
-      "score": 13
+      "score": 12
     }
   ]
 }
