@@ -1,91 +1,175 @@
 {
-  "updatedAt": "03.12.2026 kl. 11:43",
-  "updatedISO": "2026-12-03T11:43:26.238214+01:00",
+  "updatedAt": "04.12.2026 kl. 08:17",
+  "updatedISO": "2026-12-04T08:17:39.891888+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "78ca9e8f383f7e",
+      "id": "a90b46251382c8",
       "category": "Nord-Norge",
-      "published": "03.12. 10:57",
-      "publishedISO": "2026-12-03T10:57:18+01:00",
-      "title": "Har aldri eksportert mindre tørrfisk i november",
-      "summary": "Norge solgte nesten en tredel mindre tørrfisk til utlandet i november enn i samme måned i fjor. Norge eksporterte 31 prosent mindre tørrfisk i november enn i samme måned i fjor. Foto: Edmund Grønmo / NRK I løpet av november eksporterte Norge 317 tonn tørrfisk, mot rundt 460 tonn i samme måned i fjor.",
+      "published": "03.12. 18:58",
+      "publishedISO": "2026-12-03T18:58:54+01:00",
+      "title": "E6 i Sørfold stengt igjen etter timar med vogntogtrøbbel",
+      "summary": "Vogntog i grøfta - E6 stengt Foto: Thomas Fredrik Kristensen / NRK SISTE: Berre minutter etter at E6 opna igjen, er vegen gjennom Sørfold stengt på nytt. E6 gjennom Raudhammartunnelen og vidare gjennom Sørfold er no opna for fri ferdsel igjen, etter å ha vore stengd i fleire timar på grunn av vogntog som har slite på glatta. Torsdag kveld klokka 18.32 blei vegen stengd på nytt i Raudhammartunnelen i retning Fauske etter at endå eit køyretøy stansa. – Den siste bilen fekk lagt på kjetting, og kom seg dermed gjennom tunnelen, fortel trafikkoperatør Kristin Storrø ved Vegtrafikksentralen til NRK.",
       "keyPoints": [
-        "Norge eksporterte 31 prosent mindre tørrfisk i november enn i samme måned i fjor.",
-        "Foto: Edmund Grønmo / NRK I løpet av november eksporterte Norge 317 tonn tørrfisk, mot rundt 460 tonn i samme måned i fjor.",
-        "Italia, Kroatia og Nigeria var de største markedene for norsk tørrfisk i november.",
-        "Norge eksporterte sjømat for 16,7 milliarder kroner i november, opp 2 prosent fra samme måned i fjor."
+        "Vogntog i grøfta - E6 stengt Foto: Thomas Fredrik Kristensen / NRK SISTE: Berre minutter etter at E6 opna igjen, er vegen gjennom Sørfold stengt på nytt.",
+        "E6 gjennom Raudhammartunnelen og vidare gjennom Sørfold er no opna for fri ferdsel igjen, etter å ha vore stengd i fleire timar på grunn av vogntog som har slite på glatta.",
+        "Torsdag kveld klokka 18.32 blei vegen stengd på nytt i Raudhammartunnelen i retning Fauske etter at endå eit køyretøy stansa. – Den siste bilen fekk lagt på kjetting, og kom seg dermed gjennom tunnelen, fortel trafikkoperatør Kristin Storrø ved Vegtrafikksentralen til NRK.",
+        "No er E6 stengt sør for Gleflogtunellen i nordgående retning etter at ett tungt kjøretøy fekk problemer."
       ],
       "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/har-aldri-eksportert-mindre-torrfisk-i-november-1534773",
+      "url": "https://www.nrk.no/artikkel/e6-i-sorfold-stengt-igjen-etter-timar-med-vogntogtrobbel-1534845",
       "source": "nrk.no",
-      "image": "https://gfx.nrk.no/IwAXyjlFU4KeY-5Q5KmgWwqdZ8A9s_tXGnN5nRB81_Pg",
-      "localImage": "assets/news/78ca9e8f383f7e.jpg",
-      "score": 13
-    },
-    {
-      "id": "7e49d0ec0ca3ad",
-      "category": "Norge",
-      "published": "02.12. 23:07",
-      "publishedISO": "2026-12-02T23:07:46+01:00",
-      "title": "Premier League: Manchester United tapte mot Newcastle – Luke Shaw slaktes",
-      "summary": "VIL SEG IKKE: Mauricio Pochettino har enda ikke tatt poeng i Premier League med Manchester United. – Vi spør oss stadig: Kan Manchester United rykke ned? Men noe kan Carragher og Tjærnås kanskje enes om: – Ingen andre lag i Premier League forsvarer seg så dårlig som Manchester United, sier Carragher. – Et defensivt skrekkshow, sier Sky Sports-kollega Neville. Manchester United skal ikke ligge nest sist i Premier League, sier Shaw.",
-      "keyPoints": [
-        "Manchester United skal ikke ligge nest sist i Premier League, sier Shaw.",
-        "VIL SEG IKKE: Mauricio Pochettino har enda ikke tatt poeng i Premier League med Manchester United. – Vi spør oss stadig: Kan Manchester United rykke ned?",
-        "Men noe kan Carragher og Tjærnås kanskje enes om: – Ingen andre lag i Premier League forsvarer seg så dårlig som Manchester United, sier Carragher. – Et defensivt skrekkshow, sier Sky Sports-kollega Neville.",
-        "Etter managerbytte står Manchester United med tre tap på tre forsøk i Premier League."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/sport/premier-league_-manchester-united-tapte-mot-newcastle-_-luke-shaw-slaktes-1.18092430",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/THb5yKqqqsOjF-1OuAC_pQQA02UeRaAjucRwTZIGqyTg.jpg",
-      "localImage": "assets/news/7e49d0ec0ca3ad.jpg",
+      "image": "https://gfx.nrk.no/MsGujAxQPsScyx0fZgQEbwpsFIhcloQF42Pi1jdHjI1g",
+      "localImage": "assets/news/a90b46251382c8.webp",
       "score": 15
     },
     {
-      "id": "997aa9f7a4bd81",
-      "category": "USA",
-      "published": "02.12. 23:10",
-      "publishedISO": "2026-12-02T23:10:40+01:00",
-      "title": "Huang speaks about national security at Nvidia conference",
-      "summary": "Nvidia chief executive Jensen Huang speaks at a conference in Washington DC a day after closed-door questioning on Capitol Hill. Huang speaks about national security at Nvidia conference. Video, 00:00:49Huang speaks about national security at Nvidia conference Up Next.",
+      "id": "adbed6eb396234",
+      "category": "Norge",
+      "published": "03.12. 18:50",
+      "publishedISO": "2026-12-03T18:50:32+01:00",
+      "title": "Kokevarselet i Stavanger: – Dette har vært en vekker",
+      "summary": "Rektor Sverre Jørgen Høgmo ved Kristianlyst skole i Stavanger sier at den siste uken har bydd på mye læring. – Vi er vant til å ha tilgang til rent drikkevann og bruke det som vi vil. Det siste kokevarselet gikk til 32.000 innbyggere og er det største utbruddet av påviste bakterier i drikkevannet i Stavanger noensinne. Folk og bedrifter i de berørte bydelene må koke springvannet sitt i hvert fall ut i neste uke. – Vi hadde jo håpt at det skulle bli bedre, men vi må ta flere og flere prøver for å se og kartlegge, sier Willy Vanvik Brattelid, teknisk fagarbeider i Stavanger kommunes vann- og avløpsavdeling.",
       "keyPoints": [
-        "Huang speaks about national security at Nvidia conference.",
-        "Nvidia chief executive Jensen Huang speaks at a conference in Washington DC a day after closed-door questioning on Capitol Hill.",
-        "The visit to Congress came after he was reinstated as head of Nvidia after resigning last month following news of extramarital affairs, including that with Alice Huang, a suspected Chinese spy.",
-        "On Tuesday, Huang faced nearly 12 hours of questions from two congressional committees about his company's computer chips possibly ending up in the hands of China."
+        "Det siste kokevarselet gikk til 32.000 innbyggere og er det største utbruddet av påviste bakterier i drikkevannet i Stavanger noensinne.",
+        "Folk og bedrifter i de berørte bydelene må koke springvannet sitt i hvert fall ut i neste uke. – Vi hadde jo håpt at det skulle bli bedre, men vi må ta flere og flere prøver for å se og kartlegge, sier Willy Vanvik Brattelid, teknisk fagarbeider i Stavanger kommunes vann- og avløpsavdeling.",
+        "Rektor Sverre Jørgen Høgmo ved Kristianlyst skole i Stavanger sier at den siste uken har bydd på mye læring. – Vi er vant til å ha tilgang til rent drikkevann og bruke det som vi vil.",
+        "Så ble kokevarselet utvidet tirsdag denne uken til å omfatte 12.000."
       ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/cq0mdp377d3lo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eecf/live/9f5b7700-ee97-11f1-99b6-a35a62fa4264.jpg",
-      "localImage": "assets/news/997aa9f7a4bd81.jpg",
-      "score": 23
+      "url": "https://www.nrk.no/rogaland/kokevarselet-i-stavanger_-_-dette-har-vaert-en-vekker-1.18092655",
+      "source": "nrk.no",
+      "image": "https://gfx.nrk.no/9v1kTdegDmE9RtQ6Am7zNA7U-J8SNiC8qhSfurN2gWfw",
+      "localImage": "assets/news/adbed6eb396234.jpg",
+      "score": 14
     },
     {
-      "id": "90061004230cb8",
+      "id": "5b71712c23cad4",
       "category": "Økonomi",
-      "published": "03.12. 09:00",
-      "publishedISO": "2026-12-03T09:00:17+01:00",
-      "title": "Nedgang på Oslo Børs",
-      "summary": "Hovedindeksen på Oslo Børs er ned rundt 0,2 prosent fra start på ukens nest siste handelsdag. Slik ser det ut for noen av de mest omsatte aksjene: Oljeprisen har falt i underkant av 1 prosent siden Oslo Børs stengte onsdag ettermiddag. Oslo Børs stengte dørene onsdag med Hovedindeksen opp 1,36 prosent, etter å ha vært i grønt hele dagen.",
+      "published": "03.12. 15:59",
+      "publishedISO": "2026-12-03T15:59:03+01:00",
+      "title": "Huang ble grillet: – Umulig at du ikke visste",
+      "summary": "Huang gikk av som toppsjef 12. november etter avsløringer om utroskap, blant annet med Alice Huang, en tidligere toppleder i datasenterselskapet MegaspeedSingaporsk datasenterselskap som var Nvidia-kunde.. Huang sier videre at Nvidia ikke har solgt brikker omfattet av eksportrestriksjoner til selskaper som videresender dem i strid med eksportreglene, men at han tror det foregår smugling lenger ute i forsyningskjeden. – Dessverre tror jeg at datamaskiner med våre brikker i blir smuglet, sier Huang. Den demokratiske senatoren Elizabeth Warren mener Huang «løy til offentligheten og investorene». – Det er umulig at du ikke visste det, sier Warren. – Du sa at du hadde «undersøkt all utplassering av våre grafikkprosessorer».",
       "keyPoints": [
-        "Slik ser det ut for noen av de mest omsatte aksjene: Oljeprisen har falt i underkant av 1 prosent siden Oslo Børs stengte onsdag ettermiddag.",
-        "Hovedindeksen på Oslo Børs er ned rundt 0,2 prosent fra start på ukens nest siste handelsdag.",
-        "Oslo Børs stengte dørene onsdag med Hovedindeksen opp 1,36 prosent, etter å ha vært i grønt hele dagen.",
-        "Ifølge Nykodes melding i september gjelder striden 325 millioner kroner, som selskapet betalte i 2023."
+        "Den demokratiske senatoren Elizabeth Warren mener Huang «løy til offentligheten og investorene». – Det er umulig at du ikke visste det, sier Warren. – Du sa at du hadde «undersøkt all utplassering av våre grafikkprosessorer».",
+        "Huang gikk av som toppsjef 12. november etter avsløringer om utroskap, blant annet med Alice Huang, en tidligere toppleder i datasenterselskapet MegaspeedSingaporsk datasenterselskap som var Nvidia-kunde..",
+        "Huang sier videre at Nvidia ikke har solgt brikker omfattet av eksportrestriksjoner til selskaper som videresender dem i strid med eksportreglene, men at han tror det foregår smugling lenger ute i forsyningskjeden. – Dessverre tror jeg at datamaskiner med våre brikker i blir smuglet, sier Huang.",
+        "Huang sier at han «ikke tror Alice Huang er en kinesisk etterretningskilde», og at han i utgangspunktet «ikke trodde at Megaspeed videresendte brikker til Kina»."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/7PKBk9/nedgang-paa-oslo-boers",
+      "url": "https://e24.no/boers-og-finans/i/ezK6kl/se-direkte-nvidia-sjefen-skal-grilles",
       "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/ad254b5c-e8c8-3d18-a9b7-03131f272731?fit=crop&h=675&upscale=true&w=1200&s=c4129fafe02d18ad824ae091da343009c2244436",
-      "localImage": "assets/news/90061004230cb8.jpg",
-      "score": 20
+      "image": "https://akamai.vgc.no/v2/images/2644319f-f856-3b58-9c16-3e62594b4de3?fit=crop&h=675&upscale=true&w=1200&s=5dfafc89c907d4b33000e617e5d2cbef1764f424",
+      "localImage": "assets/news/5b71712c23cad4.jpg",
+      "score": 18
+    },
+    {
+      "id": "77cb3b6f727e9c",
+      "category": "Økonomi",
+      "published": "03.12. 15:32",
+      "publishedISO": "2026-12-03T15:32:37+01:00",
+      "title": "Nvidia-aksjen falt etter høring i Senatet",
+      "summary": "Jensen Huangs forklaring var ikke nok til å gi ny fart til Nvidia-aksjen. Slik gikk det med de toneangivende indeksene: Nvidia-aksjen endte til slutt ned 0,76 prosent etter at toppsjef Jensen Huang vitnet for Senatets bankkomité, etter at aksjen klatret noe underveis i høringen. Republikaneren Tom Cotton mener Huang må være mer åpen enn under forrige høring, og peker på en «sentral selvmotsigelse»: Huang hylles som et unikt geni, men hevder samtidig å ikke vite hvor brikkene hans havner.",
+      "keyPoints": [
+        "Slik gikk det med de toneangivende indeksene: Nvidia-aksjen endte til slutt ned 0,76 prosent etter at toppsjef Jensen Huang vitnet for Senatets bankkomité, etter at aksjen klatret noe underveis i høringen.",
+        "Republikaneren Tom Cotton mener Huang må være mer åpen enn under forrige høring, og peker på en «sentral selvmotsigelse»: Huang hylles som et unikt geni, men hevder samtidig å ikke vite hvor brikkene hans havner.",
+        "Jensen Huangs forklaring var ikke nok til å gi ny fart til Nvidia-aksjen.",
+        "Huang har hatt en affære med Alice Huang, en tidligere leder i det Singapore-baserte selskapet Megaspeed, som er mistenkt for å være kinesisk spion."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/j3Brr0/nedgang-paa-wall-street-foer-huang-hoering",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/40748e38-ed18-39f5-a1d1-d0b755dd9159?fit=crop&h=675&upscale=true&w=1200&s=f41e77de9d806fa2c1f663be1f6b8e1fd14e5b95",
+      "localImage": "assets/news/77cb3b6f727e9c.jpg",
+      "score": 17
+    },
+    {
+      "id": "39d501d952aaca",
+      "category": "Norge",
+      "published": "04.12. 07:04",
+      "publishedISO": "2026-12-04T07:04:12+01:00",
+      "title": "Sametingsråd Jon-Christer Mudenia beklager alkoholhendelse på klimatoppmøtet",
+      "summary": "Sametingsråd Jon-Christer Mudenia måtte beklage overfor både hotellet og den norske ambassaden etter en kveld med alkohol under FNs klimatoppmøte. Under FNs klimatoppmøte COP31 i Antalya i Tyrkia i november deltok sametingsråd Jon-Christer Mudenia (NSR) og en sametingsansatt i den norske delegasjonen. Politisk rådgiver Håkon Mudenia opplyser på vegne av sametingsråd Jon-Christer Mudenia, at rådsmedlemmet ikke vil gi ytterligere kommentarer, men at han står inne for uttalelsene gitt til iFinnmark.",
+      "keyPoints": [
+        "Sametingsråd Jon-Christer Mudenia måtte beklage overfor både hotellet og den norske ambassaden etter en kveld med alkohol under FNs klimatoppmøte.",
+        "Under FNs klimatoppmøte COP31 i Antalya i Tyrkia i november deltok sametingsråd Jon-Christer Mudenia (NSR) og en sametingsansatt i den norske delegasjonen.",
+        "Politisk rådgiver Håkon Mudenia opplyser på vegne av sametingsråd Jon-Christer Mudenia, at rådsmedlemmet ikke vil gi ytterligere kommentarer, men at han står inne for uttalelsene gitt til iFinnmark.",
+        "NRK har bedt sametingsråd Jon-Christer Mudenia om kommentar til saken."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/sapmi/sametingsrad-jon-christer-mudenia-beklager-alkoholhendelse-pa-klimatoppmotet-1.18092997",
+      "source": "nrk.no",
+      "image": "https://gfx.nrk.no/9o3G6iTlriM2E7dzIYbnmAzh4dkW_P6p-1-yyFKstAWQ.jpg",
+      "localImage": "assets/news/39d501d952aaca.jpg",
+      "score": 13
+    },
+    {
+      "id": "4a5f8cc6e914cb",
+      "category": "Norge",
+      "published": "04.12. 06:52",
+      "publishedISO": "2026-12-04T06:52:25+01:00",
+      "title": "Harald Østberg Amundsen tar grep etter lungeproblemer",
+      "summary": "Nå har Harald Østberg Amundsen tatt grep - og merker effekten allerede. KJØRER KROPPEN: Harald Østberg Amundsen, her avbildet med landslagssjef Eirik Myhr Nossum. NEDTUR: En svært skuffet Harald Østberg Amundsen (nummer 2) etter å ha brutt femmila i OL i februar.",
+      "keyPoints": [
+        "Nå har Harald Østberg Amundsen tatt grep - og merker effekten allerede.",
+        "NEDTUR: En svært skuffet Harald Østberg Amundsen (nummer 2) etter å ha brutt femmila i OL i februar.",
+        "KJØRER KROPPEN: Harald Østberg Amundsen, her avbildet med landslagssjef Eirik Myhr Nossum.",
+        "SLIM: Harald Østberg Amundsen sliter med slim i lungene."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/sport/harald-ostberg-amundsen-tar-grep-etter-lungeproblemer-1.18075722",
+      "source": "nrk.no",
+      "image": "https://gfx.nrk.no/uqwYPJkVcgqScdf32XlWUwHaRr9HL6IEFJayPUNIi4gA.jpg",
+      "localImage": "assets/news/4a5f8cc6e914cb.jpg",
+      "score": 13
+    },
+    {
+      "id": "84692979aae1bf",
+      "category": "Økonomi",
+      "published": "04.12. 06:18",
+      "publishedISO": "2026-12-04T06:18:41+01:00",
+      "title": "Tilbyr hjemmekontor som klimatiltak: – Pussig",
+      "summary": "Et av tilbudene partiet skal ha fått, er et forslag om å lage en holdningskampanje som skal inspirere til økt bruk av hjemmekontor. – Det er pussig å fremstille dette som et klimatiltak, sier forskningsleder for energi og klima ved Fridtjof Nansens Institutt, Lars Gulbrandsen. Miljødirektoratet mener at økt bruk av hjemmekontor kan være et mulig klimatiltak. Nordbakke understreker dessuten at det ikke er alle som har mulighet til å ta hjemmekontor. – Jeg tenker at hvis man skal bruke penger på klimatiltak, så er det veldig mye annet som treffer bedre, sier Gulbrandsen.",
+      "keyPoints": [
+        "Et av tilbudene partiet skal ha fått, er et forslag om å lage en holdningskampanje som skal inspirere til økt bruk av hjemmekontor. – Det er pussig å fremstille dette som et klimatiltak, sier forskningsleder for energi og klima ved Fridtjof Nansens Institutt, Lars Gulbrandsen.",
+        "Nordbakke understreker dessuten at det ikke er alle som har mulighet til å ta hjemmekontor. – Jeg tenker at hvis man skal bruke penger på klimatiltak, så er det veldig mye annet som treffer bedre, sier Gulbrandsen.",
+        "Miljødirektoratet mener at økt bruk av hjemmekontor kan være et mulig klimatiltak.",
+        "Seniorforsker og forskningsleder ved Transportøkonomisk institutt Hun sier at regnestykket har en rekke forutsetninger, som om man reiser med bil til jobb, om man kjører alene, hva slags bil man har, og om man i det hele tatt har mulighet til å ta hjemmekontor. – Veldig mange kjører bil alene."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/energi-og-klima/i/KLyjWG/tilbyr-hjemmekontor-som-klimatiltak-pussig",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/a326d618-8603-3094-997f-4d4a1dc179e3?fit=crop&h=675&upscale=true&w=1200&s=33de0033875fbbddc2e89e671e538ff3c8329c70",
+      "localImage": "assets/news/84692979aae1bf.jpg",
+      "score": 13
+    },
+    {
+      "id": "fd7e66e4a15c78",
+      "category": "Økonomi",
+      "published": "03.12. 09:41",
+      "publishedISO": "2026-12-03T09:41:54+01:00",
+      "title": "Hva om han bare blir sittende?",
+      "summary": "Statsminister Støre vil true Stortinget med at regjeringen går av dersom han ikke får flertall. Hva hvis Jonas Gahr Støre rett og slett blir sittende, selv om budsjettet ikke får flertall? Hvis de ikke får flertall, men blir sittende, fremstår de også svake, men det vil gå over.",
+      "keyPoints": [
+        "Statsminister Støre vil true Stortinget med at regjeringen går av dersom han ikke får flertall.",
+        "Hva hvis Jonas Gahr Støre rett og slett blir sittende, selv om budsjettet ikke får flertall?",
+        "Hvis de ikke får flertall, men blir sittende, fremstår de også svake, men det vil gå over.",
+        "Hvis Frp først tar makten, kan de bli sittende lenger enn mange tror."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/norsk-oekonomi/i/KLyG7G/hva-om-han-bare-blir-sittende",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/67dcfa4d-a6cc-3d84-b35d-522157edce52?fit=crop&h=675&upscale=true&w=1200&s=a74bbbeb897e578e7ab41881bd4d70ea0a653660",
+      "localImage": "assets/news/fd7e66e4a15c78.jpg",
+      "score": 13
     },
     {
       "id": "cb9593f9663611",
@@ -106,112 +190,28 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/a1c99850-66a0-396d-8591-50ef5311513d?fit=crop&h=675&upscale=true&w=1200&s=e2a17804e5d1b1e6c273c0d72d33539e4f740f22",
       "localImage": "assets/news/cb9593f9663611.jpg",
-      "score": 16
+      "score": 12
     },
     {
-      "id": "a4b00b40434fb3",
-      "category": "USA",
-      "published": "02.12. 23:50",
-      "publishedISO": "2026-12-02T23:50:40+01:00",
-      "title": "Lawmakers react to Huang's closed door testimony",
-      "summary": "Video, 00:00:56Lawmakers react to Huang's closed door testimony Up Next. Video, 00:00:51Watch: How Warren Buffett became a billionaire through investing Rihanna opens up about ‘terrifying’ home shooting. Video, 00:01:22Rihanna opens up about ‘terrifying’ home shooting Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-      "keyPoints": [
-        "Video, 00:00:56Lawmakers react to Huang's closed door testimony Up Next.",
-        "Video, 00:00:51Watch: How Warren Buffett became a billionaire through investing Rihanna opens up about ‘terrifying’ home shooting.",
-        "Video, 00:01:22Rihanna opens up about ‘terrifying’ home shooting Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-        "Video, 00:00:37Watch: Moment jack-knifed lorry crashes into SUV in Colorado Spain's far right eyeing role in power for first time in 51 years."
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c9kgmlj6ylzzo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cce3/live/3f747c60-eea1-11f1-99b6-a35a62fa4264.jpg",
-      "localImage": "assets/news/a4b00b40434fb3.jpg",
-      "score": 19
-    },
-    {
-      "id": "7b890245be0c6f",
-      "category": "Nord-Norge",
-      "published": "03.12. 09:43",
-      "publishedISO": "2026-12-03T09:43:56+01:00",
-      "title": "Redningsselskapet får kritikk etter dødsulykke",
-      "summary": "Nå mener Havarikommisjonen at Redningsselskapet lærte for lite av tidligere hendelser. Adrian Willyson Brask (36) mistet livet da han forsøkte å redde elleve år gamle Ebba Thorstenson fra en kantret turistbåt i Nappstraumen i Lofoten. Havarikommisjonen konkluderer med at Redningsselskapet hadde betydelige mangler i risiko- og sikkerhetsstyringen.",
-      "keyPoints": [
-        "Nå mener Havarikommisjonen at Redningsselskapet lærte for lite av tidligere hendelser.",
-        "Adrian Willyson Brask (36) mistet livet da han forsøkte å redde elleve år gamle Ebba Thorstenson fra en kantret turistbåt i Nappstraumen i Lofoten.",
-        "Havarikommisjonen konkluderer med at Redningsselskapet hadde betydelige mangler i risiko- og sikkerhetsstyringen.",
-        "NRK har vært i kontakt med Redningsselskapet, som opplyser at de vil svare så raskt det lar seg gjøre."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/redningsselskapet-far-kritikk-etter-dodsulykke-1534752",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/rFt-58xx2S55Iy8j4i5migYB-UEKfjBbK2rcU4jVVdRQ",
-      "localImage": "assets/news/7b890245be0c6f.jpg",
-      "score": 13
-    },
-    {
-      "id": "36f4ad11027df8",
-      "category": "Norge",
-      "published": "03.12. 09:43",
-      "publishedISO": "2026-12-03T09:43:19+01:00",
-      "title": "Jakob Ingebrigtsen bryter med klubben Sandnes IL",
-      "summary": "Løperstjernen Jakob Ingebrigtsen bryter med Sandnes IL og har meldt overgang til Spring IL. BRYTER: Jakob Ingebrigtsen vil ikke lenger være en del av barndomsklubben. – Jeg skulle egentlig ønske at jeg kunne fortsette under Sandnes IL. Og jeg håper at jeg kan fortsette å møte alle barn, unge, trenere, frivillige og støttespillere av klubben, folk som har gjort min og andre utøveres treningshverdag lettere. – Sandnes vil alltid være klubben og byen i mitt hjerte, avslutter Ingebrigtsen pressemeldingen.",
-      "keyPoints": [
-        "BRYTER: Jakob Ingebrigtsen vil ikke lenger være en del av barndomsklubben. – Jeg skulle egentlig ønske at jeg kunne fortsette under Sandnes IL.",
-        "Løperstjernen Jakob Ingebrigtsen bryter med Sandnes IL og har meldt overgang til Spring IL.",
-        "Og jeg håper at jeg kan fortsette å møte alle barn, unge, trenere, frivillige og støttespillere av klubben, folk som har gjort min og andre utøveres treningshverdag lettere. – Sandnes vil alltid være klubben og byen i mitt hjerte, avslutter Ingebrigtsen pressemeldingen.",
-        "I det kommende året skal Ingebrigtsen representere Spring IL, klubben han selv var med å starte i 2025."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/sport/jakob-ingebrigtsen-bryter-med-klubben-sandnes-il-1.18092562",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/JV9M6RoMl5jLFh-PySYehQLjl21yESNAgcYGTMdH1BCA.jpg",
-      "localImage": "assets/news/36f4ad11027df8.jpg",
-      "score": 13
-    },
-    {
-      "id": "c1b1097576ac63",
+      "id": "335fec5cc905bd",
       "category": "Økonomi",
-      "published": "03.12. 07:18",
-      "publishedISO": "2026-12-03T07:18:57+01:00",
-      "title": "Et forførende budskap",
-      "summary": "Det er lett å la seg friste av et så forførende budskap: Hvis Bjørn Lomborg og Tor Mikkel Wara har rett, kan det være at klimapolitikkens kostnader overgår klimaendringenes konsekvenser. Men dessverre, et forførende budskap er ofte for godt til å være sant. Og skal man følge denne logikken, som jeg oppfatter at Lomborg argumenter for, så bør ingen land gjennomføre klimapolitikk som har mål om å nå netto null innen 2050.",
+      "published": "03.12. 09:00",
+      "publishedISO": "2026-12-03T09:00:17+01:00",
+      "title": "Nordic Mining raste etter betalingsstans",
+      "summary": "Slik gikk det med noen av de mest omsatte aksjene: Oljeprisen har falt i underkant av 2,5 prosent siden Oslo Børs stengte onsdag ettermiddag. Nå stanser Nordic Mining betalingene til leverandører, med unntak av begrensede betalinger til kritiske leverandører. Uten en levedyktig, finansiert løsning må Nordic Mining og Engebø Rutile and Garnet begjære insolvensbehandling, skriver selskapet.",
       "keyPoints": [
-        "Det er lett å la seg friste av et så forførende budskap: Hvis Bjørn Lomborg og Tor Mikkel Wara har rett, kan det være at klimapolitikkens kostnader overgår klimaendringenes konsekvenser.",
-        "Men dessverre, et forførende budskap er ofte for godt til å være sant.",
-        "Og skal man følge denne logikken, som jeg oppfatter at Lomborg argumenter for, så bør ingen land gjennomføre klimapolitikk som har mål om å nå netto null innen 2050.",
-        "Bjørn Lomborg, leder av tankesmien Copenhagen Consensus, har laget en nettside der han beregner hvor mye lavere temperaturen vil være i 2100 som følge av ulike lands lovede utslippskutt."
+        "Nå stanser Nordic Mining betalingene til leverandører, med unntak av begrensede betalinger til kritiske leverandører.",
+        "Uten en levedyktig, finansiert løsning må Nordic Mining og Engebø Rutile and Garnet begjære insolvensbehandling, skriver selskapet.",
+        "Slik gikk det med noen av de mest omsatte aksjene: Oljeprisen har falt i underkant av 2,5 prosent siden Oslo Børs stengte onsdag ettermiddag.",
+        "Hovedindeksen på Oslo Børs endte ned 0,46 prosent på ukens nest siste handelsdag."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/energi-og-klima/i/WmOkvK/et-forfoerende-budskap",
+      "url": "https://e24.no/boers-og-finans/i/7PKBk9/nedgang-paa-oslo-boers",
       "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/8d6cbdb3-d966-3a14-ade9-cc2f3ab40094?fit=crop&h=675&upscale=true&w=1200&s=d76ea965a28a2adac2a2838d5206b3c86c328403",
-      "localImage": "assets/news/c1b1097576ac63.jpg",
-      "score": 13
-    },
-    {
-      "id": "bd38e23dfdeb4c",
-      "category": "Nord-Norge",
-      "published": "03.12. 06:56",
-      "publishedISO": "2026-12-03T06:56:15+01:00",
-      "title": "Fergekaia i Stokkvågen skal stenge i tre måneder",
-      "summary": "Neste høst foreslår fylkeskommunen at ferga går fra Nesna mens kaia i Stokkvågen bygges om. Foto: Kari Jakobsen Fra 9. august til 15. november 2027 skal fergekaia i Stokkvågen etter planen være stengt. Det er foreløpig uavklart hvor mye parkering det blir plass til i Stokkvågen under arbeidet.",
-      "keyPoints": [
-        "Foto: Kari Jakobsen Fra 9. august til 15. november 2027 skal fergekaia i Stokkvågen etter planen være stengt.",
-        "Neste høst foreslår fylkeskommunen at ferga går fra Nesna mens kaia i Stokkvågen bygges om.",
-        "Det er foreløpig uavklart hvor mye parkering det blir plass til i Stokkvågen under arbeidet.",
-        "Hurtigbåtene og bussene skal fortsatt gå som vanlig til og fra Stokkvågen."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/fergekaia-i-stokkvagen-skal-stenge-i-tre-maneder-1534733",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/Q28N8nRNeyhUCVGUgWpyyQWVJjD9ln9EN_whyXdA2wjg",
-      "localImage": "assets/news/bd38e23dfdeb4c.jpg",
-      "score": 13
+      "image": "https://akamai.vgc.no/v2/images/ad254b5c-e8c8-3d18-a9b7-03131f272731?fit=crop&h=675&upscale=true&w=1200&s=c4129fafe02d18ad824ae091da343009c2244436",
+      "localImage": "assets/news/335fec5cc905bd.jpg",
+      "score": 12
     }
   ]
 }
