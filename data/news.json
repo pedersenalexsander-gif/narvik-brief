@@ -1,6 +1,6 @@
 {
-  "updatedAt": "05.12.2026 kl. 22:33",
-  "updatedISO": "2026-12-05T22:33:59.942969+01:00",
+  "updatedAt": "06.12.2026 kl. 03:48",
+  "updatedISO": "2026-12-06T03:48:24.904551+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,7 +22,7 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/o_VkFjXZoPNu2kI-eN2poAMXmcjIgSr33m_3FPj92XUg.jpg",
       "localImage": "assets/news/d0f4acfa00a6b9.jpg",
-      "score": 13
+      "score": 12
     },
     {
       "id": "6a2ec8aab9de50",
@@ -43,7 +43,7 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/iJj4QxcJkpPI75_1HEo5aQ0XVaCiqD9T_GqZV5C0qTjA.jpg",
       "localImage": "assets/news/6a2ec8aab9de50.jpg",
-      "score": 15
+      "score": 14
     },
     {
       "id": "276edf36887abf",
@@ -51,12 +51,12 @@
       "published": "05.12. 20:04",
       "publishedISO": "2026-12-05T20:04:15+01:00",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Se: Donald Trump sier at F-16-piloten er i \"god form\" Et amerikansk F-16-jagerfly har gått ned i Hormuz-stredet og piloten reddet av en amerikansk dronebåt. Det amerikanske militærets sentralkommando (Centcom) sa i en uttalelse at en US Air Force F-16-pilot ble reddet \"etter et nødutkast nær kysten av Oman\" og at \"den eksakte årsaken til hendelsen er under etterforskning\". \"Piloten er fortsatt i god stand,\" sa Centcom. 3. april ble en amerikansk pilot reddet etter at F-15 jagerflyet deres ble skutt ned over det vestlige Iran.",
+      "summary": "Se: Donald Trump sier at F-16-piloten er i \"god form\" Et amerikansk F-16-jagerfly har gått ned i Hormuz-stredet, og piloten ble reddet av en dronebåt. Landets offisielle nyhetsbyrå Irna siterte en talsperson fra det iranske forsvarets hovedkvarter som sa at jetflyet hadde blitt truffet av et missilangrep fra et annet amerikansk F-16 jagerfly. \"Det utmattede og desperate amerikanske militæret har feilaktig (målrettet) sitt eget jagerfly på grunn av en funksjonsfeil i dets veilednings- og kontrollsystemer,\" sa det iranske militærets Khatam al-Anbiya sentrale hovedkvarter i en uttalelse. 3. april ble en amerikansk pilot reddet etter at deres F-15 jagerfly ble skutt ned over det vestlige Iran.",
       "keyPoints": [
-        "Se: Donald Trump sier at F-16-piloten er i \"god form\" Et amerikansk F-16-jagerfly har gått ned i Hormuz-stredet og piloten reddet av en amerikansk dronebåt.",
+        "Se: Donald Trump sier at F-16-piloten er i \"god form\" Et amerikansk F-16-jagerfly har gått ned i Hormuz-stredet, og piloten ble reddet av en dronebåt.",
         "On 3 April a US pilot was rescued after their F-15 fighter jet was shot down over western Iran.",
-        "Det amerikanske militærets sentralkommando (Centcom) sa i en uttalelse at en US Air Force F-16-pilot ble reddet \"etter et nødutkast nær kysten av Oman\" og at \"den eksakte årsaken til hendelsen er under etterforskning\". \"Piloten er fortsatt i god stand,\" sa Centcom.",
-        "Landets offisielle nyhetsbyrå Irna siterte en talsperson fra det iranske forsvarets hovedkvarter som sa at jetflyet hadde blitt truffet av et missilangrep fra et annet amerikansk F-16 jagerfly."
+        "Landets offisielle nyhetsbyrå Irna siterte en talsperson fra det iranske forsvarets hovedkvarter som sa at jetflyet hadde blitt truffet av et missilangrep fra et annet amerikansk F-16 jagerfly. \"Det utmattede og desperate amerikanske militæret har feilaktig (målrettet) sitt eget jagerfly på grunn av en funksjonsfeil i dets veilednings- og kontrollsystemer,\" sa det iranske militærets Khatam al-Anbiya sentrale hovedkvarter i en uttalelse.",
+        "Det amerikanske militærets sentralkommando (Centcom) sa i en uttalelse at en US Air Force F-16-pilot ble reddet \"etter et nødutkast nær kysten av Oman\" og at \"den eksakte årsaken til hendelsen er under etterforskning\". \"Piloten er fortsatt i god stand,\" sa Centcom."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
@@ -64,27 +64,48 @@
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
       "localImage": "assets/news/276edf36887abf.jpg",
-      "score": 17
+      "score": 16
     },
     {
-      "id": "a9b8aeeb69fb3c",
+      "id": "4aab81a482f31d",
       "category": "USA",
-      "published": "05.12. 02:32",
-      "publishedISO": "2026-12-05T02:32:05+01:00",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "summary": "En amerikansk dommer har blokkert president Donald Trumps plan om å bygge en massiv triumfbue i Washington, den andre rettsavgjørelsen innen noen uker som går imot forslaget. Chutkan avviste også Trump-administrasjonens argument om at den hadde myndighet til å bygge buen på grunn av en lov som dateres tilbake til 1925, som godkjente arbeid på det planlagte stedet. Dommer blokkerer byggingen av Trumps massive bue etter godkjenning fra det føderale byrået",
+      "published": "03.12. 18:17",
+      "publishedISO": "2026-12-03T18:17:29+01:00",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "summary": "Nvidia-sjef Jensen Huang møtte en mengde spørsmål i sin første offentlige amerikanske Senat-høring etter hans affære med en antatt kinesisk spion, Alice Huang. Se: Nøkkeløyeblikk fra Jensen Huangs første offentlige amerikanske Senat-høring. Video, 00:02:06Se: Nøkkeløyeblikk fra Jensen Huangs første offentlige amerikanske Senat-høring Up Next.",
       "keyPoints": [
-        "En amerikansk dommer har blokkert president Donald Trumps plan om å bygge en massiv triumfbue i Washington, den andre rettsavgjørelsen innen noen uker som går imot forslaget.",
-        "Judge blocks construction of Trump's massive arch after federal agency approval",
-        "Chutkan avviste også Trump-administrasjonens argument om at den hadde myndighet til å bygge buen på grunn av en lov som dateres tilbake til 1925, som godkjente arbeid på det planlagte stedet.",
-        "Trump-administrasjonen anker allerede det andre foreløpige forføyningen utstedt av en føderal dommer i Virginia i et eget søksmål over buen."
+        "Watch: Key moments from Jensen Huang’s first public US Senate hearing.",
+        "Nvidia CEO Jensen Huang faced a barrage of questions in his first public US Senate hearing following his affair with a suspected Chinese spy, Alice Huang.",
+        "Video, 00:01:15Et comeback for tidene: Trumps innflytelse på Huangs retur til Nvidia Se: Hva vi vet om angrepet på Pakistan-gruven.",
+        "Jensen Huang sa til komiteen: \"Jeg ga aldri sensitiv eller konfidensiell informasjon til henne,\" og la til at han ikke trodde Alice Huang var en spion."
       ],
       "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
+      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg",
-      "localImage": "assets/news/a9b8aeeb69fb3c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
+      "localImage": "assets/news/4aab81a482f31d.jpg",
+      "score": 14
+    },
+    {
+      "id": "622bb1219f7285",
+      "category": "Økonomi",
+      "published": "06.12. 01:57",
+      "publishedISO": "2026-12-06T01:57:49+01:00",
+      "title": "Trenger du en reservebankkonto? Hvorfor millioner av mennesker allerede har en",
+      "summary": "Joe Wakelin fra Portsmouth har flere bankkontoer, alle med forskjellige formål For mange mennesker er en bankkonto et sted hvor lønnen deres går inn og regningene deres kommer ut. Nesten halvparten (49 %) av britiske voksne i alderen 25 til 64 har mer enn én brukskonto, ifølge forskning fra Kroo Bank. Joe Wakelin, fra Portsmouth, har fire bankkontoer og sier at forberedelsene til et cyberangrep aldri har falt i tankene hans, selv om det er \"nyttig at vi allerede har disse kontoene i tilfelle det er en\".",
+      "keyPoints": [
+        "Nesten halvparten (49 %) av britiske voksne i alderen 25 til 64 har mer enn én brukskonto, ifølge forskning fra Kroo Bank.",
+        "Joe Wakelin, fra Portsmouth, har fire bankkontoer og sier at forberedelsene til et cyberangrep aldri har falt i tankene hans, selv om det er \"nyttig at vi allerede har disse kontoene i tilfelle det er en\".",
+        "Joe Wakelin fra Portsmouth har flere bankkontoer, alle med forskjellige formål For mange mennesker er en bankkonto et sted hvor lønnen deres går inn og regningene deres kommer ut.",
+        "I motsetning til Wakelin og Reece som har flere, mener han to er det perfekte tallet. \"Jeg ser ikke hvorfor du skulle trenge massevis av kontoer."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
+      "localImage": "assets/news/622bb1219f7285.jpg",
       "score": 13
     },
     {
@@ -106,28 +127,28 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/b6e759ac-6574-3fd9-a9f7-cd5b03994e74?fit=crop&h=675&upscale=true&w=1200&s=5621d2ec633c5536484c833d870f877c5c88fad4",
       "localImage": "assets/news/d339ae57cc22ab.jpg",
-      "score": 13
+      "score": 12
     },
     {
-      "id": "982653755a37fc",
-      "category": "Økonomi",
-      "published": "04.12. 09:00",
-      "publishedISO": "2026-12-04T09:00:36+01:00",
-      "title": "Okea steg på flat Oslo Børs",
-      "summary": "Siden Oslo Børs stengte torsdag ettermiddag, har oljeprisen falt nesten 3 prosent. Oljeselskapet Okea avtaler å kjøpe 33,84 prosent av Brage og 17 prosent av Bestla fra Lime Petroleum for 190 millioner dollar (1,87 milliarder kroner), ifølge en børsmelding som kom torsdag etter stengetid. Okea korter ned utbytteguidingen til første halvår 2027, men beholder én krone per aksje i hvert av de to første kvartalene.",
+      "id": "b2b13ea371d7d9",
+      "category": "AI",
+      "published": "06.12. 01:37",
+      "publishedISO": "2026-12-06T01:37:46+01:00",
+      "title": "Treff, glipp og skjulte perler - spillene som ble 2026",
+      "summary": "Her er noen som gledet oss, overrasket oss eller fortalte oss noe om tilstanden til videospill i 2026. Med Bond-spill som har blitt laget siden 80-tallet, er det litt bisarrt at vi gikk så lenge uten en ny tittel for hjemmekonsoller etter skuffelsen fra 2012s 007 Legends. Etter 14 års ventetid fikk vi endelig 007 First Light, laget av folkene bak den populære Hitman-serien.",
       "keyPoints": [
-        "Siden Oslo Børs stengte torsdag ettermiddag, har oljeprisen falt nesten 3 prosent.",
-        "Oljeselskapet Okea avtaler å kjøpe 33,84 prosent av Brage og 17 prosent av Bestla fra Lime Petroleum for 190 millioner dollar (1,87 milliarder kroner), ifølge en børsmelding som kom torsdag etter stengetid.",
-        "Okea korter ned utbytteguidingen til første halvår 2027, men beholder én krone per aksje i hvert av de to første kvartalene.",
-        "Fyllingsgraden til Widerøe var 73,2 prosent. – November har vært en svært god måned for konsernet, og både Norwegian og Widerøe setter ny november-rekord i fyllingsgrad, mener konsernsjef Geir Karlsen."
+        "Med Bond-spill som har blitt laget siden 80-tallet, er det litt bisarrt at vi gikk så lenge uten en ny tittel for hjemmekonsoller etter skuffelsen fra 2012s 007 Legends.",
+        "Her er noen som gledet oss, overrasket oss eller fortalte oss noe om tilstanden til videospill i 2026.",
+        "Etter 14 års ventetid fikk vi endelig 007 First Light, laget av folkene bak den populære Hitman-serien.",
+        "I tillegg til nye titler, har 2026 sett gjenopplivingen av noen eldre spill også."
       ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/pMA4AW/nedgang-paa-oslo-boers",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/7eedcadf-1d5a-3e3a-aabb-e5be559eec2e?fit=crop&h=675&upscale=true&w=1200&s=5003fafb4d3574d93417d0e870dd9908749634f5",
-      "localImage": "assets/news/982653755a37fc.jpg",
-      "score": 13
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+      "localImage": "assets/news/b2b13ea371d7d9.jpg",
+      "score": 17
     },
     {
       "id": "22765629799916",
@@ -148,69 +169,48 @@
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/138a/live/c34ae4b0-f019-11f1-9198-bb1a645c2481.jpg",
       "localImage": "assets/news/22765629799916.jpg",
-      "score": 16
-    },
-    {
-      "id": "4aab81a482f31d",
-      "category": "Verden",
-      "published": "03.12. 18:17",
-      "publishedISO": "2026-12-03T18:17:29+01:00",
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "summary": "Nvidia-sjef Jensen Huang møtte en mengde spørsmål i sin første offentlige amerikanske Senat-høring etter hans affære med en antatt kinesisk spion, Alice Huang. Se: Nøkkeløyeblikk fra Jensen Huangs første offentlige amerikanske Senat-høring. Video, 00:02:06Se: Nøkkeløyeblikk fra Jensen Huangs første offentlige amerikanske Senat-høring Up Next.",
-      "keyPoints": [
-        "Watch: Key moments from Jensen Huang’s first public US Senate hearing.",
-        "Nvidia CEO Jensen Huang faced a barrage of questions in his first public US Senate hearing following his affair with a suspected Chinese spy, Alice Huang.",
-        "Jensen Huang sa til komiteen: \"Jeg ga aldri sensitiv eller konfidensiell informasjon til henne,\" og la til at han ikke trodde Alice Huang var en spion.",
-        "Video, 00:01:15Et comeback for tidene: Trumps innflytelse på Huangs retur til Nvidia Hva vi vet om dødelig ulykke ved russisk atomsenter."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
-      "localImage": "assets/news/4aab81a482f31d.jpg",
       "score": 15
     },
     {
-      "id": "20a4deae94e9d3",
+      "id": "d2e3925433283b",
       "category": "Verden",
-      "published": "05.12. 07:05",
-      "publishedISO": "2026-12-05T07:05:38+01:00",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "summary": "Minst 26 mennesker har omkommet etter at en lastebil tok fyr inne i en motorveitunnel i en sørlig provins i Kina, ifølge statlige medier. Statlige medier melder at en lastebilsjåfør i Kina er tatt i arrest. Da dekkene på traileren tok fyr omtrent 600 meter fra utgangen av Jikeng-tunnelen i den sørlige Fujian-provinsen, løsnet sjåføren den og kjørte av gårde og etterlot seg den brennende traileren, ifølge rapporter i statlige medier.",
+      "published": "06.12. 00:09",
+      "publishedISO": "2026-12-06T00:09:51+01:00",
+      "title": "Pakistan mine attack: Three foreigners among eight killed",
+      "summary": "Se: Hva vi vet om angrep på pakistansk gruve Tre utenlandske statsborgere og fem pakistanere har blitt drept i et militant angrep på et gruveprosjekt i Balochistan-regionen i Pakistan, sier regjeringen. En australier og to sørafrikanere var blant de døde, sa Pakistans utenriksdepartement. Angrepet fant sted ved Reko Diq-prosjektet i Balochistan. Reko Diq ligger rundt 500 km vest for provinshovedstaden Quetta, nær Pakistans grenser til Iran og Afghanistan.",
       "keyPoints": [
-        "Minst 26 mennesker har omkommet etter at en lastebil tok fyr inne i en motorveitunnel i en sørlig provins i Kina, ifølge statlige medier.",
-        "Da dekkene på traileren tok fyr omtrent 600 meter fra utgangen av Jikeng-tunnelen i den sørlige Fujian-provinsen, løsnet sjåføren den og kjørte av gårde og etterlot seg den brennende traileren, ifølge rapporter i statlige medier.",
-        "Statlige medier melder at en lastebilsjåfør i Kina er tatt i arrest.",
-        "Brannen genererte tykk røyk som fanget kjøretøy og folk bak lastebilen inne i Jikeng-tunnelen i Fujian-provinsen."
+        "Se: Hva vi vet om angrep på pakistansk gruve Tre utenlandske statsborgere og fem pakistanere har blitt drept i et militant angrep på et gruveprosjekt i Balochistan-regionen i Pakistan, sier regjeringen.",
+        "Angrepet fant sted ved Reko Diq-prosjektet i Balochistan. Reko Diq ligger rundt 500 km vest for provinshovedstaden Quetta, nær Pakistans grenser til Iran og Afghanistan.",
+        "En australier og to sørafrikanere var blant de døde, sa Pakistans utenriksdepartement.",
+        "Balochistan Liberation Front (BLF) tok på seg ansvaret for angrepet på kobbergruveprosjektet Reko Diq, og sa at det hadde tatt 46 gisler, hvorav to var sørafrikanske og to andre australske."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
-      "localImage": "assets/news/20a4deae94e9d3.jpg",
-      "score": 14
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "localImage": "assets/news/d2e3925433283b.png",
+      "score": 13
     },
     {
-      "id": "83eedcfd698291",
+      "id": "01e44277682d77",
       "category": "Verden",
-      "published": "05.12. 22:02",
-      "publishedISO": "2026-12-05T22:02:42+01:00",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "Tretten ubevæpnede soldater ble drept og mer enn 30 andre ble såret i angrepet i 2009. En amerikansk militær skytegruppe har henrettet Nidal Hasan, som skjøt og drepte 13 ubevæpnede amerikanske militærpersoner ved Fort Hood-hærbasen i Texas i 2009. Hasan, 56, ble erklært død i henhold til lokal tid kl:17 kl. til en pressemelding fra Hæren. \"Skyttegruppen besto av 14 soldater - fire levende skytegruppemedlemmer, ni blanke skytegruppemedlemmer og en offiser med ansvar - og inkluderte en kvinne,\" sa hæren. Hasan skjøt dødelig 13 ubevæpnede amerikansk militærpersonell og skadet 32 ​​andre. \"Det er ingen måte å forberede seg på\": Amerikanerne som har vært vitne til henrettelser av skytegruppen Fort Hood-angriperens henrettelse skal fortsette etter at Høyesterett nektet å gi forsinkelse",
+      "published": "05.12. 23:59",
+      "publishedISO": "2026-12-05T23:59:01+01:00",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "summary": "BBCs Pakistan-korrespondent Carrie Davies ser på hva vi vet om angrepet så langt. Video, 00:01:20Se: Hva vi vet om angrepet på Pakistan-gruven Up Next. Video, 00:01:31Hva vi vet om den senegalske migrantbåttragedien Se: Hvordan Warren Buffett ble milliardær gjennom å investere.",
       "keyPoints": [
-        "Tretten ubevæpnede soldater ble drept og mer enn 30 andre ble skadet i angrepet i 2009. En amerikansk militær skytegruppe har henrettet Nidal Hasan, som skjøt og drepte 13 ubevæpnede amerikanske militærpersoner ved Fort Hood-hærbasen i Texas i 2009.",
-        "Hasan skjøt dødelig 13 ubevæpnede amerikansk militærpersonell og skadet 32 ​​andre. \"Det er ingen måte å forberede seg på\": Amerikanerne som har vært vitne til henrettelser av skytegruppen Fort Hood-angriperens henrettelse skal fortsette etter at Høyesterett nektet å gi forsinkelse",
-        "Hasan, 56, ble erklært død klokken 13:17 lokal tid (19:17 GMT) lørdag, ifølge en pressemelding fra hæren. \"Skyttegruppen besto av 14 soldater - fire levende skytegruppemedlemmer, ni blanke skytegruppemedlemmer og en offiser med ansvar - og inkluderte en kvinne,\" sa hæren.",
-        "Henrettelsen, den første av skytegruppen i det amerikanske militæret siden 1945, ble godkjent av Trump i oktober."
+        "Video, 00:01:20Watch: What we know about attack on Pakistan mine Up Next.",
+        "BBCs Pakistan-korrespondent Carrie Davies ser på hva vi vet om angrepet så langt.",
+        "Video, 00:01:31What we know about the Senegal migrant boat tragedy Watch: How Warren Buffett became a billionaire through investing.",
+        "Tre utenlandske statsborgere og fem pakistanere er drept i et militant angrep på et gruveprosjekt i Balochistan-regionen i Pakistan, sier regjeringen."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
-      "localImage": "assets/news/83eedcfd698291.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg",
+      "localImage": "assets/news/01e44277682d77.jpg",
       "score": 13
     }
   ]
