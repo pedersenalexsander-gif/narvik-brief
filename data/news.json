@@ -1,6 +1,6 @@
 {
-  "updatedAt": "11.12.2026 kl. 04:45",
-  "updatedISO": "2026-12-11T04:45:24.095176+01:00",
+  "updatedAt": "11.12.2026 kl. 21:12",
+  "updatedISO": "2026-12-11T21:12:36.359356+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,49 +22,91 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/cIy5hTE-fpnDv4Z6bYdTAQDBknAXqOY85f1uPKsl7Bqw",
       "localImage": "assets/news/9cbddeabc51469.jpg",
+      "score": 17
+    },
+    {
+      "id": "a9428e0909e257",
+      "category": "Økonomi",
+      "published": "11.12. 09:00",
+      "publishedISO": "2026-12-11T09:00:59+01:00",
+      "title": "Årets verste børsdag",
+      "summary": "Det er den svakeste dagen til Hovedindeksen på Oslo Børs siden 4. april i fjor. Et fat nordsjøolje (brent spot) handels ved stengetid for rundt 82 dollar, ifølge Infront. Det er første gang siden august at oljeprisen har vært under 85 dollar.",
+      "keyPoints": [
+        "Det er første gang siden august at oljeprisen har vært under 85 dollar.",
+        "Et fat nordsjøolje (brent spot) handels ved stengetid for rundt 82 dollar, ifølge Infront.",
+        "Det er den svakeste dagen til Hovedindeksen på Oslo Børs siden 4. april i fjor.",
+        "Schieldrop skriver i et notat at risikoen for at Israel alene ville gjennomføre et nytt stort angrep mot Iran har vært en viktig driver for oljeprisen dette halvåret."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/OyQvMV/oslo-boers-aapner-markant-ned",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/51c5914b-6d3b-34a1-9ab3-53306c2ed250?fit=crop&h=675&upscale=true&w=1200&s=aae172a7c103d9f78c6d7c1fdbcd163a0b8242c3",
+      "localImage": "assets/news/a9428e0909e257.jpg",
+      "score": 22
+    },
+    {
+      "id": "3e5209b9fc8111",
+      "category": "Økonomi",
+      "published": "11.12. 17:09",
+      "publishedISO": "2026-12-11T17:09:31+01:00",
+      "title": "Nytt aksjeregister: – Lar vente på seg",
+      "summary": "Allerede i 2014 fikk regjeringen en marsjordre om å sikre åpenhet om eierskap, men løsningen lar vente på seg, sier hun. Avdelingssjef i konstitusjonell avdeling på Stortinget, Njål Høstmælingen, sier til E24 at et register som oppdateres løpende, forutsetter at også et nytt nasjonalt aksjonærregister kommer på plass. – Per i dag finnes kun Skatteetatens aksjonærregister, som oppdateres én gang i året (per 31.12). Frem til det i Norge etableres et løpende oppdatert aksjonærregister, er man derfor fortsatt avhengig av at løpende oppdateringer legges inn i registeret av representantene selv. – På anmodning fra Stortinget arbeider regjeringen med å få etablert et løpende oppdatert nasjonalt aksjonær­register.",
+      "keyPoints": [
+        "Allerede i 2014 fikk regjeringen en marsjordre om å sikre åpenhet om eierskap, men løsningen lar vente på seg, sier hun.",
+        "Avdelingssjef i konstitusjonell avdeling på Stortinget, Njål Høstmælingen, sier til E24 at et register som oppdateres løpende, forutsetter at også et nytt nasjonalt aksjonærregister kommer på plass. – Per i dag finnes kun Skatteetatens aksjonærregister, som oppdateres én gang i året (per 31.12).",
+        "Frem til det i Norge etableres et løpende oppdatert aksjonærregister, er man derfor fortsatt avhengig av at løpende oppdateringer legges inn i registeret av representantene selv. – På anmodning fra Stortinget arbeider regjeringen med å få etablert et løpende oppdatert nasjonalt aksjonær­register.",
+        "I januar 2024 vedtok Stortinget å få på plass strengere regler for rapportering av blant annet aksjeposter."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/naeringsliv/i/JnJzVX/nytt-aksjeregister-lar-vente-paa-seg",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/29e61604-767c-38a4-8552-a8deeb1ef3d2?fit=crop&h=675&upscale=true&w=1200&s=4a0b164b891358f8d77891cf410d42a48aad5f2c",
+      "localImage": "assets/news/3e5209b9fc8111.jpg",
       "score": 20
     },
     {
-      "id": "ee28cebb35f493",
-      "category": "Norge",
-      "published": "10.12. 20:11",
-      "publishedISO": "2026-12-10T20:11:00+01:00",
-      "title": "Melding om brann i Trondheim Spektrum",
-      "summary": "Rundt 40 prosent av Trondheim Spektrum er ødelagt av brannen, anslår brannvesenet. – Vi har mer kontroll. Han anslår at 40 prosent av bygningsmassen til Trondheim Spektrum er ødelagt av flammene. Da laget kom ut så det at brannen tok seg kraften opp. – Det er litt skummelt, sier han om hvordan det er å se bildene som nå kommer fra Trondheim spektrum.",
+      "id": "7bd9da216bd6a1",
+      "category": "Økonomi",
+      "published": "11.12. 06:07",
+      "publishedISO": "2026-12-11T06:07:45+01:00",
+      "title": "Brøt Stortingets aksjeregler: – Legger meg flat",
+      "summary": "Som stortingsrepresentant har Mahmoud Farahmand (H) ved to anledninger stilt spørsmål til statsråder om Solstad Offshore, uten å ha ført opp sitt eget aksjeeierskap i selskapet i Stortingets register. Det viser undersøkelser E24 har gjort med bistand fra AI-selskapet Sporet. – Jeg legger meg flat, sier Farahmand til E24. Farahmand lover å melde inn alle aksjene han eier til Stortingets register. – Jeg har stort sett forholdt meg i ro, bortsett fra i fjor da jeg solgte en del aksjer for å betale ned lån, sier han.",
       "keyPoints": [
-        "Rundt 40 prosent av Trondheim Spektrum er ødelagt av brannen, anslår brannvesenet. – Vi har mer kontroll.",
-        "Han anslår at 40 prosent av bygningsmassen til Trondheim Spektrum er ødelagt av flammene.",
-        "Da laget kom ut så det at brannen tok seg kraften opp. – Det er litt skummelt, sier han om hvordan det er å se bildene som nå kommer fra Trondheim spektrum.",
-        "Trondheim Spektrum er en flerbruksarena med plass til 12.000 personer."
+        "Det viser undersøkelser E24 har gjort med bistand fra AI-selskapet Sporet. – Jeg legger meg flat, sier Farahmand til E24.",
+        "Farahmand lover å melde inn alle aksjene han eier til Stortingets register. – Jeg har stort sett forholdt meg i ro, bortsett fra i fjor da jeg solgte en del aksjer for å betale ned lån, sier han.",
+        "Som stortingsrepresentant har Mahmoud Farahmand (H) ved to anledninger stilt spørsmål til statsråder om Solstad Offshore, uten å ha ført opp sitt eget aksjeeierskap i selskapet i Stortingets register.",
+        "Undersøkelser E24 har gjort viser at Farahmand eier, eller har eid, aksjer i minst 12 selskaper som han aldri har meldt inn til Stortingets register."
       ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/trondelag/melding-om-brann-i-trondheim-spektrum-1.18095768",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/bz6kE6rAj-PearNro2wwfA9w8czo2pBq77GX1A1KBUeA",
-      "localImage": "assets/news/ee28cebb35f493.jpg",
-      "score": 12
+      "url": "https://e24.no/boers-og-finans/i/Vxqm4J/broet-stortingets-aksjeregler-legger-meg-flat",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/c48961c4-72a5-34a5-8360-0bbedb910265?fit=crop&h=675&upscale=true&w=1200&s=4a3bf263ffc6ae63241b3f52a25bb5620fce7f64",
+      "localImage": "assets/news/7bd9da216bd6a1.jpg",
+      "score": 17
     },
     {
-      "id": "adb0e549550eef",
-      "category": "Verden",
-      "published": "11.12. 01:57",
-      "publishedISO": "2026-12-11T01:57:03+01:00",
-      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-      "summary": "Thomas Markle, the estranged father of Meghan, Duchess of Sussex, pleaded not guilty on federal charges of possessing child sex abuse images. Watch: BBC inside court as Thomas Markle pleads not guilty. Video, 00:01:34Watch: BBC inside court as Thomas Markle pleads not guilty Up Next.",
+      "id": "14a56c0485494a",
+      "category": "Økonomi",
+      "published": "11.12. 14:11",
+      "publishedISO": "2026-12-11T14:11:25+01:00",
+      "title": "Kutter prisen på fire fond",
+      "summary": "Tre globale indeksfond får en pris på 0,10 prosent, mens et valutasikret fond settes ned til 0,13 prosent. KLP setter ned prisene på fire globale indeksfondEt fond som investerer i mange selskaper for å følge utviklingen i et bestemt aksjemarked.. – Vi har alltid presset prisene på indeksfond. KLP tror at kundene vil spare rundt 13,9 millioner kroner i året. – Det er en årlig rateEt anslag på hvor stort et beløp vil bli i løpet av ett år. basert på markedsverdienDet noe er verdt akkurat nå, ut fra prisen det kan selges for., som svinger hele tiden.",
       "keyPoints": [
-        "Watch: BBC inside court as Thomas Markle pleads not guilty.",
-        "Thomas Markle, the estranged father of Meghan, Duchess of Sussex, pleaded not guilty on federal charges of possessing child sex abuse images.",
-        "The BBC's Shaimaa Khalil was inside the Los Angeles courtroom and breaks down what happened.",
-        "Video, 00:01:21'I am forever grateful' - Turner Prize winner Simeon Barclay Watch: Destruction as tornadoes hit southern US states."
+        "KLP setter ned prisene på fire globale indeksfondEt fond som investerer i mange selskaper for å følge utviklingen i et bestemt aksjemarked.. – Vi har alltid presset prisene på indeksfond.",
+        "KLP tror at kundene vil spare rundt 13,9 millioner kroner i året. – Det er en årlig rateEt anslag på hvor stort et beløp vil bli i løpet av ett år. basert på markedsverdienDet noe er verdt akkurat nå, ut fra prisen det kan selges for., som svinger hele tiden.",
+        "Tre globale indeksfond får en pris på 0,10 prosent, mens et valutasikret fond settes ned til 0,13 prosent.",
+        "Dagen etter svarte Storebrand og satte ned prisen på Storebrand Indeks – Alle Markeder til 0,10 prosent."
       ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b4f5/live/e2048900-f4fc-11f1-8195-9b194497d3ab.jpg",
-      "localImage": "assets/news/adb0e549550eef.jpg",
-      "score": 13
+      "url": "https://e24.no/privatoekonomi/i/yzRQ1x/klp-kutter-prisen-paa-fire-globale-indeksfond",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/6a90438d-1ad8-3a44-83b3-e3590e083727?fit=crop&h=675&upscale=true&w=1200&s=cfbfb53960f47ab1b2b10ec8f61fe97f359fec0f",
+      "localImage": "assets/news/14a56c0485494a.jpg",
+      "score": 16
     },
     {
       "id": "961a50c73cd8b7",
@@ -85,7 +127,70 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/e9f41811-5d46-3bee-90fa-5473d5ca01c1?fit=crop&h=675&upscale=true&w=1200&s=7a33ddd26e6eceea0fba8058cc35158d4c5d4469",
       "localImage": "assets/news/961a50c73cd8b7.jpg",
-      "score": 19
+      "score": 16
+    },
+    {
+      "id": "187f23bc77e121",
+      "category": "Nord-Norge",
+      "published": "11.12. 10:23",
+      "publishedISO": "2026-12-11T10:23:07+01:00",
+      "title": "Anker forlenget varetekt etter politiaksjon mot butikker i Bodø",
+      "summary": "Nord-Troms og Senja tingrett har bestemt at mannen som er siktet for grovt underslag, kan holdes i varetekt fram til 23. desember. Foto: Christian Kråkenes / CHRISTIAN KRAKENES Nord-Troms og Senja tingrett ga torsdag politiet medhold i begjæringen om forlenget varetekt i to uker. To pågrepet etter politiaksjon mot butikker i Bodø Politiet ransaket to dagligvarebutikker i Bodø sentrum og en privatadresse.",
+      "keyPoints": [
+        "To pågrepet etter politiaksjon mot butikker i Bodø Politiet ransaket to dagligvarebutikker i Bodø sentrum og en privatadresse.",
+        "Foto: Christian Kråkenes / CHRISTIAN KRAKENES Nord-Troms og Senja tingrett ga torsdag politiet medhold i begjæringen om forlenget varetekt i to uker.",
+        "Nord-Troms og Senja tingrett har bestemt at mannen som er siktet for grovt underslag, kan holdes i varetekt fram til 23. desember.",
+        "Mannen i 40-årene som er siktet for grovt underslag, varetektsfengsles til lille julaften."
+      ],
+      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/anker-forlenget-varetekt-etter-politiaksjon-mot-butikker-i-bodo-1535707",
+      "source": "nrk.no",
+      "image": "https://gfx.nrk.no/xwRAETwEzs9vMTFDMr4Chg3QBhXHOM1Pm8QWHKoA3E5g",
+      "localImage": "assets/news/187f23bc77e121.jpg",
+      "score": 15
+    },
+    {
+      "id": "76978a0eee08a6",
+      "category": "Økonomi",
+      "published": "11.12. 20:39",
+      "publishedISO": "2026-12-11T20:39:02+01:00",
+      "title": "Entreprenør konkurs: 10 ansatte rammes",
+      "summary": "Bostyrer Gunnar Frogner Dahl opplyser at selskapet hadde 10 ansatte på konkurstidspunktet, som alle er oppsagt. Nylig gikk også Oslo-entreprenør Håndverksteknikk konkurs med 21 ansatte. I høst har også andre Oslo-baserte entreprenører som Trestandard bygg, Cms Bygg og Anlegg konkurs, SRK Byggentreprenør, JK Entreprenør, F8 Entreprenør, og Bærums-entreprenør Bygg Teknikk og Tømrerservice gått konkurs.",
+      "keyPoints": [
+        "I høst har også andre Oslo-baserte entreprenører som Trestandard bygg, Cms Bygg og Anlegg konkurs, SRK Byggentreprenør, JK Entreprenør, F8 Entreprenør, og Bærums-entreprenør Bygg Teknikk og Tømrerservice gått konkurs.",
+        "Nylig gikk også Oslo-entreprenør Håndverksteknikk konkurs med 21 ansatte.",
+        "Bostyrer Gunnar Frogner Dahl opplyser at selskapet hadde 10 ansatte på konkurstidspunktet, som alle er oppsagt.",
+        "Torsdag ble det åpnet konkurs i Jans Byggeservice & Sønn AS ved Søndre Østfold tingrett, ifølge en kunngjøring i Brønnøysundregistrene."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/naeringsliv/i/6PzLq3/entreprenoer-konkurs-10-ansatte-rammes",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/7e7bfd60-69de-3e2c-8997-eeb3f17e1e3f?fit=crop&h=675&upscale=true&w=1200&s=9e50cf51157d6c2163141a58e8e89270c9926ef5",
+      "localImage": "assets/news/76978a0eee08a6.jpg",
+      "score": 13
+    },
+    {
+      "id": "559ca7b4d452ba",
+      "category": "Nord-Norge",
+      "published": "11.12. 17:14",
+      "publishedISO": "2026-12-11T17:14:31+01:00",
+      "title": "Brødrene kjemper nok en gang om gullet: – Det går en del meldinger",
+      "summary": "Det sier Stavanger-gutt og Bodø/Glimt-spiller Sondre Auklend (23) før søndagens seriefinale. – Jeg tror han er veldig sugen på det gullet. Det unner jeg ham, men det er klart jeg heller vil at det skal ende opp i Stavanger, fortsetter Vetle. – Går det mye meldinger mellom Stavanger og Bodø? – Det går en del meldinger, men ikke så mye. Jeg prøver å gjøre han litt vel komfortabel og si til han at «nå er gullet sikret», så håper jeg på at de blir komfortable og går på et bananskall.",
+      "keyPoints": [
+        "Det unner jeg ham, men det er klart jeg heller vil at det skal ende opp i Stavanger, fortsetter Vetle. – Går det mye meldinger mellom Stavanger og Bodø? – Det går en del meldinger, men ikke så mye.",
+        "Jeg prøver å gjøre han litt vel komfortabel og si til han at «nå er gullet sikret», så håper jeg på at de blir komfortable og går på et bananskall.",
+        "Det sier Stavanger-gutt og Bodø/Glimt-spiller Sondre Auklend (23) før søndagens seriefinale. – Jeg tror han er veldig sugen på det gullet.",
+        "Da var det Viking som lå i førersetet før siste serierunde, og tok gullet ett fattig poeng foran Glimt. – Jeg ser for meg at Sondre ikke syns fjoråret var like bra som det du gjorde."
+      ],
+      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/brodrene-kjemper-nok-en-gang-om-gullet-det-gar-en-del-meldinger-1535755",
+      "source": "nrk.no",
+      "image": "https://gfx.nrk.no/uF6bocKFoCd-Dz_ZOAnyMQxRgmVY-UNBrxaYwOIjzFcw",
+      "localImage": "assets/news/559ca7b4d452ba.webp",
+      "score": 13
     },
     {
       "id": "a76b9ee94fe4ba",
@@ -106,112 +211,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/1bff0e71-3bc9-30d8-b9e6-1098be2f317d?fit=crop&h=675&upscale=true&w=1200&s=c700c7eb170ac131619accb290b49d39fa07baf7",
       "localImage": "assets/news/a76b9ee94fe4ba.jpg",
-      "score": 16
-    },
-    {
-      "id": "ef3fbea3d9cea2",
-      "category": "Økonomi",
-      "published": "10.12. 16:02",
-      "publishedISO": "2026-12-10T16:02:33+01:00",
-      "title": "Rentekuttet som aldri kommer",
-      "summary": "Fersk torsk er blitt nesten 35 prosent dyrere på ett år. Og skulle du ønske å kamuflere smaken med rikelige mengder bacon, er det blitt nesten 13 prosent dyrere. Og siste oppdatering viser at årsveksten her klatrer – fra 2,7 prosent i oktober til 3,0 prosent i november.",
-      "keyPoints": [
-        "Og skulle du ønske å kamuflere smaken med rikelige mengder bacon, er det blitt nesten 13 prosent dyrere.",
-        "Fersk torsk er blitt nesten 35 prosent dyrere på ett år.",
-        "Og siste oppdatering viser at årsveksten her klatrer – fra 2,7 prosent i oktober til 3,0 prosent i november.",
-        "Etter flere år med rentejuling skulle vi helst ha vært langt nærmere inflasjonsmålet på 2 prosent."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/ARlAMA/rentekuttet-som-aldri-kommer",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/f1ae59d9-9dad-3d17-a73d-b655cbdeaaf0?fit=crop&h=675&upscale=true&w=1200&s=3777a66b1f4b38def243c3a77903f5eb1445c1f7",
-      "localImage": "assets/news/ef3fbea3d9cea2.jpg",
-      "score": 15
-    },
-    {
-      "id": "a5892ef86de05a",
-      "category": "Økonomi",
-      "published": "10.12. 14:30",
-      "publishedISO": "2026-12-10T14:30:27+01:00",
-      "title": "Prisveksten i USA på 3,7 prosent i november",
-      "summary": "Torsdag ettermiddag la Bureau of Labor Statistics frem inflasjonstall (KPI) i USA: Det var på forhånd ventet at den samlede prisveksten på årsbasis ville ende på 3,7 prosent og kjerneinflasjonen på 2,9 prosent, ifølge en Bloomberg-undersøkelse. – Det var litt bedre tall enn de foregående tre månedene da man har hatt høy kjerneinflasjon. I september i fjor var den samlede prisveksten på 3,7 prosent, mens kjerneinflasjonen var 2,6 prosent. I november trakk blant annet vare- og tjenestepriser opp prisveksten, mens transporttjenestene roet seg fordi energiprisene ikke økte, ifølge Magnussen. – Jeg tror ikke Fed er fornøyd med et tall som viser litt lavere inflasjon.",
-      "keyPoints": [
-        "Torsdag ettermiddag la Bureau of Labor Statistics frem inflasjonstall (KPI) i USA: Det var på forhånd ventet at den samlede prisveksten på årsbasis ville ende på 3,7 prosent og kjerneinflasjonen på 2,9 prosent, ifølge en Bloomberg-undersøkelse. – Det var litt bedre tall enn de foregående tre månedene da man har hatt høy kjerneinflasjon.",
-        "I september i fjor var den samlede prisveksten på 3,7 prosent, mens kjerneinflasjonen var 2,6 prosent.",
-        "I november trakk blant annet vare- og tjenestepriser opp prisveksten, mens transporttjenestene roet seg fordi energiprisene ikke økte, ifølge Magnussen. – Jeg tror ikke Fed er fornøyd med et tall som viser litt lavere inflasjon.",
-        "Fed satte opp renten til intervallet 4,0–4,25 prosent onsdag, noe de aller fleste hadde ventet på forhånd."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/internasjonal-oekonomi/i/3B9nGX/prisveksten-i-usa-steg-til-3-7-prosent-i-november",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/96b1d75b-40d9-3f44-b3a9-0a5552fa1b8d?fit=crop&h=675&upscale=true&w=1200&s=42738371342f4a0a3462f0f32733b483cdf5f955",
-      "localImage": "assets/news/a5892ef86de05a.jpg",
-      "score": 15
-    },
-    {
-      "id": "3fb1fa2c977794",
-      "category": "Økonomi",
-      "published": "09.12. 22:28",
-      "publishedISO": "2026-12-09T22:28:24+01:00",
-      "title": "Trump raser etter renteheving",
-      "summary": "Donald Trump er mildt sagt ikke fornøyd etter at den amerikanske sentralbanken hevet renten. – FedFederal Reserve (navnet på sentralbanken i USA) gjør det de kan for å drepe den potensielt beste økonomien i amerikansk historie, sier han på plattformen Truth Social. Han understreker at sentralbanken heller burde kutte renten, noe han har mast om i lang tid. – De skjønner ikke at suksess ikke fører til økt inflasjon; det er det DUMHET som gjør, skriver han. – LA VÅRT LAND VOKSE SOM ALDRI FØR!, fortsetter Trump. Trump legger på sin side større vekt på at lavere renter kan stimulere økonomien, bidra til økte investeringer og samtidig gjøre den enorme statsgjelden lettere å håndtere.",
-      "keyPoints": [
-        "Han understreker at sentralbanken heller burde kutte renten, noe han har mast om i lang tid. – De skjønner ikke at suksess ikke fører til økt inflasjon; det er det DUMHET som gjør, skriver han. – LA VÅRT LAND VOKSE SOM ALDRI FØR!, fortsetter Trump.",
-        "Donald Trump er mildt sagt ikke fornøyd etter at den amerikanske sentralbanken hevet renten. – FedFederal Reserve (navnet på sentralbanken i USA) gjør det de kan for å drepe den potensielt beste økonomien i amerikansk historie, sier han på plattformen Truth Social.",
-        "Trump legger på sin side større vekt på at lavere renter kan stimulere økonomien, bidra til økte investeringer og samtidig gjøre den enorme statsgjelden lettere å håndtere.",
-        "Renteheving er sentralbankens måte å temme prisveksten på."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/0vKaxM/trump-raser-etter-renteheving",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/340ae9c8-693c-3bd4-99ab-18a783be20b4?fit=crop&h=675&upscale=true&w=1200&s=0a2e34e2b1ede23ccc6972cb38854348682c9407",
-      "localImage": "assets/news/3fb1fa2c977794.jpg",
-      "score": 15
-    },
-    {
-      "id": "4b7ae2acd50738",
-      "category": "Nord-Norge",
-      "published": "09.12. 21:52",
-      "publishedISO": "2026-12-09T21:52:34+01:00",
-      "title": "Holder opplysninger om nye hydrogenferger hemmelig",
-      "summary": "Statens vegvesen holder mye av informasjonen om milliardinvesteringen unna offentligheten. Det er derfor ikke naturlig å stille til intervju.» Slik skal de nye hydrogenfergene se ut når de er ferdig. Fra 1. oktober 2025 skulle helt nye ferger mellom Bodø og Lofoten gå på hydrogen.",
-      "keyPoints": [
-        "Fra 1. oktober 2025 skulle helt nye ferger mellom Bodø og Lofoten gå på hydrogen.",
-        "Statens vegvesen holder mye av informasjonen om milliardinvesteringen unna offentligheten.",
-        "Det er derfor ikke naturlig å stille til intervju.» Slik skal de nye hydrogenfergene se ut når de er ferdig.",
-        "Målet med de nye hydrogenfergene er å gjøre reisen over Vestfjorden mer miljøvennlig."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/trondelag/hydrogenfergene-mellom-bodo-og-lofoten-forsinket-til-2027-1.18036407",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/qvjSBzVNpxIBeVfzImPAagLt32xObt91cXGKDqUXbrJg.jpg",
-      "localImage": "assets/news/4b7ae2acd50738.jpg",
-      "score": 15
-    },
-    {
-      "id": "ac9145fbb4af59",
-      "category": "Nord-Norge",
-      "published": "10.12. 12:33",
-      "publishedISO": "2026-12-10T12:33:15+01:00",
-      "title": "Vil granske milliardanbud i prestisjeprosjekt",
-      "summary": "Stortingspolitiker og partileder Sylvi Listhaug i Fremskrittspartiet er kritisk til manglende informasjon om hydrogenprosjektet. – Vi forventer jo at når det brukes 5 milliarder kroner av våre felles penger, så har vi krav på å få innsyn og informasjon om prosjektet underveis, når pressen eller andre spør om det, konstaterer stortingspolitiker og partileder Sylvi Listhaug i Fremskrittspartiet. NRK har i lang tid gransket prestisjeprosjektet, men det har vært utfordrende å få tilgang til dokumenter og intervju om saken fra Statens vegvesen. – Det virker jo som det er flere ting her som har gått gærent samtidig, konstaterer stortingspolitiker Une Bastholm fra Miljøpartiet de grønne. Stortingspolitiker Une Bastholm fra Miljøpartiet de grønne krever svar fra samferdselsministeren. – Når man har brukt en så stor offentlig sum, så betyr det at man må kunne forvente åpenhet om prosessen og evaluering når ting går galt, sier Bastholm.",
-      "keyPoints": [
-        "Stortingspolitiker og partileder Sylvi Listhaug i Fremskrittspartiet er kritisk til manglende informasjon om hydrogenprosjektet. – Vi forventer jo at når det brukes 5 milliarder kroner av våre felles penger, så har vi krav på å få innsyn og informasjon om prosjektet underveis, når pressen eller andre spør om det, konstaterer stortingspolitiker og partileder Sylvi Listhaug i Fremskrittspartiet.",
-        "NRK har i lang tid gransket prestisjeprosjektet, men det har vært utfordrende å få tilgang til dokumenter og intervju om saken fra Statens vegvesen. – Det virker jo som det er flere ting her som har gått gærent samtidig, konstaterer stortingspolitiker Une Bastholm fra Miljøpartiet de grønne.",
-        "Stortingspolitiker Une Bastholm fra Miljøpartiet de grønne krever svar fra samferdselsministeren. – Når man har brukt en så stor offentlig sum, så betyr det at man må kunne forvente åpenhet om prosessen og evaluering når ting går galt, sier Bastholm.",
-        "Da rederiet Torghatten Nord vant anbudet i 2022, var det, som NRK har omtalt, med et bud som var nesten 1,4 milliarder lavere enn nærmeste konkurrent."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/trondelag/hydrogenfergene-i-lofoten-forsinket_-mdg-og-frp-krever-svar-1.18088352",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/LY-eRhN-C87sNopUGmEAhAJWlWue-PeDSsBVzOigUv5A.jpg",
-      "localImage": "assets/news/ac9145fbb4af59.jpg",
-      "score": 14
+      "score": 13
     }
   ]
 }
