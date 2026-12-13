@@ -1,28 +1,70 @@
 {
-  "updatedAt": "13.12.2026 kl. 03:22",
-  "updatedISO": "2026-12-13T03:22:35.550342+01:00",
+  "updatedAt": "13.12.2026 kl. 17:28",
+  "updatedISO": "2026-12-13T17:28:49.413717+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "cec4251c29858b",
+      "id": "cfa0e6223ffa17",
       "category": "Norge",
-      "published": "12.12. 17:49",
-      "publishedISO": "2026-12-12T17:49:13+01:00",
-      "title": "Sønderknust etter nytt fall – måtte trøstes av Bjørgen",
-      "summary": "TRØSTES: Milla Grosberghaugen Andreassen fikk trøst av Marit Bjørgen etter nok et fall. Det sitter nok litt i hodet at jeg tenker «ikke fall, ikke fall» der, sier hun. – Hvordan skal du jobbe videre med dette? – Jeg tror nok at jeg trenger litt hjelp. Ifølge Andreassen fortalte Bjørgen at hun måtte få ut frustrasjonen, og at de skal ta tak i alle fallene. – Jeg må kanskje ta litt avstand fra sprinten en periode og tenke på noe positivt, sier Andreassen til NRK.",
+      "published": "13.12. 16:23",
+      "publishedISO": "2026-12-13T16:23:48+01:00",
+      "title": "Flere skades i trafikken – men færre mister livet",
+      "summary": "Ingrid er én av flere tusen myke trafikanter som har blitt skadet i trafikken de siste årene. Målet om at flere skal gå og sykle har økt antall skader i trafikken, forteller Torkel Bjørnskau i Transportøkonomisk institutt, (TØI). For mens antallet drepte i trafikken har gått svakt nedover de siste årene, er det altså langt flere som blir skadet. – Bilene er blitt mye mer sikre.",
       "keyPoints": [
-        "TRØSTES: Milla Grosberghaugen Andreassen fikk trøst av Marit Bjørgen etter nok et fall.",
-        "Ifølge Andreassen fortalte Bjørgen at hun måtte få ut frustrasjonen, og at de skal ta tak i alle fallene. – Jeg må kanskje ta litt avstand fra sprinten en periode og tenke på noe positivt, sier Andreassen til NRK.",
-        "Det sitter nok litt i hodet at jeg tenker «ikke fall, ikke fall» der, sier hun. – Hvordan skal du jobbe videre med dette? – Jeg tror nok at jeg trenger litt hjelp.",
-        "Hun fikk trøst av landslagstrener Marit Bjørgen og familien. – Jeg hadde en så god mulighet."
+        "Ingrid er én av flere tusen myke trafikanter som har blitt skadet i trafikken de siste årene.",
+        "For mens antallet drepte i trafikken har gått svakt nedover de siste årene, er det altså langt flere som blir skadet. – Bilene er blitt mye mer sikre.",
+        "Målet om at flere skal gå og sykle har økt antall skader i trafikken, forteller Torkel Bjørnskau i Transportøkonomisk institutt, (TØI).",
+        "Også Oslo skadelegevakt melder om flere skader på sykkel og elsparkesykkel, med rundt 3000 skadde syklister i året. – Vi tenker ofte at eneulykker gir bagatellmessige skader."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/sport/sonderknust-etter-nytt-fall-_-matte-trostes-av-bjorgen-1.18096348",
+      "url": "https://www.nrk.no/sorlandet/flere-skades-i-trafikken-_-men-faerre-mister-livet-1.18089720",
       "source": "nrk.no",
-      "image": "https://gfx.nrk.no/wy2egf2w1bw7SPcB91rTxAYRfUFqRgFC9ystyIfaoGow.jpg",
-      "localImage": "assets/news/cec4251c29858b.jpg",
-      "score": 12
+      "image": "https://gfx.nrk.no/RSa7QcjJMBAyzqFV10uGAQcBSLq4nEOOgmfjKlixvkIQ.jpg",
+      "localImage": "assets/news/cfa0e6223ffa17.jpg",
+      "score": 13
+    },
+    {
+      "id": "08647df097a293",
+      "category": "Verden",
+      "published": "13.12. 05:13",
+      "publishedISO": "2026-12-13T05:13:21+01:00",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "summary": "The BBC's Tom Bateman spoke to a Cuban migrant who was deported to Central African Republic. Read more on Cuban migrants deported by US to Africa. 'My world fell apart' - Cuban migrant deported by US to Central African Republic. Video, 00:01:30'My world fell apart' - Cuban migrant deported by US to Central African Republic Up Next.",
+      "keyPoints": [
+        "Video, 00:01:30'My world fell apart' - Cuban migrant deported by US to Central African Republic Up Next.",
+        "The BBC's Tom Bateman spoke to a Cuban migrant who was deported to Central African Republic.",
+        "Under Trump-administrasjonens såkalte tredjelandsdeportasjonsprogram har migranter blitt deportert fra USA til afrikanske land hvor de ikke har tidligere bånd.",
+        "Video, 00:00:50At scene of Kyiv car bomb attack that killed Ukrainian military chiefs Researcher tells BBC why he wanted to expose security flaws in immigration systems."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e2e9/live/176e4b70-f5c6-11f1-a11e-7d1d67700488.jpg",
+      "localImage": "assets/news/08647df097a293.jpg",
+      "score": 15
+    },
+    {
+      "id": "5bb5a6a1e64a08",
+      "category": "Økonomi",
+      "published": "13.12. 07:06",
+      "publishedISO": "2026-12-13T07:06:58+01:00",
+      "title": "Advarer mot kinesiske elbiler: – Tegn til panikk",
+      "summary": "Møller slår alarm over bølgen av kinesiske biler i det norske markedet. –⁠ Søkt, sier en konkurrent som selv importerer fra Kina. – Vi har gjennom årene blitt mer og mer frustrerte over at det ikke er noen debatt, verken knyttet til sikkerhet eller konkurransekraft, i bilbransjen, sier konsernsjef Petter Hellman i bilimportøren Møller Mobility Group til E24. Møller-gruppen importerer bilmerker som Volkswagen, Audi, Škoda og Cupra, og har siden 1948 importert biler fra det tyske Volkswagen-konsernet. – Hvis man ser på bilindustrien i Norge nå, er det litt tegn til panikk. RSA importerer en lang rekke kinesiske bilmerker og har blant annet solgt over 20.000 biler av merket BYD de siste årene. – Norge er ikke med i EU, og vi har helt andre tollregler enn EU.",
+      "keyPoints": [
+        "Møller-gruppen importerer bilmerker som Volkswagen, Audi, Škoda og Cupra, og har siden 1948 importert biler fra det tyske Volkswagen-konsernet. – Hvis man ser på bilindustrien i Norge nå, er det litt tegn til panikk.",
+        "Møller slår alarm over bølgen av kinesiske biler i det norske markedet. –⁠ Søkt, sier en konkurrent som selv importerer fra Kina. – Vi har gjennom årene blitt mer og mer frustrerte over at det ikke er noen debatt, verken knyttet til sikkerhet eller konkurransekraft, i bilbransjen, sier konsernsjef Petter Hellman i bilimportøren Møller Mobility Group til E24.",
+        "RSA importerer en lang rekke kinesiske bilmerker og har blant annet solgt over 20.000 biler av merket BYD de siste årene. – Norge er ikke med i EU, og vi har helt andre tollregler enn EU.",
+        "Han spår at 80 til 90 prosent av alle elbiler i Norge kommer til å være produsert i Kina i 2030. – De har de beste bilene."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/naeringsliv/i/kMRnKB/advarer-mot-kinesiske-elbiler-tegn-til-panikk",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/7c2734d0-9798-3335-bb11-2e4589348cfe?fit=crop&h=675&upscale=true&w=1200&s=cc1efbe48aa9cbc08202c81f8fff23aab4b8461e",
+      "localImage": "assets/news/5bb5a6a1e64a08.jpg",
+      "score": 14
     },
     {
       "id": "a9428e0909e257",
@@ -43,48 +85,132 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/51c5914b-6d3b-34a1-9ab3-53306c2ed250?fit=crop&h=675&upscale=true&w=1200&s=aae172a7c103d9f78c6d7c1fdbcd163a0b8242c3",
       "localImage": "assets/news/a9428e0909e257.jpg",
-      "score": 16
+      "score": 13
     },
     {
-      "id": "3e5209b9fc8111",
-      "category": "Økonomi",
-      "published": "11.12. 17:09",
-      "publishedISO": "2026-12-11T17:09:31+01:00",
-      "title": "Nytt aksjeregister: – Lar vente på seg",
-      "summary": "Allerede i 2014 fikk regjeringen en marsjordre om å sikre åpenhet om eierskap, men løsningen lar vente på seg, sier hun. Avdelingssjef i konstitusjonell avdeling på Stortinget, Njål Høstmælingen, sier til E24 at et register som oppdateres løpende, forutsetter at også et nytt nasjonalt aksjonærregister kommer på plass. – Per i dag finnes kun Skatteetatens aksjonærregister, som oppdateres én gang i året (per 31.12). Frem til det i Norge etableres et løpende oppdatert aksjonærregister, er man derfor fortsatt avhengig av at løpende oppdateringer legges inn i registeret av representantene selv. – På anmodning fra Stortinget arbeider regjeringen med å få etablert et løpende oppdatert nasjonalt aksjonær­register.",
+      "id": "f0609755054058",
+      "category": "AI",
+      "published": "12.12. 12:14",
+      "publishedISO": "2026-12-12T12:14:55+01:00",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair og Jet2 er blant de siste selskapene som har blitt rammet av en cybersikkerhetshendelse der kundedata har blitt kompromittert. Ryanair sa fredag ​​at et datainnbrudd hos tredjeparts betalingstjeneste Apexx hadde påvirket personopplysningene til rundt 500 000 passasjerer, men ingen betalingsinformasjon hadde fått tilgang. Jet2 sa at 75 000 kunder ble påvirket av sine \"begrensede personlige data\", mens 23 kunder - som alle har blitt kontaktet - fikk tilgang til betalingsopplysninger.",
       "keyPoints": [
-        "Allerede i 2014 fikk regjeringen en marsjordre om å sikre åpenhet om eierskap, men løsningen lar vente på seg, sier hun.",
-        "Avdelingssjef i konstitusjonell avdeling på Stortinget, Njål Høstmælingen, sier til E24 at et register som oppdateres løpende, forutsetter at også et nytt nasjonalt aksjonærregister kommer på plass. – Per i dag finnes kun Skatteetatens aksjonærregister, som oppdateres én gang i året (per 31.12).",
-        "Frem til det i Norge etableres et løpende oppdatert aksjonærregister, er man derfor fortsatt avhengig av at løpende oppdateringer legges inn i registeret av representantene selv. – På anmodning fra Stortinget arbeider regjeringen med å få etablert et løpende oppdatert nasjonalt aksjonær­register.",
-        "I januar 2024 vedtok Stortinget å få på plass strengere regler for rapportering av blant annet aksjeposter."
+        "Ryanair sa fredag ​​at et datainnbrudd hos tredjeparts betalingstjeneste Apexx hadde påvirket personopplysningene til rundt 500 000 passasjerer, men ingen betalingsinformasjon hadde fått tilgang.",
+        "Ryanair og Jet2 er blant de siste selskapene som har blitt rammet av en cybersikkerhetshendelse der kundedata har blitt kompromittert.",
+        "Jet2 sa at 75 000 kunder ble påvirket av sine \"begrensede personlige data\", mens 23 kunder - som alle har blitt kontaktet - fikk tilgang til betalingsopplysninger.",
+        "Apexx bekreftet overfor BBC at de hadde identifisert en \"sikkerhetshendelse\" som hadde påvirket Ryanair- og Jet2-kunder, men sa at den ble \"raskt begrenset\"."
+      ],
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+      "localImage": "assets/news/f0609755054058.png",
+      "score": 12
+    },
+    {
+      "id": "966e7d1d440e81",
+      "category": "Verden",
+      "published": "12.12. 07:02",
+      "publishedISO": "2026-12-12T07:02:14+01:00",
+      "title": "Ukraina og Russland signaliserer støtte til Trump-støttede jule- og nyttårsvåpenhviler",
+      "summary": "USAs president Donald Trump holdt telefonsamtaler med lederne i Russland og Ukraina Både Ukraina og Russland har signalisert sin støtte til foreslåtte våpenhviler over jul- og nyttårsperioden, etter at landenes ledere holdt separate telefonsamtaler med USAs president Donald Trump. På scenen for bilbombeangrepet i Kiev som drepte ukrainske militærsjefer, skrev Trump på Truth Social at Putin under en \"veldig produktiv samtale\" hadde gått med på to våpenhvileperioder fra 31. desember til 2. januar og igjen fra 6. til 8. januar - den ortodokse juletiden i Russland. Han la til: \"Mitt håp er at folket i Russland og Ukraina vil være i stand til å ønske det nye året velkommen og feire ortodoks jul i fred\", og sa at ytterligere våpenhviledatoer 24.-26. desember også var under diskusjon.",
+      "keyPoints": [
+        "USAs president Donald Trump holdt telefonsamtaler med lederne i Russland og Ukraina Både Ukraina og Russland har signalisert sin støtte til foreslåtte våpenhviler over jul- og nyttårsperioden, etter at landenes ledere holdt separate telefonsamtaler med USAs president Donald Trump.",
+        "Han la til: \"Mitt håp er at folket i Russland og Ukraina vil være i stand til å ønske det nye året velkommen og feire ortodoks jul i fred\", og sa at ytterligere våpenhviledatoer 24.-26. desember også var under diskusjon.",
+        "På scenen for bilbombeangrepet i Kiev som drepte ukrainske militærsjefer, skrev Trump på Truth Social at Putin under en \"veldig produktiv samtale\" hadde gått med på to våpenhvileperioder fra 31. desember til 2. januar og igjen fra 6. til 8. januar - den ortodokse juletiden i Russland.",
+        "Zelensky sa senere at Ukraina støttet våpenhvilene «foreslått av den amerikanske presidenten». «Datoene diskuteres fra 24. til 26. desember, fra 31. desember til 2. januar, og fra 6. til 8. januar», skrev han i et innlegg på sosiale medier."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+      "localImage": "assets/news/966e7d1d440e81.jpg",
+      "score": 15
+    },
+    {
+      "id": "c4474bd3039071",
+      "category": "Norge",
+      "published": "13.12. 15:40",
+      "publishedISO": "2026-12-13T15:40:38+01:00",
+      "title": "Martin Uldal vant i Frankrike",
+      "summary": "Martin Uldal fra Birkenes spurtslo Johan-Olav Botn og vant en uhyre spennende fellesstart i verdenscupen i franske Le Grand-Bornand. Uldal spurtslo Johan-Olav Botn og vant fellesstarten i franske Le Grand-Bornand søndag. Til slutt var det Martin Uldal som tok spurten og vant i Frankrike. – Det er imponerende.",
+      "keyPoints": [
+        "Til slutt var det Martin Uldal som tok spurten og vant i Frankrike. – Det er imponerende.",
+        "Martin Uldal fra Birkenes spurtslo Johan-Olav Botn og vant en uhyre spennende fellesstart i verdenscupen i franske Le Grand-Bornand.",
+        "Mot slutten var det Martin Uldal fra Birkenes og Johan-Olav Smørdal Botn som kjempet hardt om seieren.",
+        "Martin Uldal viste muskler – både i spurten og i feiringen."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/sorlandet/martin-uldal-vant-i-frankrike-1.18096504",
+      "source": "nrk.no",
+      "image": "https://gfx.nrk.no/GDCnWlTIGLsKMIUZn2-4RwL5oJHnq7ttADYwbuRUJl9w.jpg",
+      "localImage": "assets/news/c4474bd3039071.jpg",
+      "score": 13
+    },
+    {
+      "id": "664de3a0dbd20b",
+      "category": "Verden",
+      "published": "13.12. 12:33",
+      "publishedISO": "2026-12-13T12:33:40+01:00",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "summary": "Gabe Firment (til venstre) og Blake Miguez vant de to siste kongresskonkurransene i USAs mellomperiode Det republikanske partiet har vunnet de to siste kongresskonkurransene i det amerikanske mellomvalget etter et avrenningsvalg i Louisiana, har BBCs amerikanske mediepartner CBS News anslått. Republikanerne hadde 219 seter i Representantenes hus før mellomårsperioden – som inkluderte én uavhengig som stemte republikaner – sammenlignet med demokratenes 214. Før mellomvalget i 2026 hadde det republikanske partiet 53 seter i Senatet, mens demokratene hadde 45 – to seter ble holdt av uavhengige.",
+      "keyPoints": [
+        "Gabe Firment (til venstre) og Blake Miguez vant de to siste kongresskonkurransene i USAs mellomperiode Det republikanske partiet har vunnet de to siste kongresskonkurransene i det amerikanske mellomvalget etter et avrenningsvalg i Louisiana, har BBCs amerikanske mediepartner CBS News anslått.",
+        "Republikanerne hadde 219 seter i Representantenes hus før mellomperiodene - som inkluderte en uavhengig som stemte republikaneren - sammenlignet med demokratenes 214.",
+        "Før mellomvalget i 2026 hadde det republikanske partiet 53 seter i Senatet, mens demokratene hadde 45 – to seter ble holdt av uavhengige.",
+        "Demokratene hadde allerede sikret seg kontroll over huset etter den nasjonale avstemningen, med lørdagens resultat som ga partiet et flertall på 260-175."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+      "localImage": "assets/news/664de3a0dbd20b.png",
+      "score": 13
+    },
+    {
+      "id": "8e009d0e4dc14f",
+      "category": "Økonomi",
+      "published": "13.12. 10:38",
+      "publishedISO": "2026-12-13T10:38:25+01:00",
+      "title": "Morten Astrup bor i hytteparadis for ultrarike: – Har klart å beholde sjarmen",
+      "summary": "Dette er de eksklusive vintersportsstedene som stiger mest i pris. – Verbier har gått fra å være et feriested der folk sto på ski til en multinasjonal hub med investorer fra hele verden gjennom de siste 30 årene, skriver Morten E. Prisene har vokst 6,7 prosent det siste året. – Verbier klart å beholde sjarmen, sier Astrup og tilskriver det blant annet den tradisjonelle alpinlandsbyen Le Chable nede i dalen og en heis som går 18 timer i døgnet opp til Verbier. Eiendomsutvikling og gode jobbmuligheter gjør at Verbier forblir et sted å bo også, i tillegg til et sted å dra på ferie, ifølge Astrup. – På grunn av både den internasjonale og den lokale skolen har Verbier blitt en helårsdestinasjon der man i skuldersesongene i april, mai, oktober og november gjerne kan kombinere ski, tennis, golf og vannski nede i dalen på samme dag.",
+      "keyPoints": [
+        "Prisene har vokst 6,7 prosent det siste året. – Verbier klart å beholde sjarmen, sier Astrup og tilskriver det blant annet den tradisjonelle alpinlandsbyen Le Chable nede i dalen og en heis som går 18 timer i døgnet opp til Verbier.",
+        "Dette er de eksklusive vintersportsstedene som stiger mest i pris. – Verbier har gått fra å være et feriested der folk sto på ski til en multinasjonal hub med investorer fra hele verden gjennom de siste 30 årene, skriver Morten E.",
+        "Eiendomsutvikling og gode jobbmuligheter gjør at Verbier forblir et sted å bo også, i tillegg til et sted å dra på ferie, ifølge Astrup. – På grunn av både den internasjonale og den lokale skolen har Verbier blitt en helårsdestinasjon der man i skuldersesongene i april, mai, oktober og november gjerne kan kombinere ski, tennis, golf og vannski nede i dalen på samme dag.",
+        "Han sier årsakene til Verbiers popularitet er mange. – Garantert snø hele vinteren i det meste av anlegget selv med betydelig ytterligere oppvarming, en internasjonal skole med 300 elever, gode rammebetingelser for investorer og gründere som ønsker Verbier som base og ikke minst covid, som gjorde det akseptert å ikke alltid være til stede fysisk."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/JnJzVX/nytt-aksjeregister-lar-vente-paa-seg",
+      "url": "https://e24.no/internasjonal-oekonomi/i/GPa9qQ/morten-astrup-bor-i-hytteparadis-for-ultrarike-har-klart-aa-beholde-sjarmen",
       "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/29e61604-767c-38a4-8552-a8deeb1ef3d2?fit=crop&h=675&upscale=true&w=1200&s=4a0b164b891358f8d77891cf410d42a48aad5f2c",
-      "localImage": "assets/news/3e5209b9fc8111.jpg",
-      "score": 14
+      "image": "https://akamai.vgc.no/v2/images/dc1af666-c378-3296-bc22-9b0c1c5af9fa?fit=crop&h=675&upscale=true&w=1200&s=d93f935287b23a366e79ce4b5e227e787045ee08",
+      "localImage": "assets/news/8e009d0e4dc14f.jpg",
+      "score": 12
     },
     {
-      "id": "8c80013ab2f10d",
-      "category": "Økonomi",
-      "published": "12.12. 22:05",
-      "publishedISO": "2026-12-12T22:05:51+01:00",
-      "title": "Delikatesse­forretningen femdobler inntektene i desember",
-      "summary": "Han passerer «fiskeriminister» William Schou, som er i gang med å skjære 230 kilo laks til graving. – De siste seks dagene før jul omsetter vi like mye som en vanlig uke, hver eneste dag, sier Nordeide. – Så når folk sier det er seks dager igjen – det er seks UKER igjen! Nordeide anslår at de femdobler omsetningen i desember. Men akkurat i desember ses det altså lite tegn til at folk sparer på maten.",
+      "id": "3c3d3168ef0c04",
+      "category": "Verden",
+      "published": "13.12. 07:34",
+      "publishedISO": "2026-12-13T07:34:05+01:00",
+      "title": "Serbia explosion: What we know about deadly blast at Prva Iska factory in Barič",
+      "summary": "\"Det er en katastrofe\": Video viser øyeblikkseksplosjonen river gjennom Serbia-eksplosivfabrikken. Etterforskere i Serbia ser på en dødelig eksplosjon ved en eksplosivfabrikk nær hovedstaden Beograd som har drept 13 mennesker og skadet nesten 1800 andre. DIREKTE: Tre dager med sorg begynner etter eksplosjonen i Serbia. Overlevende beskriver at de våkner til skrik og eksplosjoner som gynget hjem Mye av fabrikken ble ødelagt i eksplosjonen. I kjølvannet av eksplosjonene kjørte brannmenn i kapp for å stoppe den resulterende brannen fra å forårsake flere detonasjoner. Frivillige gir madrasser og mat til de som er fordrevet av den serbiske eksplosjonen Prva Iskra-fabrikken ble grunnlagt i 1938 og produserte en rekke eksplosive materialer som ble brukt til militære våpen.",
       "keyPoints": [
-        "Nordeide anslår at de femdobler omsetningen i desember.",
-        "Han passerer «fiskeriminister» William Schou, som er i gang med å skjære 230 kilo laks til graving. – De siste seks dagene før jul omsetter vi like mye som en vanlig uke, hver eneste dag, sier Nordeide. – Så når folk sier det er seks dager igjen – det er seks UKER igjen!",
-        "Men akkurat i desember ses det altså lite tegn til at folk sparer på maten.",
-        "Butikksjef Egil Nordeide ved delikatessebutikken Maschmanns på Skøyen ramser opp de ulike typene ribbe de tilbyr i julestria."
+        "\"Det er en katastrofe\": Video viser øyeblikkseksplosjonen river gjennom Serbia-eksplosivfabrikken. Etterforskere i Serbia ser på en dødelig eksplosjon ved en eksplosivfabrikk nær hovedstaden Beograd som har drept 13 mennesker og skadet nesten 1800 andre.",
+        "DIREKTE: Tre dager med sorg begynner etter eksplosjonen i Serbia. Overlevende beskriver at de våkner til skrik og eksplosjoner som gynget hjem Mye av fabrikken ble ødelagt i eksplosjonen. I kjølvannet av eksplosjonene kjørte brannmenn i kapp for å stoppe den resulterende brannen fra å forårsake flere detonasjoner.",
+        "Frivillige gir madrasser og mat til de som er fordrevet av den serbiske eksplosjonen Prva Iskra-fabrikken ble grunnlagt i 1938 og produserte en rekke eksplosive materialer som ble brukt til militære våpen.",
+        "Hundrevis har blitt evakuert fra hjemmene sine etter den massive eksplosjonen i Barič tidlig på lørdag."
       ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/z0gj04/delikatesseforretningen-femdobler-inntektene-i-desember",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/8fc1d232-94a4-3068-8566-9daf50236611?fit=crop&h=675&upscale=true&w=1200&s=f6b2d4000984ad35e959a4f1a969d9ad6796620f",
-      "localImage": "assets/news/8c80013ab2f10d.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4be6/live/8d606cd0-f6e0-11f1-8195-9b194497d3ab.jpg",
+      "localImage": "assets/news/3c3d3168ef0c04.jpg",
       "score": 12
     }
   ]
