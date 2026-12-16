@@ -1,6 +1,6 @@
 {
-  "updatedAt": "15.12.2026 kl. 23:45",
-  "updatedISO": "2026-12-15T23:45:18.001781+01:00",
+  "updatedAt": "16.12.2026 kl. 11:00",
+  "updatedISO": "2026-12-16T11:00:40.508594+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,6 +22,132 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/OyUW_7UJUmJ3h-WdM82esQ2nlK3BdTSCcwTlb5PCC4JQ",
       "localImage": "assets/news/5075233f2f110c.webp",
+      "score": 14
+    },
+    {
+      "id": "bacc282808d849",
+      "category": "Verden",
+      "published": "16.12. 02:44",
+      "publishedISO": "2026-12-16T02:44:27+01:00",
+      "title": "Watch: G20 exposes rifts between Trump and allies on Russia",
+      "summary": "Video, 00:01:23G20 avslører splid mellom Trump og allierte om Russia Up Next. Video, 00:00:42Trump forsvarer et \"positivt\" forhold til Putin Diplomacy og Trumps merkevarebygging kolliderer på G20-toppmøtet. Video, 00:01:40Diplomati og Trump merkevarebygging kolliderer på G20-toppmøtet 'Noen av dem liker jeg ikke': Trump på G20-ledere Video, 00:00:39'Noen av dem liker jeg ikke': Trump på G20-ledere Se: Prøver Sør-Koreas gratis offisielle AI-chatbot.",
+      "keyPoints": [
+        "Video, 00:01:23G20 exposes rifts between Trump and allies on Russia Up Next.",
+        "Video, 00:01:40Diplomacy and Trump branding collide at G20 summit 'Some of them I do not like': Trump on G20 leaders Video, 00:00:39'Some of them I do not like': Trump on G20 leaders Watch: Trying out South Korea's free official AI chatbot.",
+        "Video, 00:00:42Trump forsvarer et \"positivt\" forhold til Putin Diplomacy og Trumps merkevarebygging kolliderer på G20-toppmøtet.",
+        "Video, 00:02:27En klem, tårer og et budskap om håp - se Joanne Young og Gisèle Pelicots emosjonelle møte Se Joanne Young i BBC-intervju: 'I could have died' Video, 00:04:12Se Joanne Young i BBC-intervju: 'I could have died' Scores drept som jordskjelvet i kinesisk region."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
+      "localImage": "assets/news/bacc282808d849.jpg",
+      "score": 16
+    },
+    {
+      "id": "9efdb797a5728b",
+      "category": "Økonomi",
+      "published": "16.12. 06:33",
+      "publishedISO": "2026-12-16T06:33:33+01:00",
+      "title": "Taiwan-børsen snur kraftig opp",
+      "summary": "Nyhetsbyrået beskriver en handel preget av bekymring for både nye amerikanske rentehevinger og lønnsomheten i de store AI-investeringene. – Vi vil se perioder med jakt på billige aksjer som vil løfte markedet kraftig de kommende dagene frem mot årsskiftet, sier sjefanalytiker i ATFX, Nick Twidale, til Reuters. I Taiwan er MediaTek opp 4,6 prosent, mens TSMC stiger 0,8 prosent. SP 500-indeksen falt 1,3 prosent, Nasdaq gikk ned 0,9 prosent og Dow Jones falt 1,6 prosent.",
+      "keyPoints": [
+        "I Taiwan er MediaTek opp 4,6 prosent, mens TSMC stiger 0,8 prosent.",
+        "Nyhetsbyrået beskriver en handel preget av bekymring for både nye amerikanske rentehevinger og lønnsomheten i de store AI-investeringene. – Vi vil se perioder med jakt på billige aksjer som vil løfte markedet kraftig de kommende dagene frem mot årsskiftet, sier sjefanalytiker i ATFX, Nick Twidale, til Reuters.",
+        "SP 500-indeksen falt 1,3 prosent, Nasdaq gikk ned 0,9 prosent og Dow Jones falt 1,6 prosent.",
+        "Kospi-indeksen stiger 1,3 prosent, mens Tokyo-børsen ligger like over null."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/KLpMP5/taiwan-boersen-snur-kraftig-opp",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/42fdac8c-1ded-306c-84b4-738aff2742b4?fit=crop&h=675&upscale=true&w=1200&s=ecc82129f8bcccb1cad1efbe19cbe337a031f46a",
+      "localImage": "assets/news/9efdb797a5728b.jpg",
+      "score": 28
+    },
+    {
+      "id": "d5f1748ce57b24",
+      "category": "Økonomi",
+      "published": "16.12. 09:30",
+      "publishedISO": "2026-12-16T09:30:28+01:00",
+      "title": "Sveriges sentralbank holder renten i ro",
+      "summary": "Sentralbanken i Sverige (Riksbanken) lar renten ligge uendret på 2 prosent. Det er ventet at også vår sentralbank lar renten ligge i ro. Riksbanken skriver at de venter at renten heves noe inn i 2027, om utsiktene for prisveksten og økonomien står seg.",
+      "keyPoints": [
+        "Det er ventet at også vår sentralbank lar renten ligge i ro.",
+        "Sentralbanken i Sverige (Riksbanken) lar renten ligge uendret på 2 prosent.",
+        "Riksbanken skriver at de venter at renten heves noe inn i 2027, om utsiktene for prisveksten og økonomien står seg.",
+        "Så godt som alle økonomene hadde ventet at renten skulle holdes i ro denne gangen."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/internasjonal-oekonomi/i/qORPxw/sveriges-sentralbank-holder-renten-i-ro",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/2949ebba-8ce6-33b9-9331-2a349d9cae55?fit=crop&h=675&upscale=true&w=1200&s=613aa06d191b45b53af7bd01ff1ce0586d6beb31",
+      "localImage": "assets/news/d5f1748ce57b24.jpg",
+      "score": 22
+    },
+    {
+      "id": "bd4db7760968af",
+      "category": "Økonomi",
+      "published": "15.12. 18:37",
+      "publishedISO": "2026-12-15T18:37:43+01:00",
+      "title": "Stortinget vil overkjøre regjeringen i laksesaker",
+      "summary": "Rett etter børsslutt meldte næringskomiteen på Stortinget at det ligger an til flertall for flere endringer i reguleringer av havbruksnæringen. Selskaper skal kunne overstige maksgrensen med inntil 20 prosent mellom 1. september og 31. mars, så lenge snittet det siste året ikke overstiger maksgrensen. I juni bestemte regjeringen at PO3 fikk rødt lys i trafikklyssystemet, og at produksjonskapasiteten skulle reduseres med 6 prosent.",
+      "keyPoints": [
+        "I juni bestemte regjeringen at PO3 fikk rødt lys i trafikklyssystemet, og at produksjonskapasiteten skulle reduseres med 6 prosent.",
+        "Rett etter børsslutt meldte næringskomiteen på Stortinget at det ligger an til flertall for flere endringer i reguleringer av havbruksnæringen.",
+        "Selskaper skal kunne overstige maksgrensen med inntil 20 prosent mellom 1. september og 31. mars, så lenge snittet det siste året ikke overstiger maksgrensen.",
+        "Forslagene vil først behandles i 2027, men det ligger an til flertall for flere av forslagene med støtte fra Fremskrittspartiet, Høyre, Senterpartiet og Kristelig Folkeparti."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/hav-og-sjoemat/i/WmqRRQ/stortinget-vil-overkjoere-regjeringen-i-laksesaker",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/ea7892f3-d747-3844-8793-13b1fe750183?fit=crop&h=675&upscale=true&w=1200&s=d0e49eea88b3b764a8cd7988de38cfee9dec7d50",
+      "localImage": "assets/news/bd4db7760968af.jpg",
+      "score": 18
+    },
+    {
+      "id": "97398918207c73",
+      "category": "Økonomi",
+      "published": "16.12. 09:57",
+      "publishedISO": "2026-12-16T09:57:25+01:00",
+      "title": "Det norske Ukrainafondet gir lån til bank",
+      "summary": "Statlige Norfund låner ut over 100 millioner fra Ukraina-fondet til en bank i Ukraina. Banken gir også grønne lån til blant annet sol energi og energisparing. Det norske Ukraina-fondet skal trappes opp de neste årene, og får etter planen tilført 3,75 milliarder av regjeringen de neste årene.",
+      "keyPoints": [
+        "Banken gir også grønne lån til blant annet sol energi og energisparing.",
+        "Statlige Norfund låner ut over 100 millioner fra Ukraina-fondet til en bank i Ukraina.",
+        "Det norske Ukraina-fondet skal trappes opp de neste årene, og får etter planen tilført 3,75 milliarder av regjeringen de neste årene.",
+        "Fondet ble opprettet i slutten av 2024 og inngår i det norske Nansen-programmet for støtte til Ukraina."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/7P53M9/det-norske-ukrainafondet-gir-laan-til-bank",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/337b2105-f735-39c7-9cbf-899174d6d877?fit=crop&h=675&upscale=true&w=1200&s=b3d7a874bd8d477e39d0a068f3c8ad71b388b545",
+      "localImage": "assets/news/97398918207c73.png",
+      "score": 17
+    },
+    {
+      "id": "0654b12aa6e0b3",
+      "category": "Økonomi",
+      "published": "16.12. 08:56",
+      "publishedISO": "2026-12-16T08:56:35+01:00",
+      "title": "Blytungt nyboligmarked: – Ingen tegn til bedring",
+      "summary": "Salget av nye boliger i november var 8 prosent lavere enn i samme måned i fjor, ifølge tallene som Boligprodusentenes Forening la frem onsdag morgen. – Vi går snart inn i det femte året med svært lav boligbygging, og ser fortsatt ingen lyspunkter, sier Maria Hoff, konstituert administrerende direktør i Boligprodusentenes Forening, i en uttalelse. De siste tolv månedene har salget og igangsettingen ligget henholdsvis 52 og 48 prosent under beregnet boligbehovPrognosesentret har beregnet årlig boligbehov til å være 28 088 boenheter, som inkluderer studentboliger og omsorgsboliger, som ikke inngår i nyboligstatistikken., ifølge Boligprodusentenes Forening. – Boligunderskuddet fortsetter dermed å vokse, sier Hoff. Regjeringen har hatt som mål å nå 130 000 tillatelser til å sette i gang bygging av nye boliger innen 2030, og kommunal- og moderniseringsminister Bjørnar Skjæran slo i oktober fast at regjeringen kommer til å levere på det. – Regjeringens mål om 130 000 nye boliger innen 2030 blir stadig fjernere.",
+      "keyPoints": [
+        "Salget av nye boliger i november var 8 prosent lavere enn i samme måned i fjor, ifølge tallene som Boligprodusentenes Forening la frem onsdag morgen. – Vi går snart inn i det femte året med svært lav boligbygging, og ser fortsatt ingen lyspunkter, sier Maria Hoff, konstituert administrerende direktør i Boligprodusentenes Forening, i en uttalelse.",
+        "De siste tolv månedene har salget og igangsettingen ligget henholdsvis 52 og 48 prosent under beregnet boligbehovPrognosesentret har beregnet årlig boligbehov til å være 28 088 boenheter, som inkluderer studentboliger og omsorgsboliger, som ikke inngår i nyboligstatistikken., ifølge Boligprodusentenes Forening. – Boligunderskuddet fortsetter dermed å vokse, sier Hoff.",
+        "Regjeringen har hatt som mål å nå 130 000 tillatelser til å sette i gang bygging av nye boliger innen 2030, og kommunal- og moderniseringsminister Bjørnar Skjæran slo i oktober fast at regjeringen kommer til å levere på det. – Regjeringens mål om 130 000 nye boliger innen 2030 blir stadig fjernere.",
+        "Samtidig innfører regjeringen nye klimagasskrav i byggteknisk forskrift og for lån i Husbanken. – Når boligbyggingen allerede er på et så lavt nivå, er det svært uheldig å innføre nye fordyrende krav, sier Hoff."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/naeringsliv/i/Vx1z31/ingen-tegn-til-bedring",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/0d0e509d-7dcb-31d5-833c-b90672cd814d?fit=crop&h=675&upscale=true&w=1200&s=79f4e812bb1a5815bfd322f1503b95357718909e",
+      "localImage": "assets/news/0654b12aa6e0b3.jpg",
       "score": 16
     },
     {
@@ -43,49 +169,28 @@
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
       "localImage": "assets/news/7eb4fc2585a4f5.jpg",
-      "score": 17
+      "score": 15
     },
     {
-      "id": "2dd379d288a4e9",
-      "category": "USA",
-      "published": "14.12. 18:06",
-      "publishedISO": "2026-12-14T18:06:29+01:00",
-      "title": "Why even AI's creators don't fully understand it",
-      "summary": "Antropisk administrerende direktør Dario Amodei fortalte CBSs 60 Minutes at han ikke helt forstår hvordan AI-modeller fungerer. BBCs teknologireporter Chris Vallance forklarer hva han mente og hvorfor selv de som utvikler AI ikke alltid forstår hvordan den tar avgjørelser. Video, 00:01:27Hvorfor selv AI-skaperne ikke helt forstår det. Up Next.",
+      "id": "3852f1b4f47714",
+      "category": "Verden",
+      "published": "15.12. 18:42",
+      "publishedISO": "2026-12-15T18:42:03+01:00",
+      "title": "Watch: Hundreds of prisoners exchanged between Russia and Ukraine",
+      "summary": "Fem hundre krigsfanger fra hver side har blitt utvekslet mellom Russland og Ukraina på den første dagen av en storstilt retur avtalt som en del av fredsforhandlinger. Les mer: Russland og Ukraina innleder krigens største fangeutveksling Se: Folkemengder krysser grensen i større Ukraina-Russland-fangebytte. Video, 00:01:15Se: Massiv leteaksjon etter mineeksplosjon i Vest-Bengal En klem, tårer og et budskap om håp - se Joanne Young og Gisèle Pelicots emosjonelle møte.",
       "keyPoints": [
-        "Video, 00:01:27Why even AI's creators don't fully understand it Up Next.",
-        "BBCs teknologireporter Chris Vallance forklarer hva han mente og hvorfor selv de som utvikler AI ikke alltid forstår hvordan den tar avgjørelser.",
-        "Anthropic CEO Dario Amodei told CBS's 60 Minutes that he doesn't fully understand how AI models work.",
-        "Video, 00:00:50At scene of Kyiv car bomb attack that killed Ukrainian military chiefs Researcher tells BBC why he wanted to expose security flaws in immigration systems."
+        "Fem hundre krigsfanger fra hver side har blitt utvekslet mellom Russland og Ukraina på den første dagen av en storstilt retur avtalt som en del av fredsforhandlinger.",
+        "Les mer: Russland og Ukraina innleder krigens største fangeutveksling Se: Folkemengder krysser grensen i større Ukraina-Russland-fangebytte.",
+        "Video, 00:01:15Se: Massiv leteaksjon etter mineeksplosjon i Vest-Bengal En klem, tårer og et budskap om håp - se Joanne Young og Gisèle Pelicots emosjonelle møte.",
+        "Video, 00:01:06Watch: Trying out South Korea's free official AI chatbot Watch: Massive search operation after mine explosion in West Bengal."
       ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/cjn50d9k45z2o",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7ef/live/a4187530-f7df-11f1-a11e-7d1d67700488.jpg",
-      "localImage": "assets/news/2dd379d288a4e9.jpg",
-      "score": 13
-    },
-    {
-      "id": "bd4db7760968af",
-      "category": "Økonomi",
-      "published": "15.12. 18:37",
-      "publishedISO": "2026-12-15T18:37:43+01:00",
-      "title": "Stortinget vil overkjøre regjeringen i laksesaker",
-      "summary": "Rett etter børsslutt meldte næringskomiteen på Stortinget at det ligger an til flertall for flere endringer i reguleringer av havbruksnæringen. Selskaper skal kunne overstige maksgrensen med inntil 20 prosent mellom 1. september og 31. mars, så lenge snittet det siste året ikke overstiger maksgrensen. I juni bestemte regjeringen at PO3 fikk rødt lys i trafikklyssystemet, og at produksjonskapasiteten skulle reduseres med 6 prosent.",
-      "keyPoints": [
-        "I juni bestemte regjeringen at PO3 fikk rødt lys i trafikklyssystemet, og at produksjonskapasiteten skulle reduseres med 6 prosent.",
-        "Rett etter børsslutt meldte næringskomiteen på Stortinget at det ligger an til flertall for flere endringer i reguleringer av havbruksnæringen.",
-        "Selskaper skal kunne overstige maksgrensen med inntil 20 prosent mellom 1. september og 31. mars, så lenge snittet det siste året ikke overstiger maksgrensen.",
-        "Forslagene vil først behandles i 2027, men det ligger an til flertall for flere av forslagene med støtte fra Fremskrittspartiet, Høyre, Senterpartiet og Kristelig Folkeparti."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/hav-og-sjoemat/i/WmqRRQ/stortinget-vil-overkjoere-regjeringen-i-laksesaker",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/ea7892f3-d747-3844-8793-13b1fe750183?fit=crop&h=675&upscale=true&w=1200&s=d0e49eea88b3b764a8cd7988de38cfee9dec7d50",
-      "localImage": "assets/news/bd4db7760968af.jpg",
-      "score": 20
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
+      "localImage": "assets/news/3852f1b4f47714.jpg",
+      "score": 14
     },
     {
       "id": "0d9d27794eebce",
@@ -106,112 +211,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/c10f954f-3db3-3641-b466-70b90ab7610c?fit=crop&h=675&upscale=true&w=1200&s=7f967c8f7dbe3e581ecf23496ea0551646967761",
       "localImage": "assets/news/0d9d27794eebce.jpg",
-      "score": 16
-    },
-    {
-      "id": "3852f1b4f47714",
-      "category": "Verden",
-      "published": "15.12. 18:42",
-      "publishedISO": "2026-12-15T18:42:03+01:00",
-      "title": "Watch: Hundreds of prisoners exchanged between Russia and Ukraine",
-      "summary": "Fem hundre krigsfanger fra hver side har blitt utvekslet mellom Russland og Ukraina på den første dagen av en storstilt retur avtalt som en del av fredsforhandlinger. Les mer: Russland og Ukraina starter krigens største fangeutveksling Se: Folkemengder krysser grensen i større Ukraina-Russland-fangebytte. Video, 00:01:15Se: Massiv leteaksjon etter mineeksplosjon i Vest-Bengal En klem, tårer og et budskap om håp - se Joanne Young og Gisèle Pelicots emosjonelle møte.",
-      "keyPoints": [
-        "Fem hundre krigsfanger fra hver side har blitt utvekslet mellom Russland og Ukraina på den første dagen av en storstilt retur avtalt som en del av fredsforhandlinger.",
-        "Les mer: Russland og Ukraina starter krigens største fangeutveksling Se: Folkemengder krysser grensen i større Ukraina-Russland-fangebytte.",
-        "Video, 00:01:15Se: Massiv leteaksjon etter mineeksplosjon i Vest-Bengal En klem, tårer og et budskap om håp - se Joanne Young og Gisèle Pelicots emosjonelle møte.",
-        "Video, 00:02:05Forsker forteller BBC hvorfor han ønsket å avsløre sikkerhetsfeil i immigrasjonssystemer Se: Eisenkot er Israels nye statsminister, så hva nå for Netanyahu?"
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
-      "localImage": "assets/news/3852f1b4f47714.jpg",
-      "score": 16
-    },
-    {
-      "id": "6083933848f954",
-      "category": "Økonomi",
-      "published": "15.12. 13:50",
-      "publishedISO": "2026-12-15T13:50:51+01:00",
-      "title": "Bygger milliardluksus på Hafjell",
-      "summary": "Veidekke skal bygge femstjerners hotell, leiligheter og restauranter på Hafjell for over to milliarder kroner. Gaiastova rives fra april neste år, og det nye anlegget på 43.000 kvadratmeter skal stå klart i 2030. – Vi er veldig godt fornøyde med at Veidekke skal være med på å realisere et helt unikt prosjekt i nordisk sammenheng, sier konsernsjef Jimmy Bengtsson i Veidekke ifølge meldingen. Ifølge meldingen skal prosjektet på Hafjell være inspirert av høyfjellsdestinasjoner i Alpene, mens byggeskikken er preget av tradisjoner i Gudbrandsdalen.",
-      "keyPoints": [
-        "Veidekke skal bygge femstjerners hotell, leiligheter og restauranter på Hafjell for over to milliarder kroner.",
-        "Gaiastova rives fra april neste år, og det nye anlegget på 43.000 kvadratmeter skal stå klart i 2030. – Vi er veldig godt fornøyde med at Veidekke skal være med på å realisere et helt unikt prosjekt i nordisk sammenheng, sier konsernsjef Jimmy Bengtsson i Veidekke ifølge meldingen.",
-        "Ifølge meldingen skal prosjektet på Hafjell være inspirert av høyfjellsdestinasjoner i Alpene, mens byggeskikken er preget av tradisjoner i Gudbrandsdalen.",
-        "Det er familieeide Isanor Capital som har bestilt anlegget på Hafjell, gjennom selskapet Gaiastova AS."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/aGW7Gd/bygger-milliardluksus-paa-hafjell",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/f1eea975-6804-3802-be3b-e4bb2263f319?fit=crop&h=675&upscale=true&w=1200&s=da9308c571ff80be25a53aef3baedaa349c34e99",
-      "localImage": "assets/news/6083933848f954.jpg",
-      "score": 16
-    },
-    {
-      "id": "a01bb7db3347a8",
-      "category": "Økonomi",
-      "published": "15.12. 12:25",
-      "publishedISO": "2026-12-15T12:25:57+01:00",
-      "title": "Undersøker KrF etter milliardær­støtte",
-      "summary": "KrF rapporterte ikke hvem som sto bak i alt 2,85 millioner kroner i støtte til partiet i fjor. Partiet har misforstått loven, ifølge generalsekretær Ingunn Ulfsten. – På bakgrunn av at partiet tok kontakt med oss, så undersøker vi saken, opplyser Daniel Giske, sekretariatsleder for Partilovnemnda til E24. KrF opplyser at de ikke rapporterte giverne bak fem donasjoner de mottok i 2025, etter stortingsvalget 8. september: På den offiselle siden Partifinansiering.no er Verso, Safedrive og Daimyo ført opp som givere av henholdsvis 750.000, 700.000 og 200.000 kroner.",
-      "keyPoints": [
-        "KrF rapporterte ikke hvem som sto bak i alt 2,85 millioner kroner i støtte til partiet i fjor.",
-        "KrF opplyser at de ikke rapporterte giverne bak fem donasjoner de mottok i 2025, etter stortingsvalget 8. september: På den offiselle siden Partifinansiering.no er Verso, Safedrive og Daimyo ført opp som givere av henholdsvis 750.000, 700.000 og 200.000 kroner.",
-        "Partiet har misforstått loven, ifølge generalsekretær Ingunn Ulfsten. – På bakgrunn av at partiet tok kontakt med oss, så undersøker vi saken, opplyser Daniel Giske, sekretariatsleder for Partilovnemnda til E24.",
-        "Pengene KrF mottok var en del av et stort pengedryss fra høyresidens rike donorer i forbindelse med stortingsvalget i 2025, der diskusjonen om formuesskatten fikk mye oppmerksomhet."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/lMzE33/undersoeker-krf-etter-milliardaerstoette",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/a60a485f-d6cd-3353-92f5-b63693392380?fit=crop&h=675&upscale=true&w=1200&s=262c70b4081899555d5cadf328dc2e11c6470fe3",
-      "localImage": "assets/news/a01bb7db3347a8.jpg",
-      "score": 15
-    },
-    {
-      "id": "318fc7676d1b3d",
-      "category": "Økonomi",
-      "published": "15.12. 05:05",
-      "publishedISO": "2026-12-15T05:05:57+01:00",
-      "title": "USA signerer handelsavtaler med Vietnam og India på G20",
-      "summary": "USAs president Donald Trump har annonsert midlertidige handelsavtaler med India og Vietnam på sidelinjen av G20-toppmøtet i Miami. USA registrerte et underskudd på varehandelen på 178,3 milliarder dollar med Vietnam i 2025, et gap Trump sa at den nye avtalen ville \"utrydde\". Separat kunngjorde Trump også en midlertidig handelsavtale med India, og beskrev den som \"en av de største avtalene noensinne\".",
-      "keyPoints": [
-        "USAs president Donald Trump har annonsert midlertidige handelsavtaler med India og Vietnam på sidelinjen av G20-toppmøtet i Miami.",
-        "Separat kunngjorde Trump også en midlertidig handelsavtale med India, og beskrev den som \"en av de største avtalene noensinne\".",
-        "USA registrerte et underskudd på varehandelen på 178,3 milliarder dollar med Vietnam i 2025, et gap Trump sa at den nye avtalen ville \"utrydde\".",
-        "Det hvite hus sa også at Vietnam signerte avtaler verdt 19,2 milliarder dollar, inkludert for 20 nye Boeing-fly."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
-      "localImage": "assets/news/318fc7676d1b3d.jpg",
       "score": 14
-    },
-    {
-      "id": "2bf65df4362ec7",
-      "category": "Nord-Norge",
-      "published": "15.12. 22:13",
-      "publishedISO": "2026-12-15T22:13:09+01:00",
-      "title": "Måtte tømme ut over 25.000 liter melk etter at ferga ikke gikk",
-      "summary": "Kyrre Pettersen og Jenny Elisabeth Johansen Pettersen måtte kvitte seg med titusenvis av liter melk etter at ferga til Mindland ikke gikk. For da ferga mellom Tjøtta og Forvik ikke gikk i helga, førte det til at åtte gårder i området ikke fikk levert melka si. Totalt måtte de tømme ut 28.000 liter melk. – Dette er konsekvensen av dårlig ledelse hos fylkeskommunen og Boreal, som gjør at vi blir nødt til å helle ut så mye melk.",
-      "keyPoints": [
-        "Kyrre Pettersen og Jenny Elisabeth Johansen Pettersen måtte kvitte seg med titusenvis av liter melk etter at ferga til Mindland ikke gikk.",
-        "Totalt måtte de tømme ut 28.000 liter melk. – Dette er konsekvensen av dårlig ledelse hos fylkeskommunen og Boreal, som gjør at vi blir nødt til å helle ut så mye melk.",
-        "For da ferga mellom Tjøtta og Forvik ikke gikk i helga, førte det til at åtte gårder i området ikke fikk levert melka si.",
-        "Feilen er nå utbedret og ferga er tilbake i normal drift. – Hovedfartøyet MF «Tjøtta» fikk en teknisk feil i et elektronisk system hvor et kretskort måtte skiftes."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/matte-tomme-ut-over-25000-liter-melk-etter-at-ferga-ikke-gikk-1536134",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/X5OtPY76pIQavkpVza37xwiTC91IG0pMAs1Ny79insgA",
-      "localImage": "assets/news/2bf65df4362ec7.webp",
-      "score": 13
     }
   ]
 }
