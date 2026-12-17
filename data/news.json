@@ -1,6 +1,6 @@
 {
-  "updatedAt": "17.12.2026 kl. 20:24",
-  "updatedISO": "2026-12-17T20:24:08.664093+01:00",
+  "updatedAt": "17.12.2026 kl. 23:59",
+  "updatedISO": "2026-12-17T23:59:36.224778+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -20,7 +20,7 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/militarfly-meldte-om-roykutvikling-landet-trygt-pa-evenes-1536293",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/3yq-EWyvFu8_QcmqrGBQ5g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0261)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9479))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829062923~hmac=e5acb28879e065d3303670e54cb2dea475bd17f89332f095f839eebe27755f36",
+      "image": "https://bilder.nrk.no/3yq-EWyvFu8_QcmqrGBQ5g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0261)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9479))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829065176~hmac=4ac59eebea03c7fe224d968d6a5097c95827d6f86ceec19f856c1b5097f154ef",
       "localImage": "assets/news/6b473fd1a75ba0.jpg",
       "score": 18
     },
@@ -46,45 +46,45 @@
       "score": 17
     },
     {
-      "id": "a052e4c390c4a5",
+      "id": "1dc24016a9d3cb",
       "category": "Verden",
-      "published": "17.12. 19:36",
-      "publishedISO": "2026-12-17T19:36:14+01:00",
-      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-      "summary": "USAs handelsminister Howard Lutnick møtte spørsmål fra Senatets bankkomité midt i økende gransking av Det hvite hus sin tilnærming til kunstig intelligens og dets forhold til brikkeprodusenten Nvidia. Nøkkeløyeblikk: Lutnick grillet i Senatet over Nvidia-chips. Video, 00:01:35Nøkkeløyeblikk: Lutnick grillet i Senatet over Nvidia-chips Up Next. 'Jeg trodde ikke Megaspeed viderekoblede sjetonger til Kina' Video, 00:00:47'Jeg trodde ikke Megaspeed viderekoblede sjetonger til Kina' Hvorfor har TikTok fått en bot på 1,9 milliarder euro?",
+      "published": "17.12. 11:12",
+      "publishedISO": "2026-12-17T11:12:48+01:00",
+      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
+      "summary": "Et offisielt portrett av Mitch McConnell har blitt avduket på den amerikanske hovedstaden da den lengstsittende partilederen i Senatet i historien forbereder seg på å trekke seg etter mer enn fire tiår i kongressen. Høyesterettsdommerne Brett Kavanaugh og Samuel Alito, samt tidligere hustaler Paul Ryan, så da McConnells kone Elaine Chao avduket portrettet. McConnell holder første senattale siden medisinsk permisjon I løpet av sine 42 år som senator spilte McConnell en nøkkelrolle i utformingen av hvordan kongressen utøvde sin makt.",
       "keyPoints": [
-        "Video, 00:01:35Key moments: Lutnick grilled in Senate over Nvidia chips Up Next. 'I did not believe Megaspeed was diverting chips to China' Video, 00:00:47'I did not believe Megaspeed was diverting chips to China' Why has TikTok been fined €1.9bn?",
-        "USAs handelsminister Howard Lutnick møtte spørsmål fra Senatets bankkomité midt i økende gransking av Det hvite hus sin tilnærming til kunstig intelligens og dets forhold til brikkeprodusenten Nvidia.",
-        "Høringen kommer da lovgivere fra begge parter reiste bekymring for håndhevelsen av amerikanske eksportrestriksjoner etter påstander om at avanserte Nvidia-brikker ble ulovlig omdirigert til Kina.",
-        "Video, 00:01:37Watch: Moment Trump's last-minute veto of Epstein bill is read to House BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack."
+        "Et offisielt portrett av Mitch McConnell har blitt avduket på den amerikanske hovedstaden da den lengstsittende partilederen i Senatet i historien forbereder seg på å trekke seg etter mer enn fire tiår i kongressen.",
+        "Høyesterettsdommerne Brett Kavanaugh og Samuel Alito, samt tidligere hustaler Paul Ryan, så da McConnells kone Elaine Chao avduket portrettet.",
+        "McConnell makes first Senate speech since medical leave During his 42 years as a senator, McConnell played a key part in shaping how Congress exercised its power.",
+        "Senatets minoritetsleder Chuck Schumer hyllet også McConnell. \"Det er ingen hemmelighet at Mitch og jeg har vært uenige mange ganger i løpet av årene ..."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg",
-      "localImage": "assets/news/a052e4c390c4a5.jpg",
-      "score": 25
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ee45/live/ffa83c90-f9f7-11f1-8fa1-a54610e984de.jpg",
+      "localImage": "assets/news/1dc24016a9d3cb.jpg",
+      "score": 15
     },
     {
-      "id": "4923a7587d07e1",
+      "id": "5caf3e044317ba",
       "category": "USA",
-      "published": "16.12. 20:39",
-      "publishedISO": "2026-12-16T20:39:48+01:00",
-      "title": "Falling ceiling panel at G20 interrupts Australia prime minister's press conference",
-      "summary": "Australias statsminister Anthony Albanese sin G20-pressekonferanse ble avbrutt tirsdag da et takpanel falt ved Trump National Doral Miami. Den australske lederen lo før han fortsatte og spurte rommet: \"kan vi bare forlate det?\" Fallende takpanel på G20 avbryter Australias statsministers pressekonferanse. Video, 00:00:27 Fallende takpanel på G20 avbryter Australias statsministers pressekonferanse Up Next.",
+      "published": "17.12. 23:41",
+      "publishedISO": "2026-12-17T23:41:04+01:00",
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "summary": "Den amerikanske befolkningen har vokst med sin laveste hastighet i registrert historie det siste året, ettersom flere mennesker forlot landet enn det kom inn. Se: Hvorfor vokser den amerikanske befolkningen med den laveste hastigheten i historien? Video, 00:01:22Se: Hvorfor vokser den amerikanske befolkningen med den laveste hastigheten i historien?",
       "keyPoints": [
-        "Den australske lederen lo før han fortsatte og spurte rommet: \"kan vi bare forlate det?\" Fallende takpanel på G20 avbryter Australias statsministers pressekonferanse.",
-        "Australian Prime Minister Anthony Albanese's G20 press conference was interrupted on Tuesday when a ceiling panel fell at Trump National Doral Miami.",
-        "Video, 00:01:00Hvorfor Trumps G20-pressekonferanse har betydning for Ukraina G20 avslører splid mellom Trump og allierte om Russland.",
-        "Video, 00:01:23G20 avslører splid mellom Trump og allierte om Russlands diplomati og Trumps merkevarebygging kolliderer på G20-toppmøtet."
+        "Watch: Why is the US population growing at its lowest rate in history?",
+        "Den amerikanske befolkningen har vokst med sin laveste hastighet i registrert historie det siste året, ettersom flere mennesker forlot landet enn det kom inn.",
+        "Video, 00:01:35Key moments: Lutnick grilled in Senate over Nvidia chips Why has TikTok been fined €1.9bn?",
+        "Hvis den nedadgående trenden fortsetter neste år, kan USA se befolkningens nedgang for første gang siden de årlige rekordene begynte i år 1900."
       ],
       "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c5742p47dg9po",
+      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a15d/live/d5b13e20-f987-11f1-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/4923a7587d07e1.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/97db/live/0fd216a0-fa6a-11f1-83aa-1be806eb3ef7.jpg",
+      "localImage": "assets/news/5caf3e044317ba.jpg",
       "score": 13
     },
     {
@@ -106,7 +106,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/4aaf4ee8-1f4d-3c24-ae72-f100d258d4cf?fit=crop&h=675&upscale=true&w=1200&s=41de18ceed5ace59e15c1c0fc8e4036d24cdc420",
       "localImage": "assets/news/925f01332e6296.jpg",
-      "score": 21
+      "score": 20
     },
     {
       "id": "4896fa432dbe64",
