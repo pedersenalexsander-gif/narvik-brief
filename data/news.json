@@ -1,6 +1,6 @@
 {
-  "updatedAt": "17.12.2026 kl. 23:59",
-  "updatedISO": "2026-12-17T23:59:36.224778+01:00",
+  "updatedAt": "18.12.2026 kl. 03:03",
+  "updatedISO": "2026-12-18T03:03:49.849805+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,7 +22,7 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/3yq-EWyvFu8_QcmqrGBQ5g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0261)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9479))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829065176~hmac=4ac59eebea03c7fe224d968d6a5097c95827d6f86ceec19f856c1b5097f154ef",
       "localImage": "assets/news/6b473fd1a75ba0.jpg",
-      "score": 18
+      "score": 17
     },
     {
       "id": "914c93ab8cd577",
@@ -43,49 +43,7 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/WO3rtD5k8vbK0WejVbeLegL4L9pWw0c3VwrEsuMQ1WUw.jpg",
       "localImage": "assets/news/914c93ab8cd577.jpg",
-      "score": 17
-    },
-    {
-      "id": "1dc24016a9d3cb",
-      "category": "Verden",
-      "published": "17.12. 11:12",
-      "publishedISO": "2026-12-17T11:12:48+01:00",
-      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-      "summary": "Et offisielt portrett av Mitch McConnell har blitt avduket på den amerikanske hovedstaden da den lengstsittende partilederen i Senatet i historien forbereder seg på å trekke seg etter mer enn fire tiår i kongressen. Høyesterettsdommerne Brett Kavanaugh og Samuel Alito, samt tidligere hustaler Paul Ryan, så da McConnells kone Elaine Chao avduket portrettet. McConnell holder første senattale siden medisinsk permisjon I løpet av sine 42 år som senator spilte McConnell en nøkkelrolle i utformingen av hvordan kongressen utøvde sin makt.",
-      "keyPoints": [
-        "Et offisielt portrett av Mitch McConnell har blitt avduket på den amerikanske hovedstaden da den lengstsittende partilederen i Senatet i historien forbereder seg på å trekke seg etter mer enn fire tiår i kongressen.",
-        "Høyesterettsdommerne Brett Kavanaugh og Samuel Alito, samt tidligere hustaler Paul Ryan, så da McConnells kone Elaine Chao avduket portrettet.",
-        "McConnell makes first Senate speech since medical leave During his 42 years as a senator, McConnell played a key part in shaping how Congress exercised its power.",
-        "Senatets minoritetsleder Chuck Schumer hyllet også McConnell. \"Det er ingen hemmelighet at Mitch og jeg har vært uenige mange ganger i løpet av årene ..."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ee45/live/ffa83c90-f9f7-11f1-8fa1-a54610e984de.jpg",
-      "localImage": "assets/news/1dc24016a9d3cb.jpg",
-      "score": 15
-    },
-    {
-      "id": "5caf3e044317ba",
-      "category": "USA",
-      "published": "17.12. 23:41",
-      "publishedISO": "2026-12-17T23:41:04+01:00",
-      "title": "Watch: Why is the US population growing at its lowest rate in history?",
-      "summary": "Den amerikanske befolkningen har vokst med sin laveste hastighet i registrert historie det siste året, ettersom flere mennesker forlot landet enn det kom inn. Se: Hvorfor vokser den amerikanske befolkningen med den laveste hastigheten i historien? Video, 00:01:22Se: Hvorfor vokser den amerikanske befolkningen med den laveste hastigheten i historien?",
-      "keyPoints": [
-        "Watch: Why is the US population growing at its lowest rate in history?",
-        "Den amerikanske befolkningen har vokst med sin laveste hastighet i registrert historie det siste året, ettersom flere mennesker forlot landet enn det kom inn.",
-        "Video, 00:01:35Key moments: Lutnick grilled in Senate over Nvidia chips Why has TikTok been fined €1.9bn?",
-        "Hvis den nedadgående trenden fortsetter neste år, kan USA se befolkningens nedgang for første gang siden de årlige rekordene begynte i år 1900."
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/97db/live/0fd216a0-fa6a-11f1-83aa-1be806eb3ef7.jpg",
-      "localImage": "assets/news/5caf3e044317ba.jpg",
-      "score": 13
+      "score": 16
     },
     {
       "id": "925f01332e6296",
@@ -127,49 +85,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/4ce25e9e-8520-314a-a1f0-422fdda748c8?fit=crop&h=675&upscale=true&w=1200&s=b9da61a8f524d60fcbc45e357c1f8789f4bdbd53",
       "localImage": "assets/news/4896fa432dbe64.jpg",
-      "score": 20
-    },
-    {
-      "id": "85ff7d79502523",
-      "category": "AI",
-      "published": "17.12. 04:28",
-      "publishedISO": "2026-12-17T04:28:01+01:00",
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "summary": "Også onsdag sa Microsoft-president Brad Smith til BBC at teknologifirmaer «sliter med cyberangrep» og at «neste år vil føles som 10 ganger i år». Selv firmaer med enorme ressurser som Microsoft har problemer med å holde tritt med det nåværende tempoet i AI-drevne cyberangrep, la Smith til. Trump sa onsdag i et innlegg på sosiale medier at han hadde gått med på å la Amazon og Microsoft bli lagt til hans såkalte White House Accord on Super Intelligence.",
-      "keyPoints": [
-        "Også onsdag sa Microsoft-president Brad Smith til BBC at teknologifirmaer «sliter med cyberangrep» og at «neste år vil føles som 10 ganger i år».",
-        "Trump sa onsdag i et innlegg på sosiale medier at han hadde gått med på å la Amazon og Microsoft bli lagt til hans såkalte White House Accord on Super Intelligence.",
-        "Selv firmaer med enorme ressurser som Microsoft har problemer med å holde tritt med det nåværende tempoet i AI-drevne cyberangrep, la Smith til.",
-        "De vil også jobbe med «uavhengige revisorer» for å vurdere om AI-systemene deres fungerer slik de ble designet for å gjøre, og sikre at plattformene deres ikke «hakker eller får tilgang til tekniske systemer på utilsiktede måter». Avtalen kom etter hvert som oppfordringene fra noen tekniske ledere og eksperter vokste om strengere tilsyn med AI og advarsler om den potensielle risikoen den utgjør for menneskeheten."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-      "localImage": "assets/news/85ff7d79502523.jpg",
-      "score": 18
-    },
-    {
-      "id": "53bff129853ee7",
-      "category": "AI",
-      "published": "17.12. 14:05",
-      "publishedISO": "2026-12-17T14:05:17+01:00",
-      "title": "UEFA eEuropean Championship: England's eLions team win tournament",
-      "summary": "Donovan \"Tekkz\" Hunt, på bildet, har spilt Fifa siden han var fem år. Englands eLions spilllag har blitt kronet til mester etter å ha vunnet UEFA eEuropean Championships. eLions-seieren kom etter at den engelske hovedspilleren Donovan \"Tekkz\" Hunt beseiret Portugals João 'Jafonso' Vasconcelos 3-1 i den store finalen i London. Esport ga meg et sted å høre til, sier studenten Tekkz begynte sin seiersrekke, ekstern i turneringen som ble holdt i BBC Studios mot nåværende FC verdensmestere RVPLegend fra Romania og en 6-5 seier sendte ham inn i semifinalen mot tidligere UEFA Champions League-vinner Emre Yilmaz fra Nederland.",
-      "keyPoints": [
-        "Donovan \"Tekkz\" Hunt, på bildet, har spilt Fifa siden han var fem år. Englands eLions spilllag har blitt kronet til mester etter å ha vunnet UEFA eEuropean Championships.",
-        "eLions-seieren kom etter at den engelske hovedspilleren Donovan \"Tekkz\" Hunt beseiret Portugals João 'Jafonso' Vasconcelos 3-1 i den store finalen i London.",
-        "Esport ga meg et sted å høre til, sier studenten Tekkz begynte sin seiersrekke, ekstern i turneringen som ble holdt i BBC Studios mot nåværende FC verdensmestere RVPLegend fra Romania og en 6-5 seier sendte ham inn i semifinalen mot tidligere UEFA Champions League-vinner Emre Yilmaz fra Nederland.",
-        "Seieren er den første individuelle tittelen på seks år for Tekkz, 25, som er et av de største navnene innen konkurransespill fra Fifa og EA Sports FC."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a51/live/d5570660-fa1a-11f1-a380-ff5aea4ad335.jpg",
-      "localImage": "assets/news/53bff129853ee7.jpg",
-      "score": 16
+      "score": 19
     },
     {
       "id": "064f4c623aeaf8",
@@ -190,7 +106,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/734434a2-5d95-3dae-a5cc-a4b5cb06e6d8?fit=crop&h=675&upscale=true&w=1200&s=a67d23a5d106a0c37bf52dba651a1a6ff631881f",
       "localImage": "assets/news/064f4c623aeaf8.jpg",
-      "score": 20
+      "score": 19
     },
     {
       "id": "568900a350f529",
@@ -211,7 +127,91 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/856620dc-1e3e-3f50-bfdf-6ee03973d0be?fit=crop&h=675&upscale=true&w=1200&s=15bc113744fe3acbeb96d7d18745aba0d4030a4f",
       "localImage": "assets/news/568900a350f529.jpg",
-      "score": 18
+      "score": 17
+    },
+    {
+      "id": "8431ecc2f6ee26",
+      "category": "Økonomi",
+      "published": "17.12. 12:16",
+      "publishedISO": "2026-12-17T12:16:58+01:00",
+      "title": "EU gir TikTok smekk på 1,9 milliarder euro",
+      "summary": "Den mener TikTok verken har vurdert eller begrenset risikoen for brukernes fysiske og psykiske helse godt nok. Kommisjonen krever at TikTok endrer utformingen av tjenesten. TikTok har frist til utgangen av mai 2027 med å levere en handlingsplan som viser hvordan selskapet skal rette opp bruddene.",
+      "keyPoints": [
+        "TikTok har frist til utgangen av mai 2027 med å levere en handlingsplan som viser hvordan selskapet skal rette opp bruddene.",
+        "Den mener TikTok verken har vurdert eller begrenset risikoen for brukernes fysiske og psykiske helse godt nok.",
+        "Kommisjonen krever at TikTok endrer utformingen av tjenesten.",
+        "Den viser til offentlig tilgjengelige data som tyder på at 15 prosent av mindreårige brukere tilbringer mer enn fire timer daglig på plattformen."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/internasjonal-oekonomi/i/EbwJ7o/eu-gir-tiktok-smekk-paa-1-9-milliarder-euro",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/805df126-010d-373c-98c6-3fe1f66b1da4?fit=crop&h=675&upscale=true&w=1200&s=878a47fa002a231a202893b16de8fe9956f3ce3f",
+      "localImage": "assets/news/8431ecc2f6ee26.jpg",
+      "score": 15
+    },
+    {
+      "id": "69e7467c247899",
+      "category": "Økonomi",
+      "published": "17.12. 10:07",
+      "publishedISO": "2026-12-17T10:07:13+01:00",
+      "title": "Venter svakere boligprisvekst",
+      "summary": "Norges Bank venter enda lavere vekst i boligprisene neste år. Banken venter nå at boligprisene vil stige med 2,3 prosent neste år. Banken venter at årsveksten tar seg opp utover i prognoseperioden frem til og med 2029, men ikke like mye som i forrige rapport fra september.",
+      "keyPoints": [
+        "Banken venter nå at boligprisene vil stige med 2,3 prosent neste år.",
+        "Norges Bank venter enda lavere vekst i boligprisene neste år.",
+        "Banken venter at årsveksten tar seg opp utover i prognoseperioden frem til og med 2029, men ikke like mye som i forrige rapport fra september.",
+        "Torsdag holdt Norges Bank som ventet renten uendret på 4,5 prosent, etter å ha økt renten to ganger tidligere i år."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/norsk-oekonomi/i/0v4pJJ/venter-boligprisvekst-paa-2-3-prosent-i-2027",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/38d90026-ac2f-386e-92c8-7d973c4af8b0?fit=crop&h=675&upscale=true&w=1200&s=3765218374c28a46c64bd251a4b50005865c5a70",
+      "localImage": "assets/news/69e7467c247899.jpg",
+      "score": 15
+    },
+    {
+      "id": "38820b363d4ec8",
+      "category": "Økonomi",
+      "published": "17.12. 11:47",
+      "publishedISO": "2026-12-17T11:47:09+01:00",
+      "title": "DNB Carnegie og Handelsbanken venter renteheving i mars",
+      "summary": "I etterkant av Norges Banks rentebeslutning tror både handelsbanken og DNB Carnegie at Norges Bank vil heve renten i mars neste år. – Essensen er at Norges Bank venter at inflasjonen vil fortsette å være et problem i 2027, skriver seniorøkonom i DNB Carnegie, Oddmund Berg i et notat. Også Sparebank 1 Markets venter nå en renteheving til neste år. – Vi venter nå at renten økes til 4,75 prosent i mars, og at den holdes uendret på dette nivået gjennom 2027. DNB Carnegie venter at 2028 vil by på til sammen tre kutt, noe som vil bringe renten ned til 4,0 prosent.",
+      "keyPoints": [
+        "I etterkant av Norges Banks rentebeslutning tror både handelsbanken og DNB Carnegie at Norges Bank vil heve renten i mars neste år. – Essensen er at Norges Bank venter at inflasjonen vil fortsette å være et problem i 2027, skriver seniorøkonom i DNB Carnegie, Oddmund Berg i et notat.",
+        "Også Sparebank 1 Markets venter nå en renteheving til neste år. – Vi venter nå at renten økes til 4,75 prosent i mars, og at den holdes uendret på dette nivået gjennom 2027.",
+        "DNB Carnegie venter at 2028 vil by på til sammen tre kutt, noe som vil bringe renten ned til 4,0 prosent.",
+        "Sjeføkonom i Handelsbanken, Marius Gonsholt Hov, skriver at det er vanskelig å tolke Norges Bank på noen annen måte enn at renten skal videre opp. – Vi ser derfor behov for å oppjustere renteprognosen vår og forventer nå at renten heves til 4,75 prosent på rentemøtet i mars, selv om det er en risiko for at rentehevingen kan komme allerede i januar."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/norsk-oekonomi/i/Lo16b9/dnb-carnegie-og-handelsbanken-venter-renteheving-i-mars",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/6bb8138b-2226-317d-a93d-d8265f20b947?fit=crop&h=675&upscale=true&w=1200&s=0498e19a87bdfa38d73dc6c9da8edeb31231482a",
+      "localImage": "assets/news/38820b363d4ec8.jpg",
+      "score": 14
+    },
+    {
+      "id": "4395943bbba91f",
+      "category": "Nord-Norge",
+      "published": "16.12. 17:27",
+      "publishedISO": "2026-12-16T17:27:45+01:00",
+      "title": "Enig om viktig VM-avtale i sommer: Brukte fire måneder på å signere",
+      "summary": "Foto: Hans-Jacob Omre / NRK Nå er de fire partene som skal arrangere alpin-VM i i Narvik i 2029 enige om den viktige firepartsavtalen. Men først mandag 14. desember, nesten fire måneder senere, kom den siste underskriften på plass. – Det er ikke noe dramatikk rundt det, sier Andersen. Han forklarer tidsbruken med at fire travle parter skulle bli enige om den endelige ordlyden i avtalen.",
+      "keyPoints": [
+        "Men først mandag 14. desember, nesten fire måneder senere, kom den siste underskriften på plass. – Det er ikke noe dramatikk rundt det, sier Andersen.",
+        "Foto: Hans-Jacob Omre / NRK Nå er de fire partene som skal arrangere alpin-VM i i Narvik i 2029 enige om den viktige firepartsavtalen.",
+        "Han forklarer tidsbruken med at fire travle parter skulle bli enige om den endelige ordlyden i avtalen.",
+        "Også han avviser at det har vært nye gnisninger mellom partene. – Det er en relativt udramatisk prosess med fire parter og formuleringer, sier Frantzen."
+      ],
+      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/enig-om-viktig-vm-avtale-i-sommer-brukte-fire-maneder-pa-a-signere-1536177",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/lJpvHfdKWHH3lbj06nEs_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829065153~hmac=c59e049617e8391232c71c6888edda3189145c69294d836261be1c6dce4a0532",
+      "localImage": "assets/news/4395943bbba91f.jpg",
+      "score": 14
     }
   ]
 }
