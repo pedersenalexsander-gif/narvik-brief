@@ -1,6 +1,6 @@
 {
-  "updatedAt": "18.12.2026 kl. 03:03",
-  "updatedISO": "2026-12-18T03:03:49.849805+01:00",
+  "updatedAt": "18.12.2026 kl. 09:17",
+  "updatedISO": "2026-12-18T09:17:27.629520+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -20,9 +20,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/militarfly-meldte-om-roykutvikling-landet-trygt-pa-evenes-1536293",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/3yq-EWyvFu8_QcmqrGBQ5g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0261)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9479))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829065176~hmac=4ac59eebea03c7fe224d968d6a5097c95827d6f86ceec19f856c1b5097f154ef",
+      "image": "https://bilder.nrk.no/3yq-EWyvFu8_QcmqrGBQ5g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0261)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9479))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829116335~hmac=cf670863c0478f35e0535c76b3d8a523306d0e9601057de9b71a0d0cc0ca3638",
       "localImage": "assets/news/6b473fd1a75ba0.jpg",
-      "score": 17
+      "score": 16
     },
     {
       "id": "914c93ab8cd577",
@@ -43,7 +43,7 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/WO3rtD5k8vbK0WejVbeLegL4L9pWw0c3VwrEsuMQ1WUw.jpg",
       "localImage": "assets/news/914c93ab8cd577.jpg",
-      "score": 16
+      "score": 15
     },
     {
       "id": "925f01332e6296",
@@ -64,7 +64,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/4aaf4ee8-1f4d-3c24-ae72-f100d258d4cf?fit=crop&h=675&upscale=true&w=1200&s=41de18ceed5ace59e15c1c0fc8e4036d24cdc420",
       "localImage": "assets/news/925f01332e6296.jpg",
-      "score": 20
+      "score": 18
     },
     {
       "id": "4896fa432dbe64",
@@ -85,7 +85,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/4ce25e9e-8520-314a-a1f0-422fdda748c8?fit=crop&h=675&upscale=true&w=1200&s=b9da61a8f524d60fcbc45e357c1f8789f4bdbd53",
       "localImage": "assets/news/4896fa432dbe64.jpg",
-      "score": 19
+      "score": 18
     },
     {
       "id": "064f4c623aeaf8",
@@ -106,7 +106,28 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/734434a2-5d95-3dae-a5cc-a4b5cb06e6d8?fit=crop&h=675&upscale=true&w=1200&s=a67d23a5d106a0c37bf52dba651a1a6ff631881f",
       "localImage": "assets/news/064f4c623aeaf8.jpg",
-      "score": 19
+      "score": 18
+    },
+    {
+      "id": "db50b81db858ff",
+      "category": "Økonomi",
+      "published": "18.12. 09:04",
+      "publishedISO": "2026-12-18T09:04:19+01:00",
+      "title": "Kan oppgangen på Oslo Børs fortsette?",
+      "summary": "I skrivende stund er Hovedindeksen på Oslo Børs opp 27 prosent hittil i år. Årets oppgang kommer på toppen av flere år med solid avkastning på Oslo Børs. De fleste kurser er 15 minutter forsinket (abonnenter kan aktivere sanntidskurser for Oslo Børs).",
+      "keyPoints": [
+        "I skrivende stund er Hovedindeksen på Oslo Børs opp 27 prosent hittil i år.",
+        "De fleste kurser er 15 minutter forsinket (abonnenter kan aktivere sanntidskurser for Oslo Børs).",
+        "Årets oppgang kommer på toppen av flere år med solid avkastning på Oslo Børs.",
+        "Det var imidlertid etter et fall på 52 prosent året før, slik at børsen fremdeles var solid under sin daværende rekordnotering."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/EbwWqK/kan-oppgangen-paa-oslo-boers-fortsette",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/27bf0654-f13a-3557-990f-8b27c272e764?fit=crop&h=675&upscale=true&w=1200&s=fe0b415a1ffa76bc00f1b58b5caf3386017822dc",
+      "localImage": "assets/news/db50b81db858ff.jpg",
+      "score": 17
     },
     {
       "id": "568900a350f529",
@@ -127,28 +148,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/856620dc-1e3e-3f50-bfdf-6ee03973d0be?fit=crop&h=675&upscale=true&w=1200&s=15bc113744fe3acbeb96d7d18745aba0d4030a4f",
       "localImage": "assets/news/568900a350f529.jpg",
-      "score": 17
-    },
-    {
-      "id": "8431ecc2f6ee26",
-      "category": "Økonomi",
-      "published": "17.12. 12:16",
-      "publishedISO": "2026-12-17T12:16:58+01:00",
-      "title": "EU gir TikTok smekk på 1,9 milliarder euro",
-      "summary": "Den mener TikTok verken har vurdert eller begrenset risikoen for brukernes fysiske og psykiske helse godt nok. Kommisjonen krever at TikTok endrer utformingen av tjenesten. TikTok har frist til utgangen av mai 2027 med å levere en handlingsplan som viser hvordan selskapet skal rette opp bruddene.",
-      "keyPoints": [
-        "TikTok har frist til utgangen av mai 2027 med å levere en handlingsplan som viser hvordan selskapet skal rette opp bruddene.",
-        "Den mener TikTok verken har vurdert eller begrenset risikoen for brukernes fysiske og psykiske helse godt nok.",
-        "Kommisjonen krever at TikTok endrer utformingen av tjenesten.",
-        "Den viser til offentlig tilgjengelige data som tyder på at 15 prosent av mindreårige brukere tilbringer mer enn fire timer daglig på plattformen."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/internasjonal-oekonomi/i/EbwJ7o/eu-gir-tiktok-smekk-paa-1-9-milliarder-euro",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/805df126-010d-373c-98c6-3fe1f66b1da4?fit=crop&h=675&upscale=true&w=1200&s=878a47fa002a231a202893b16de8fe9956f3ce3f",
-      "localImage": "assets/news/8431ecc2f6ee26.jpg",
-      "score": 15
+      "score": 16
     },
     {
       "id": "69e7467c247899",
@@ -169,49 +169,49 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/38d90026-ac2f-386e-92c8-7d973c4af8b0?fit=crop&h=675&upscale=true&w=1200&s=3765218374c28a46c64bd251a4b50005865c5a70",
       "localImage": "assets/news/69e7467c247899.jpg",
-      "score": 15
+      "score": 14
     },
     {
-      "id": "38820b363d4ec8",
+      "id": "e0e8203c85ff73",
       "category": "Økonomi",
-      "published": "17.12. 11:47",
-      "publishedISO": "2026-12-17T11:47:09+01:00",
-      "title": "DNB Carnegie og Handelsbanken venter renteheving i mars",
-      "summary": "I etterkant av Norges Banks rentebeslutning tror både handelsbanken og DNB Carnegie at Norges Bank vil heve renten i mars neste år. – Essensen er at Norges Bank venter at inflasjonen vil fortsette å være et problem i 2027, skriver seniorøkonom i DNB Carnegie, Oddmund Berg i et notat. Også Sparebank 1 Markets venter nå en renteheving til neste år. – Vi venter nå at renten økes til 4,75 prosent i mars, og at den holdes uendret på dette nivået gjennom 2027. DNB Carnegie venter at 2028 vil by på til sammen tre kutt, noe som vil bringe renten ned til 4,0 prosent.",
+      "published": "18.12. 09:08",
+      "publishedISO": "2026-12-18T09:08:11+01:00",
+      "title": "Når politiet ikke får etterforske, vinner de kriminelle",
+      "summary": "E24 har blant annet vist hvordan et nettverk med svenske og norske kriminelle fungerer på innsiden, og hvordan de driver med ulike former for kriminalitet i Norge. Når politiet ikke har kapasitet til å etterforske disse sakene, risikerer vi at kriminelle nettverk får fortsette virksomheten. Det mest bekymringsfulle er at vi gradvis venner oss til at politiet må legge bort saker uten å etterforske dem.",
       "keyPoints": [
-        "I etterkant av Norges Banks rentebeslutning tror både handelsbanken og DNB Carnegie at Norges Bank vil heve renten i mars neste år. – Essensen er at Norges Bank venter at inflasjonen vil fortsette å være et problem i 2027, skriver seniorøkonom i DNB Carnegie, Oddmund Berg i et notat.",
-        "Også Sparebank 1 Markets venter nå en renteheving til neste år. – Vi venter nå at renten økes til 4,75 prosent i mars, og at den holdes uendret på dette nivået gjennom 2027.",
-        "DNB Carnegie venter at 2028 vil by på til sammen tre kutt, noe som vil bringe renten ned til 4,0 prosent.",
-        "Sjeføkonom i Handelsbanken, Marius Gonsholt Hov, skriver at det er vanskelig å tolke Norges Bank på noen annen måte enn at renten skal videre opp. – Vi ser derfor behov for å oppjustere renteprognosen vår og forventer nå at renten heves til 4,75 prosent på rentemøtet i mars, selv om det er en risiko for at rentehevingen kan komme allerede i januar."
+        "Når politiet ikke har kapasitet til å etterforske disse sakene, risikerer vi at kriminelle nettverk får fortsette virksomheten.",
+        "Det mest bekymringsfulle er at vi gradvis venner oss til at politiet må legge bort saker uten å etterforske dem.",
+        "E24 har blant annet vist hvordan et nettverk med svenske og norske kriminelle fungerer på innsiden, og hvordan de driver med ulike former for kriminalitet i Norge.",
+        "E24s artikkelserie «Gjengenes krigskasse» viser frem sammenhengen mellom de kriminelle gjengene og den økonomiske kriminaliteten som rammer norske privatpersoner, bedrifter og staten."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/norsk-oekonomi/i/Lo16b9/dnb-carnegie-og-handelsbanken-venter-renteheving-i-mars",
+      "url": "https://e24.no/naeringsliv/i/j3zLJb/naar-politiet-ikke-faar-etterforske-vinner-de-kriminelle",
       "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/6bb8138b-2226-317d-a93d-d8265f20b947?fit=crop&h=675&upscale=true&w=1200&s=0498e19a87bdfa38d73dc6c9da8edeb31231482a",
-      "localImage": "assets/news/38820b363d4ec8.jpg",
-      "score": 14
+      "image": "https://akamai.vgc.no/v2/images/db3f06a0-58b5-3664-bfc6-33d022a94a14?fit=crop&h=675&upscale=true&w=1200&s=c5cea3367e851bb860a24b5dba022d383fb97dd3",
+      "localImage": "assets/news/e0e8203c85ff73.jpg",
+      "score": 13
     },
     {
-      "id": "4395943bbba91f",
-      "category": "Nord-Norge",
-      "published": "16.12. 17:27",
-      "publishedISO": "2026-12-16T17:27:45+01:00",
-      "title": "Enig om viktig VM-avtale i sommer: Brukte fire måneder på å signere",
-      "summary": "Foto: Hans-Jacob Omre / NRK Nå er de fire partene som skal arrangere alpin-VM i i Narvik i 2029 enige om den viktige firepartsavtalen. Men først mandag 14. desember, nesten fire måneder senere, kom den siste underskriften på plass. – Det er ikke noe dramatikk rundt det, sier Andersen. Han forklarer tidsbruken med at fire travle parter skulle bli enige om den endelige ordlyden i avtalen.",
+      "id": "f2878b96a07d5a",
+      "category": "Økonomi",
+      "published": "18.12. 09:02",
+      "publishedISO": "2026-12-18T09:02:58+01:00",
+      "title": "Leder bedragerienhet: – Vi ligger langt bak",
+      "summary": "Jacob Kristiansen leder Seksjon for cyberkriminalitet og digitale spor i Sør-Øst politidistrikt. Ved utgangen av august 2026 var det registrert 37 prosent flere bedragerier enn samme periode året før, skriver Riksadvokaten. Nå er bevisene i større grad i de digitale sporene. – Der ligger vi langt bak, både når det gjelder å bruke teknologi og å tolke informasjon fra mobiltelefoner og forstå det.",
       "keyPoints": [
-        "Men først mandag 14. desember, nesten fire måneder senere, kom den siste underskriften på plass. – Det er ikke noe dramatikk rundt det, sier Andersen.",
-        "Foto: Hans-Jacob Omre / NRK Nå er de fire partene som skal arrangere alpin-VM i i Narvik i 2029 enige om den viktige firepartsavtalen.",
-        "Han forklarer tidsbruken med at fire travle parter skulle bli enige om den endelige ordlyden i avtalen.",
-        "Også han avviser at det har vært nye gnisninger mellom partene. – Det er en relativt udramatisk prosess med fire parter og formuleringer, sier Frantzen."
+        "Nå er bevisene i større grad i de digitale sporene. – Der ligger vi langt bak, både når det gjelder å bruke teknologi og å tolke informasjon fra mobiltelefoner og forstå det.",
+        "Jacob Kristiansen leder Seksjon for cyberkriminalitet og digitale spor i Sør-Øst politidistrikt.",
+        "Ved utgangen av august 2026 var det registrert 37 prosent flere bedragerier enn samme periode året før, skriver Riksadvokaten.",
+        "120.000 bedragerianmeldelser er henlagt i samme periode. «Manglende opplysninger om gjerningsperson» er den mest brukte koden, og ble i fjor benyttet i 38 prosent av henleggelsene."
       ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/enig-om-viktig-vm-avtale-i-sommer-brukte-fire-maneder-pa-a-signere-1536177",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/lJpvHfdKWHH3lbj06nEs_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829065153~hmac=c59e049617e8391232c71c6888edda3189145c69294d836261be1c6dce4a0532",
-      "localImage": "assets/news/4395943bbba91f.jpg",
-      "score": 14
+      "url": "https://e24.no/naeringsliv/i/0vKQ3B/leder-bedragerienhet-vi-ligger-langt-bak",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/db72c13a-d525-373c-bc5d-d58d9936a52b?fit=crop&h=675&upscale=true&w=1200&s=1b614c9172f10d98dd8bf0a29caa6c72f75354a5",
+      "localImage": "assets/news/f2878b96a07d5a.jpg",
+      "score": 13
     }
   ]
 }
