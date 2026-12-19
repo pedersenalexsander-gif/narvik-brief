@@ -1,49 +1,28 @@
 {
-  "updatedAt": "19.12.2026 kl. 09:28",
-  "updatedISO": "2026-12-19T09:28:58.795103+01:00",
+  "updatedAt": "19.12.2026 kl. 15:31",
+  "updatedISO": "2026-12-19T15:31:04.647048+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "18dc5313f4dff2",
+      "id": "f13161644c0ec2",
       "category": "Norge",
-      "published": "18.12. 18:55",
-      "publishedISO": "2026-12-18T18:55:00+01:00",
-      "title": "Vedum gir seg: – Et enormt privilegium",
-      "summary": "GIR SEG: Trygve Slagsvold Vedum gir seg som partileder i Senterpartiet etter en årrekke i sjefsstolen. Det har vært et enormt privilegium, sier Vedum til NRK. – Og så er jeg så heldig at jeg fortsatt er like engasjert som før. Trygve Slagsvold Vedum (Sp) gir seg som partileder til våren.",
+      "published": "19.12. 13:11",
+      "publishedISO": "2026-12-19T13:11:25+01:00",
+      "title": "Politiet: – Svært glatt på veiene",
+      "summary": "Ifølge Hillveg ligger temperaturene jevnt over 0 grader, og det er ganske glatt i øvre deler av Telemark og Buskerud. – Det ble sendt ut gult farevarsel for snø i går, og er ventet større mengder nedbør gjennom helgen. Begge fremsto uskadd. – Det er svært glatt på strekningen, og dette antas å være grunnen til ulykken, opplyste Victoria Hillveg. Patruljene på jobb melder om svært krevende kjøreforhold ute på veiene, opplyser politiet i sine kanaler.",
       "keyPoints": [
-        "Det har vært et enormt privilegium, sier Vedum til NRK. – Og så er jeg så heldig at jeg fortsatt er like engasjert som før.",
-        "GIR SEG: Trygve Slagsvold Vedum gir seg som partileder i Senterpartiet etter en årrekke i sjefsstolen.",
-        "Nå varsler Trygve Slagsvold Vedum at tiden som partileder er over.",
-        "Vedum overtok Sp i 2014 og er i dag den av partilederne på Stortinget som har sittet lengst."
+        "Patruljene på jobb melder om svært krevende kjøreforhold ute på veiene, opplyser politiet i sine kanaler.",
+        "Ifølge Hillveg ligger temperaturene jevnt over 0 grader, og det er ganske glatt i øvre deler av Telemark og Buskerud. – Det ble sendt ut gult farevarsel for snø i går, og er ventet større mengder nedbør gjennom helgen.",
+        "Begge fremsto uskadd. – Det er svært glatt på strekningen, og dette antas å være grunnen til ulykken, opplyste Victoria Hillveg.",
+        "Mange mennesker på veiene og i byene, så det er lurt å beregne litt ekstra tid og være obs på kjøreforholdene.Det sier operasjonsleder i Sør-Øst politidistrikt, Victoria Hillveg."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/vedum-gir-seg-et-enormt-privilegium-1536502",
+      "url": "https://www.nrk.no/artikkel/politiet-svart-glatt-pa-veiene-1536550",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/LvzOpt2zebLhViDa1EAnoA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829176649~hmac=82bcac253bef609ae1f2a49ba926b81420eac75ac8824c97ae8f2669e51f7c94",
-      "localImage": "assets/news/18dc5313f4dff2.webp",
-      "score": 15
-    },
-    {
-      "id": "d0c195bb0fba8b",
-      "category": "Økonomi",
-      "published": "18.12. 19:06",
-      "publishedISO": "2026-12-18T19:06:51+01:00",
-      "title": "Nvidia snakket med Trumps menn dagen etter Huang-oppsigelse",
-      "summary": "Der skriver Nvidia-styret at de begynte å snakke med Trump-administrasjonen dagen etter Huang leverte oppsigelsen sin 11. november. Styret snakket også med etterretningssjef Jay Clayton og finansminister Scott Bessent fra 12 til 16 november om «selskapets rolle i nasjonal og økonomisk sikkerhet». En representant for styret snakket også med sikkerhetsrådgiveren til visepresident JD Vance, Cliff Sims, den 22. november – samme dag som styret vedtok å gjeninsette Huang.",
-      "keyPoints": [
-        "Der skriver Nvidia-styret at de begynte å snakke med Trump-administrasjonen dagen etter Huang leverte oppsigelsen sin 11. november.",
-        "En representant for styret snakket også med sikkerhetsrådgiveren til visepresident JD Vance, Cliff Sims, den 22. november – samme dag som styret vedtok å gjeninsette Huang.",
-        "Styret snakket også med etterretningssjef Jay Clayton og finansminister Scott Bessent fra 12 til 16 november om «selskapets rolle i nasjonal og økonomisk sikkerhet».",
-        "Jensen Huang trakk seg som Nvidia-sjef og gjorde comeback kun elleve dager senere – med president Donald Trumps velsignelse."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/qORQKm/nvidia-snakket-med-trumps-menn-dagen-etter-huang-oppsigelse",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/4d3991fc-a7bb-366a-a5b4-8475d291a7ae?fit=crop&h=675&upscale=true&w=1200&s=b7265299c066c98729428827e0a896b9badcc4ee",
-      "localImage": "assets/news/d0c195bb0fba8b.jpg",
-      "score": 19
+      "image": "https://bilder.nrk.no/EpZFBwZuIyTD8Unk3qEzgA?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829221774~hmac=ae070df06979196b502c62a81ea7ddf20d1e2fd6b101e0394d2e354192bde079",
+      "localImage": "assets/news/f13161644c0ec2.jpg",
+      "score": 13
     },
     {
       "id": "159dbc81c43530",
@@ -64,7 +43,49 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/fe0b813d-3c06-39ba-8486-aa06dd0029a7?fit=crop&h=675&upscale=true&w=1200&s=12055b6ec44bea0c35a4494e0473e373bb96904c",
       "localImage": "assets/news/159dbc81c43530.jpg",
-      "score": 18
+      "score": 17
+    },
+    {
+      "id": "d0c195bb0fba8b",
+      "category": "Økonomi",
+      "published": "18.12. 19:06",
+      "publishedISO": "2026-12-18T19:06:51+01:00",
+      "title": "Nvidia snakket med Trumps menn dagen etter Huang-oppsigelse",
+      "summary": "Der skriver Nvidia-styret at de begynte å snakke med Trump-administrasjonen dagen etter Huang leverte oppsigelsen sin 11. november. Styret snakket også med etterretningssjef Jay Clayton og finansminister Scott Bessent fra 12 til 16 november om «selskapets rolle i nasjonal og økonomisk sikkerhet». En representant for styret snakket også med sikkerhetsrådgiveren til visepresident JD Vance, Cliff Sims, den 22. november – samme dag som styret vedtok å gjeninsette Huang.",
+      "keyPoints": [
+        "Der skriver Nvidia-styret at de begynte å snakke med Trump-administrasjonen dagen etter Huang leverte oppsigelsen sin 11. november.",
+        "En representant for styret snakket også med sikkerhetsrådgiveren til visepresident JD Vance, Cliff Sims, den 22. november – samme dag som styret vedtok å gjeninsette Huang.",
+        "Styret snakket også med etterretningssjef Jay Clayton og finansminister Scott Bessent fra 12 til 16 november om «selskapets rolle i nasjonal og økonomisk sikkerhet».",
+        "Jensen Huang trakk seg som Nvidia-sjef og gjorde comeback kun elleve dager senere – med president Donald Trumps velsignelse."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/qORQKm/nvidia-snakket-med-trumps-menn-dagen-etter-huang-oppsigelse",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/4d3991fc-a7bb-366a-a5b4-8475d291a7ae?fit=crop&h=675&upscale=true&w=1200&s=b7265299c066c98729428827e0a896b9badcc4ee",
+      "localImage": "assets/news/d0c195bb0fba8b.jpg",
+      "score": 17
+    },
+    {
+      "id": "3faf6c23641486",
+      "category": "Økonomi",
+      "published": "19.12. 10:23",
+      "publishedISO": "2026-12-19T10:23:40+01:00",
+      "title": "Oljefondssjefen tiet om podkastgjestens fengselsdom",
+      "summary": "Finansmann Michael Milken var en av inspirasjonskildene bak filmfiguren Gordon Gekko i filmen «Wall Street» fra 1987, ifølge New York Times. Men i løpet av den nesten 40 minutter lange podkasten nevnte ikke Tangen dommen med ett ord. Oljefondet har ikke svart direkte på spørsmål fra E24 om hvorfor Tangen ikke nevnte dommen. – Vi kjente selvsagt til Milkens bakgrunn, også straffesaken mot ham, da vi inviterte ham.",
+      "keyPoints": [
+        "Finansmann Michael Milken var en av inspirasjonskildene bak filmfiguren Gordon Gekko i filmen «Wall Street» fra 1987, ifølge New York Times.",
+        "Oljefondet har ikke svart direkte på spørsmål fra E24 om hvorfor Tangen ikke nevnte dommen. – Vi kjente selvsagt til Milkens bakgrunn, også straffesaken mot ham, da vi inviterte ham.",
+        "Men i løpet av den nesten 40 minutter lange podkasten nevnte ikke Tangen dommen med ett ord.",
+        "E-postene viser blant annet en lang rekke spørsmål Tangen ønsket å stille, og at han ville runde av podkasten med Milkens refleksjoner over egne feiltrinn: «Mange av lytterne våre synes det er inspirerende å ikke bare høre om suksessene, men også hva som gikk galt og hva man kan lære av feil»."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/bkzXlA/oljefondssjefen-tiet-om-podkastgjestens-fengselsdom",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/7585adb0-f4b7-3856-8c0b-21749faf16da?fit=crop&h=675&upscale=true&w=1200&s=4e0b2967a442ef10a7c2d1ed1acbbc76bbac8b28",
+      "localImage": "assets/news/3faf6c23641486.jpg",
+      "score": 15
     },
     {
       "id": "4e8449d8d4e08e",
@@ -85,7 +106,91 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/f216add0-b941-3c79-8bce-697937de800a?fit=crop&h=675&upscale=true&w=1200&s=ae3897e8eaceed4397d17bd1938953248638f355",
       "localImage": "assets/news/4e8449d8d4e08e.jpg",
-      "score": 16
+      "score": 15
+    },
+    {
+      "id": "782cba725db6cd",
+      "category": "Norge",
+      "published": "19.12. 12:49",
+      "publishedISO": "2026-12-19T12:49:09+01:00",
+      "title": "Stor hjelpeaksjon i Sherpatrappa: – Det verste eg har opplevd",
+      "summary": "REDNINGSAKSJON: Kirsten Lia var blant frivillig hjelpemannskap i Sherpatrappa i Tromsø laurdag. Foto: Torkil Stoltz / NRK Politiet i Tromsø melde laurdag formiddag at fleire personar hadde skada seg ved Sherpatrappa i Tromsdalen. Foto: Torkil Stoltz / NRK Laura Oirtiel frå Tyskland er i Tromsø på ferie og brukte sin første dag på ein tur i Sherpatrappa. – Det var veldig isete og glatt.",
+      "keyPoints": [
+        "Foto: Torkil Stoltz / NRK Politiet i Tromsø melde laurdag formiddag at fleire personar hadde skada seg ved Sherpatrappa i Tromsdalen.",
+        "REDNINGSAKSJON: Kirsten Lia var blant frivillig hjelpemannskap i Sherpatrappa i Tromsø laurdag.",
+        "Foto: Torkil Stoltz / NRK Laura Oirtiel frå Tyskland er i Tromsø på ferie og brukte sin første dag på ein tur i Sherpatrappa. – Det var veldig isete og glatt.",
+        "Politiet skal om kort tid senda opp ein drone for å få oversikt over kor mange som er i trappa Det er skilt som åtvarar om at det er glatt i Sherpatrappa, som er eit populært turmål i Tromsø."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/stor-hjelpeaksjon-i-sherpatrappa-det-verste-eg-har-opplevd-1536551",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/p9-ZtnnaBFpJxN3OjSs0Gw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1251)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829224815~hmac=34c9bc75c2df876e9034eae59f32b02c4d1819656efd6a17ea6dce422e063d2a",
+      "localImage": "assets/news/782cba725db6cd.webp",
+      "score": 13
+    },
+    {
+      "id": "25f8ea40d159a3",
+      "category": "Norge",
+      "published": "19.12. 12:38",
+      "publishedISO": "2026-12-19T12:38:42+01:00",
+      "title": "Gigantiske «Macho Queen» bløffet om norsk rederi",
+      "summary": "Ved havnestatskontroll her i Dongjiakou i Kina påsto «Macho Queen» at det er styrt fra Norge. Foto: Planet Labs PSC Lengde, bredde, farger og plassering av installasjoner på dekk stemmer med «Macho Queen». Men akkurat som «Macho Queen», har de fleste av tankskipene som slapp gjennom kontroller med falske identiteter, også hatt falske flagg.",
+      "keyPoints": [
+        "Ved havnestatskontroll her i Dongjiakou i Kina påsto «Macho Queen» at det er styrt fra Norge.",
+        "Foto: Planet Labs PSC Lengde, bredde, farger og plassering av installasjoner på dekk stemmer med «Macho Queen».",
+        "Men akkurat som «Macho Queen», har de fleste av tankskipene som slapp gjennom kontroller med falske identiteter, også hatt falske flagg.",
+        "Foto: Planet Labs PSC Tidligere har NRK avslørt at en rekke tankskip har stjålet identitetene til opphugde skip og seilt under dekke av å være norske."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/gigantiske-macho-queen-bloffet-om-norsk-rederi-1535733",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/pogXuX4XODbjU3eIOV6thQ?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829224375~hmac=efc22ff708da721ecacd2d15cff685035514afc1b6f6c91fbd98b7ccbd91f866",
+      "localImage": "assets/news/25f8ea40d159a3.jpg",
+      "score": 13
+    },
+    {
+      "id": "3f6e5cd2a45bb6",
+      "category": "Norge",
+      "published": "19.12. 11:05",
+      "publishedISO": "2026-12-19T11:05:20+01:00",
+      "title": "Ida fekk Frp-bilen knust som 25-åring – no står politikarane opp mot hets saman",
+      "summary": "Som 25-åring fekk Frp-politikar Ida Gårseth Hov bilen knust med murstein før ho skulle ut på skuledebatt. Politikere opplever trakassering: – Jeg slutta å lese kommentarer I desember gjekk fylkestingspolitikarane i Troms saman om ei fråsegn om hets og sjikane. «Debattklimaet angår oss alle» legg vekt på at folkevalde opplever hets, sjikane, trugslar og personangrep i stor grad, og ønsket deira er at personar som deltar i debatt unngår å gå så langt. Foto: Håkon Iversen / NRK Sjølv om Ida Gårseth Hov har opplevd kor utsett politikarar kan vere for hat og hets, ser ho at dei som kjem til i politikken i dag blir tatt godt vare på. – Eg synest dei har gjort ein kjempegod jobb i fylket med å snakke med dei unge så det blir ein sakleg debatt, seier ho.",
+      "keyPoints": [
+        "Som 25-åring fekk Frp-politikar Ida Gårseth Hov bilen knust med murstein før ho skulle ut på skuledebatt.",
+        "Politikere opplever trakassering: – Jeg slutta å lese kommentarer I desember gjekk fylkestingspolitikarane i Troms saman om ei fråsegn om hets og sjikane. «Debattklimaet angår oss alle» legg vekt på at folkevalde opplever hets, sjikane, trugslar og personangrep i stor grad, og ønsket deira er at personar som deltar i debatt unngår å gå så langt.",
+        "Foto: Håkon Iversen / NRK Sjølv om Ida Gårseth Hov har opplevd kor utsett politikarar kan vere for hat og hets, ser ho at dei som kjem til i politikken i dag blir tatt godt vare på. – Eg synest dei har gjort ein kjempegod jobb i fylket med å snakke med dei unge så det blir ein sakleg debatt, seier ho.",
+        "Foto: Sigrid Agnethe Hansen / NRK Ida Gårseth Hov skulle ut døra heime i Storgata i Tromsø for å køyre til ein skuledebatt."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/ida-fekk-frp-bilen-knust-som-25-aring-no-star-politikarane-opp-mot-hets-saman-1536544",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/ZE-CtjQQpXNiZkoeIrFvNA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1251)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829211362~hmac=cb7b2a10b46d985ea7c89042e372363d8cdd94e4ac9f3da19ad3d9fdd439edad",
+      "localImage": "assets/news/3f6e5cd2a45bb6.jpg",
+      "score": 13
+    },
+    {
+      "id": "8f4784db64f3df",
+      "category": "Norge",
+      "published": "19.12. 10:39",
+      "publishedISO": "2026-12-19T10:39:28+01:00",
+      "title": "Sakna hjelp då ho vart gravid: – Det er ingen eg kan ringje",
+      "summary": "Finst det ikkje ein slags mal for ei som henne? – Retningslinjene eg følgde, var eigentleg ingen, ler Karoline Bjerkeli Grøvdal. Men på sjølve treningsbiten har ho følt at ho må finne ut av ting sjølv. – Det er eigentleg ingen eg kan ringje og spørje om råd. Foto: Nikola Krstic / NTB Både gjennom svangerskapet og på vegen tilbake har 36-åringen kjent at ho har sakna noko å styre etter. – Eg sakna sjølvsagt at det ikkje var litt meir konkrete råd.",
+      "keyPoints": [
+        "Men på sjølve treningsbiten har ho følt at ho må finne ut av ting sjølv. – Det er eigentleg ingen eg kan ringje og spørje om råd.",
+        "Foto: Nikola Krstic / NTB Både gjennom svangerskapet og på vegen tilbake har 36-åringen kjent at ho har sakna noko å styre etter. – Eg sakna sjølvsagt at det ikkje var litt meir konkrete råd.",
+        "Finst det ikkje ein slags mal for ei som henne? – Retningslinjene eg følgde, var eigentleg ingen, ler Karoline Bjerkeli Grøvdal.",
+        "Noregs beste langdistanseløpar blir gravid, men veit verken kor mykje ho kan eller bør trene."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/sakna-hjelp-da-ho-vart-gravid-det-er-ingen-eg-kan-ringje-1534535",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/iuQ49BUGAUCKfUj4TSpzUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1481)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.4219))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829221553~hmac=4a4b63951960e46cadadbc0eee2212bdba89710661ccd1e829eff92cc0927d0c",
+      "localImage": "assets/news/8f4784db64f3df.jpg",
+      "score": 13
     },
     {
       "id": "cbbf1ded699240",
@@ -106,112 +211,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/5ebc2b85-f7aa-3e92-bb3b-735f98905ada?fit=crop&h=675&upscale=true&w=1200&s=84ca23975f333ef08e9f2c2c2c61d66089034a83",
       "localImage": "assets/news/cbbf1ded699240.jpg",
-      "score": 14
-    },
-    {
-      "id": "8c1240110819c4",
-      "category": "Økonomi",
-      "published": "18.12. 18:07",
-      "publishedISO": "2026-12-18T18:07:26+01:00",
-      "title": "Ingen ekte datasenterpause",
-      "summary": "Samme dag meldte Statnett at ingen nye datasentre skulle få reservert nettkapasitet frem til august 2027, og at mange av prosjektene som allerede sto i kø, ville bli rammet. Bare i løpet av denne midlertidige «stansen» vil datasentre som sluker 5,5 terawattimer (TWh) bli tilknyttet strømnettet, ifølge energiministeren. Hvor stor andel av kraftforbruket i de nye datasentrene som nå kommer, som vil gå til kryptoutvinning, kan ingen svare på.",
-      "keyPoints": [
-        "Samme dag meldte Statnett at ingen nye datasentre skulle få reservert nettkapasitet frem til august 2027, og at mange av prosjektene som allerede sto i kø, ville bli rammet.",
-        "Hvor stor andel av kraftforbruket i de nye datasentrene som nå kommer, som vil gå til kryptoutvinning, kan ingen svare på.",
-        "Bare i løpet av denne midlertidige «stansen» vil datasentre som sluker 5,5 terawattimer (TWh) bli tilknyttet strømnettet, ifølge energiministeren.",
-        "Regjeringens såkalte stans av nye datasentre er en illusjon."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/energi-og-klima/i/lMzJ53/ingen-ekte-datasenterpause",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/f18eeb31-2259-3c4e-9323-daf75e1159a7?fit=crop&h=675&upscale=true&w=1200&s=603a6fd32d23517a879b0b0d28875164868f9490",
-      "localImage": "assets/news/8c1240110819c4.jpg",
-      "score": 14
-    },
-    {
-      "id": "3f1e5520e8e771",
-      "category": "Norge",
-      "published": "19.12. 08:25",
-      "publishedISO": "2026-12-19T08:25:21+01:00",
-      "title": "Eline og Simen skal sikre norsk suverenitet: Men huset deres råtner og drikkevannet er borte",
-      "summary": "Men Eline og Simen føler de lever i et samfunn med sosiale forskjeller og store utfordringer. Småbarnspappa Simen Hystad Sjølie ser undrende over middagsbordet på kona Eline Sjølie Hystad. De er, ifølge regjeringen, viktige for at den norske staten skal beholde sin suverenitet på Svalbard. – Bare i løpet av tida vi har bodd her har det blitt mer prat om geopolitikk, sier Eline.",
-      "keyPoints": [
-        "Men Eline og Simen føler de lever i et samfunn med sosiale forskjeller og store utfordringer.",
-        "Småbarnspappa Simen Hystad Sjølie ser undrende over middagsbordet på kona Eline Sjølie Hystad.",
-        "De er, ifølge regjeringen, viktige for at den norske staten skal beholde sin suverenitet på Svalbard. – Bare i løpet av tida vi har bodd her har det blitt mer prat om geopolitikk, sier Eline.",
-        "Men Eline og Simen tenker ikke så mye på storpolitikk i hverdagen. – Vi tenker på vanlige ting som været, sier Simen."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/tromsogfinnmark/xl/familier-skal-sikre-norsk-suverenitet-pa-svalbard-1.18060831",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/aRnK9w1XJN576LJE2OYekQQVmp94ndgrm2QEGMb5_udg.jpg",
-      "localImage": "assets/news/3f1e5520e8e771.jpg",
       "score": 13
-    },
-    {
-      "id": "db50b81db858ff",
-      "category": "Økonomi",
-      "published": "18.12. 09:04",
-      "publishedISO": "2026-12-18T09:04:19+01:00",
-      "title": "Kan oppgangen på Oslo Børs fortsette?",
-      "summary": "I skrivende stund er Hovedindeksen på Oslo Børs opp 27 prosent hittil i år. Årets oppgang kommer på toppen av flere år med solid avkastning på Oslo Børs. De fleste kurser er 15 minutter forsinket (abonnenter kan aktivere sanntidskurser for Oslo Børs).",
-      "keyPoints": [
-        "I skrivende stund er Hovedindeksen på Oslo Børs opp 27 prosent hittil i år.",
-        "De fleste kurser er 15 minutter forsinket (abonnenter kan aktivere sanntidskurser for Oslo Børs).",
-        "Årets oppgang kommer på toppen av flere år med solid avkastning på Oslo Børs.",
-        "Det var imidlertid etter et fall på 52 prosent året før, slik at børsen fremdeles var solid under sin daværende rekordnotering."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/EbwWqK/kan-oppgangen-paa-oslo-boers-fortsette",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/27bf0654-f13a-3557-990f-8b27c272e764?fit=crop&h=675&upscale=true&w=1200&s=fe0b415a1ffa76bc00f1b58b5caf3386017822dc",
-      "localImage": "assets/news/db50b81db858ff.jpg",
-      "score": 13
-    },
-    {
-      "id": "db278d88d9e2f0",
-      "category": "Norge",
-      "published": "18.12. 07:01",
-      "publishedISO": "2026-12-18T07:01:10+01:00",
-      "title": "Regjeringen vil gi tilskudd til gruvedrift i Sør-Varanger: – En gledens dag, sier ordføreren",
-      "summary": "Foto: Kristin Humstad / NRK Nyheten om at regjeringen vil bidra til å blåse liv i gruvedriften i Sør-Varanger i Kirkenes gleder Høyre-ordfører i kommunen Magnus Mæland. – Jeg vil berømme regjeringen. Mæland er ikke så opptatt av hvordan regjeringen tenker løse dette, men han sier at det viktige er at de holder fast på premisset om hvorfor gruvedriften må på beina igjen. Det er av stor strategisk betydning, derfor sier vi i dag at vi ønsker å bidra og strekke ut en hånd til Sør-Varanger, sier Myrseth til NRK.",
-      "keyPoints": [
-        "Det er av stor strategisk betydning, derfor sier vi i dag at vi ønsker å bidra og strekke ut en hånd til Sør-Varanger, sier Myrseth til NRK.",
-        "Foto: Kristin Humstad / NRK Nyheten om at regjeringen vil bidra til å blåse liv i gruvedriften i Sør-Varanger i Kirkenes gleder Høyre-ordfører i kommunen Magnus Mæland. – Jeg vil berømme regjeringen.",
-        "Mæland er ikke så opptatt av hvordan regjeringen tenker løse dette, men han sier at det viktige er at de holder fast på premisset om hvorfor gruvedriften må på beina igjen.",
-        "Dette betyr en ny tid for Kirkenes og Sør-Varanger, sier Mæland."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/regjeringen-vil-gi-tilskudd-til-gruvedrift-i-sor-varanger-en-gledens-dag-sier-ordforeren-1536409",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/85gIf2uZZ0JUR5vnEWfxyA?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829176713~hmac=b0e15589ab117cd8d82c31ca2907712daa725f3ca1c329e275ff78f182b2a81c",
-      "localImage": "assets/news/db278d88d9e2f0.jpg",
-      "score": 12
-    },
-    {
-      "id": "2fa43c2ce8ad8e",
-      "category": "Norge",
-      "published": "17.12. 10:24",
-      "publishedISO": "2026-12-17T10:24:23+01:00",
-      "title": "Forsvaret oppretter krigssykehus i Finnmark",
-      "summary": "Lange avstander og en aggressiv nabo i øst gjør at Forsvaret etablerer et mobilt sykehus i Finnmark. Forsvaret vil nå opprette et mobilt feltsykehus i Finnmark. Forsvaret kaller feltsykehuset de vil ha i Finnmark for Role 3-sykehus. – Forsvaret skal ha tilgang på minimum tre Role 3-sykehus: ett i sør, ett i nord og ett mobilt, sa forsvarssjef Eirik Kristoffersen i en tale onsdag.",
-      "keyPoints": [
-        "Forsvaret kaller feltsykehuset de vil ha i Finnmark for Role 3-sykehus. – Forsvaret skal ha tilgang på minimum tre Role 3-sykehus: ett i sør, ett i nord og ett mobilt, sa forsvarssjef Eirik Kristoffersen i en tale onsdag.",
-        "Lange avstander og en aggressiv nabo i øst gjør at Forsvaret etablerer et mobilt sykehus i Finnmark.",
-        "Forsvaret vil nå opprette et mobilt feltsykehus i Finnmark.",
-        "På den måten kan vi redde flest mulig liv hvis noen skulle komme til skade, sier generallege i Forsvaret Petter Iversen."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/forsvaret-oppretter-krigssykehus-i-finnmark-1536265",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/uksObEQAE73rr7h5-tFS-w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0784)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8433))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829176801~hmac=4d5791a4655b3506b7ae4dd969895259b3b7491846096d74d81fb2d2d4b0efee",
-      "localImage": "assets/news/2fa43c2ce8ad8e.jpg",
-      "score": 12
     }
   ]
 }
