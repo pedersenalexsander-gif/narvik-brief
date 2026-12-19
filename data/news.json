@@ -1,29 +1,8 @@
 {
-  "updatedAt": "19.12.2026 kl. 03:29",
-  "updatedISO": "2026-12-19T03:29:32.134584+01:00",
+  "updatedAt": "19.12.2026 kl. 09:28",
+  "updatedISO": "2026-12-19T09:28:58.795103+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
-    {
-      "id": "fe9a9b25dca135",
-      "category": "Nord-Norge",
-      "published": "18.12. 18:46",
-      "publishedISO": "2026-12-18T18:46:17+01:00",
-      "title": "Kommune stopper innsyn etter anonyme forespørsler om vannanlegg",
-      "summary": "Det skjer etter flere anonyme krav om Foto: Sigurd Steinum / NRK Siden slutten av november har en rekke kommuner opplevd en vesentlig økt pågang av innsynskrav gjennom eInnsyn som gjelder vannverk. Nå tar Bodø kommune grep – og stenger innsynsportalene E-innsyn og Doctorg inntil videre. – Det er behov for å få gjort ytterligere vurderinger knyttet til skjerming av informasjon, samtidig som vi avventer videre føringer fra nasjonalt nivå, sier kommunedirektør Kjell Hugvik i en pressemelding. Ifølge NTB har minst 135 kommuner fått anonyme innsynskrav om vann-infrastruktur i november.",
-      "keyPoints": [
-        "Det skjer etter flere anonyme krav om Foto: Sigurd Steinum / NRK Siden slutten av november har en rekke kommuner opplevd en vesentlig økt pågang av innsynskrav gjennom eInnsyn som gjelder vannverk.",
-        "Nå tar Bodø kommune grep – og stenger innsynsportalene E-innsyn og Doctorg inntil videre. – Det er behov for å få gjort ytterligere vurderinger knyttet til skjerming av informasjon, samtidig som vi avventer videre føringer fra nasjonalt nivå, sier kommunedirektør Kjell Hugvik i en pressemelding.",
-        "Ifølge NTB har minst 135 kommuner fått anonyme innsynskrav om vann-infrastruktur i november.",
-        "Refser satsingen på sivil beredskap: – Tomme ord Ingebrigtsen mener det er på høy tid å diskutere hvordan man praktiserer innsyn rettet mot kritisk infrastruktur i norske kommuner. – Norge er jo et åpent land, og det skal være åpenhet rundt ting."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/kommune-stopper-innsyn-etter-anonyme-foresporsler-om-vannanlegg-1536524",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/0HIpmH_ttSadznAmvb87-Q?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829176642~hmac=8a61320102681f4112cab992f8616472ddb6661e9d20475f0f9650d6c1719134",
-      "localImage": "assets/news/fe9a9b25dca135.jpg",
-      "score": 12
-    },
     {
       "id": "18dc5313f4dff2",
       "category": "Norge",
@@ -43,49 +22,7 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/LvzOpt2zebLhViDa1EAnoA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829176649~hmac=82bcac253bef609ae1f2a49ba926b81420eac75ac8824c97ae8f2669e51f7c94",
       "localImage": "assets/news/18dc5313f4dff2.webp",
-      "score": 16
-    },
-    {
-      "id": "c72e23e606b30a",
-      "category": "Verden",
-      "published": "19.12. 01:16",
-      "publishedISO": "2026-12-19T01:16:22+01:00",
-      "title": "Watch: Emotional testimony and an apology - Inside Luigi Mangione’s sentencing",
-      "summary": "Følelsesmessig vitnesbyrd og en unnskyldning: Inne i Luigi Mangiones straffeutmåling. Video, 00:01:02Følelsesmessig vitnesbyrd og en unnskyldning: Inne i Luigi Mangiones straffutmåling Up Next. Video, 00:01:44Nyutgitt video viser Luigi Mangiones arrestasjon BBC: En emosjonell uttalelse fra Thompsons enke.",
-      "keyPoints": [
-        "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing.",
-        "Video, 00:01:44Newly released video shows Luigi Mangione’s arrest BBC: An emotional statement from Thompson's widow.",
-        "Video, 00:00:38BBC: An emotional statement from Thompson's widow 'What's your name?' - Moment police confront Luigi Mangione at McDonald's.",
-        "Video, 00:00:51'Hva heter du?' - Øyeblikket politiet konfronterer Luigi Mangione på McDonald's Hvorfor har kongen engasjert seg i Burnhams Lords-plan?"
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/c72e23e606b30a.jpg",
-      "score": 13
-    },
-    {
-      "id": "f6b1876d03009a",
-      "category": "USA",
-      "published": "18.12. 17:43",
-      "publishedISO": "2026-12-18T17:43:38+01:00",
-      "title": "Epstein files bill becomes law after Congress overrides Trump veto",
-      "summary": "Hvorfor kongressen overstyrer Trumps veto mot lov om Epstein-arkiver er en irettesettelse av presidenten Donald Trump har sagt at han ikke har «ingenting å skjule» etter at den amerikanske kongressen overstyrte presidentens veto mot et lovforslag som tvinger utgivelsen av flere filer relatert til den avdøde seksualforbryteren Jeffrey Epstein. Han sa at administrasjonen hans allerede hadde gitt ut millioner av sider med Epstein-relaterte filer. «Ingenting å skjule»: Trump kommer med de første kommentarene siden kongressen overstyrte vetoretten hans mot Epstein-lovforslaget. Kort tid etter at lovforslaget ble lov, anla tre overlevende fra Epstein et søksmål på vegne av andre ofre, og søkte sterkere personvernbeskyttelse før ytterligere utgivelse av filene. Tidligere, i et brev til kongressen som forklarer hans veto, eksternt, som ble lest opp i Representantenes etasje onsdag, sa Trump at lovforslaget ikke ville føre til ytterligere offentlig åpenhet eller tilstrekkelig beskytte vitners personlige opplysninger eller identifiserende detaljer. \"Jeg vil ikke undertegne lovverk som straffer vitner som gjorde det rette ved å bistå rettshåndhevelse,\" skrev han.",
-      "keyPoints": [
-        "Han sa at administrasjonen hans allerede hadde gitt ut millioner av sider med Epstein-relaterte filer. «Ingenting å skjule»: Trump kommer med de første kommentarene siden kongressen overstyrte vetoretten hans mot Epstein-lovforslaget. Kort tid etter at lovforslaget ble lov, anla tre overlevende fra Epstein et søksmål på vegne av andre ofre, og søkte sterkere personvernbeskyttelse før ytterligere utgivelse av filene.",
-        "Hvorfor kongressen overstyrer Trumps veto mot lov om Epstein-arkiver er en irettesettelse av presidenten Donald Trump har sagt at han ikke har «ingenting å skjule» etter at den amerikanske kongressen overstyrte presidentens veto mot et lovforslag som tvinger utgivelsen av flere filer relatert til den avdøde seksualforbryteren Jeffrey Epstein.",
-        "Tidligere, i et brev til kongressen som forklarer hans veto, eksternt, som ble lest opp i Representantenes etasje onsdag, sa Trump at lovforslaget ikke ville føre til ytterligere offentlig åpenhet eller tilstrekkelig beskytte vitners personlige opplysninger eller identifiserende detaljer. \"Jeg vil ikke undertegne lovverk som straffer vitner som gjorde det rette ved å bistå rettshåndhevelse,\" skrev han.",
-        "Et overveldende antall av presidentens eget republikanske parti i begge kamre leverte en slående irettesettelse som omgjorde Trumps vetorett og umiddelbart vedtok lovforslaget."
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-      "localImage": "assets/news/f6b1876d03009a.jpg",
-      "score": 16
+      "score": 15
     },
     {
       "id": "d0c195bb0fba8b",
@@ -106,7 +43,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/4d3991fc-a7bb-366a-a5b4-8475d291a7ae?fit=crop&h=675&upscale=true&w=1200&s=b7265299c066c98729428827e0a896b9badcc4ee",
       "localImage": "assets/news/d0c195bb0fba8b.jpg",
-      "score": 20
+      "score": 19
     },
     {
       "id": "159dbc81c43530",
@@ -127,69 +64,27 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/fe0b813d-3c06-39ba-8486-aa06dd0029a7?fit=crop&h=675&upscale=true&w=1200&s=12055b6ec44bea0c35a4494e0473e373bb96904c",
       "localImage": "assets/news/159dbc81c43530.jpg",
-      "score": 19
+      "score": 18
     },
     {
-      "id": "ca24cd26a4cfc0",
-      "category": "AI",
-      "published": "18.12. 19:08",
-      "publishedISO": "2026-12-18T19:08:57+01:00",
-      "title": "007 First Light will return - IO Interactive working on sequel to James Bond game",
-      "summary": "IO Interactive har annonsert at de utvikler en oppfølger til James Bond-videospillet 007 First Light, i samarbeid med Amazon MGM Studios. 007 First Light spilte Patrick Gibson som en ung James Bond i en frittstående historie. Abrak antydet at disse linjene kan bli litt uskarpe med oppfølgeren, og antydet at det nye 007-spillet potensielt kan ha \"enda mer frihet som fortsatt bærer tro mot merkevaren og stilen til Bond\". \"Kanskje vi til og med kan se på noen strukturelle ting der du velger ikke bare hvilken rute, men hvilket oppdrag du skal ta før en annen, ting som det,\" sa han.",
-      "keyPoints": [
-        "IO Interactive har annonsert at de utvikler en oppfølger til James Bond-videospillet 007 First Light, i samarbeid med Amazon MGM Studios.",
-        "007 First Light starred Patrick Gibson as a young James Bond in a standalone origin story.",
-        "Abrak antydet at disse linjene kan bli litt uskarpe med oppfølgeren, og antydet at det nye 007-spillet potensielt kan ha \"enda mer frihet som fortsatt bærer tro mot merkevaren og stilen til Bond\". \"Kanskje vi til og med kan se på noen strukturelle ting der du velger ikke bare hvilken rute, men hvilket oppdrag du skal ta før en annen, ting som det,\" sa han.",
-        "007 First Light ble nominert til årets spill ved årets Game Awards - selv om det tapte mot Grand Theft Auto 6."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-      "localImage": "assets/news/ca24cd26a4cfc0.jpg",
-      "score": 16
-    },
-    {
-      "id": "ddf0df841d3c30",
-      "category": "AI",
-      "published": "18.12. 03:13",
-      "publishedISO": "2026-12-18T03:13:28+01:00",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "summary": "Tyveri av kryptovaluta mer enn doblet seg i 2026 til minst 9 milliarder dollar (7 milliarder pund), som markerer en rekord som har blitt drevet av store ran, ifølge to store markedsetterretningsfirmaer. En del av den stjålne summen var knyttet til et enestående ran på 6,3 milliarder dollar på Binance-børsen i oktober – antatt å være det største kryptohacket noensinne. Forskningsfirmaet TRM sa denne uken at 2026 var \"det største året i historien når det gjelder den totale verdien stjålet av kriminelle.\" Krypto-tap som følge av cyberangrep økte med 210 % fra 2025, med antallet hack som nesten tredobles i år, skrev TRM i et blogginnlegg.",
-      "keyPoints": [
-        "Tyveri av kryptovaluta mer enn doblet seg i 2026 til minst 9 milliarder dollar (7 milliarder pund), som markerer en rekord som har blitt drevet av store ran, ifølge to store markedsetterretningsfirmaer.",
-        "Forskningsfirmaet TRM sa denne uken at 2026 var \"det største året i historien når det gjelder den totale verdien stjålet av kriminelle.\" Krypto-tap som følge av cyberangrep økte med 210 % fra 2025, med antallet hack som nesten tredobles i år, skrev TRM i et blogginnlegg.",
-        "En del av den stjålne summen var knyttet til et enestående ran på 6,3 milliarder dollar på Binance-børsen i oktober – antatt å være det største kryptohacket noensinne.",
-        "De er også kjent som Lazarus Group, som ble knyttet til et tidligere rekordsettende hack på Bybits kryptobørs i 2025, da angripere tjente unna med 1,5 milliarder dollar."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-      "localImage": "assets/news/ddf0df841d3c30.jpg",
-      "score": 13
-    },
-    {
-      "id": "8c1240110819c4",
+      "id": "4e8449d8d4e08e",
       "category": "Økonomi",
-      "published": "18.12. 18:07",
-      "publishedISO": "2026-12-18T18:07:26+01:00",
-      "title": "Ingen ekte datasenterpause",
-      "summary": "Samme dag meldte Statnett at ingen nye datasentre skulle få reservert nettkapasitet frem til august 2027, og at mange av prosjektene som allerede sto i kø, ville bli rammet. Bare i løpet av denne midlertidige «stansen» vil datasentre som sluker 5,5 terawattimer (TWh) bli tilknyttet strømnettet, ifølge energiministeren. Hvor stor andel av kraftforbruket i de nye datasentrene som nå kommer, som vil gå til kryptoutvinning, kan ingen svare på.",
+      "published": "19.12. 09:11",
+      "publishedISO": "2026-12-19T09:11:12+01:00",
+      "title": "Håper på lønnsomt Wisting: – Må jobbe knallhardt",
+      "summary": "Etter hvert er avgjørelsen utsatt igjen til sent i 2027. – Partnerne har slitt med å få lønnsomhet i Wisting? – I denne beslutningen ligger det en tro på at vi kan gjøre dette lønnsomt. Vi må jobbe knallhardt også i den kommende fasen for å vise at vi har et case som kan stå seg, sier Stian Vere. – Vi har sett en vesentlig forbedring av prosjektet, og det muliggjør det konseptvalget vi har tatt i dag. Teodor Sveen-Nilsen i Sparebank1 Markets tror Wisting vil være lønnsomt med en oljepris på rundt 45 dollar fatet. – Dette konseptvalget bidrar til å gjøre det mer troverdig at vi faktisk kan få en investeringsbeslutning til neste år, sier Sveen-Nilsen.",
       "keyPoints": [
-        "Samme dag meldte Statnett at ingen nye datasentre skulle få reservert nettkapasitet frem til august 2027, og at mange av prosjektene som allerede sto i kø, ville bli rammet.",
-        "Hvor stor andel av kraftforbruket i de nye datasentrene som nå kommer, som vil gå til kryptoutvinning, kan ingen svare på.",
-        "Bare i løpet av denne midlertidige «stansen» vil datasentre som sluker 5,5 terawattimer (TWh) bli tilknyttet strømnettet, ifølge energiministeren.",
-        "Regjeringens såkalte stans av nye datasentre er en illusjon."
+        "Teodor Sveen-Nilsen i Sparebank1 Markets tror Wisting vil være lønnsomt med en oljepris på rundt 45 dollar fatet. – Dette konseptvalget bidrar til å gjøre det mer troverdig at vi faktisk kan få en investeringsbeslutning til neste år, sier Sveen-Nilsen.",
+        "Etter hvert er avgjørelsen utsatt igjen til sent i 2027. – Partnerne har slitt med å få lønnsomhet i Wisting? – I denne beslutningen ligger det en tro på at vi kan gjøre dette lønnsomt.",
+        "Vi må jobbe knallhardt også i den kommende fasen for å vise at vi har et case som kan stå seg, sier Stian Vere. – Vi har sett en vesentlig forbedring av prosjektet, og det muliggjør det konseptvalget vi har tatt i dag.",
+        "Equinor vurderer å bygge et nytt gassrør fra oljefeltet Wisting, men prosjektet må fortsatt modnes. –⁠ Jobben er ikke over, sier Stian Vere i Equinor."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/energi-og-klima/i/lMzJ53/ingen-ekte-datasenterpause",
+      "url": "https://e24.no/energi-og-klima/i/kM3dGL/haaper-paa-loennsomt-wisting-maa-jobbe-knallhardt",
       "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/f18eeb31-2259-3c4e-9323-daf75e1159a7?fit=crop&h=675&upscale=true&w=1200&s=603a6fd32d23517a879b0b0d28875164868f9490",
-      "localImage": "assets/news/8c1240110819c4.jpg",
+      "image": "https://akamai.vgc.no/v2/images/f216add0-b941-3c79-8bce-697937de800a?fit=crop&h=675&upscale=true&w=1200&s=ae3897e8eaceed4397d17bd1938953248638f355",
+      "localImage": "assets/news/4e8449d8d4e08e.jpg",
       "score": 16
     },
     {
@@ -211,7 +106,112 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/5ebc2b85-f7aa-3e92-bb3b-735f98905ada?fit=crop&h=675&upscale=true&w=1200&s=84ca23975f333ef08e9f2c2c2c61d66089034a83",
       "localImage": "assets/news/cbbf1ded699240.jpg",
-      "score": 15
+      "score": 14
+    },
+    {
+      "id": "8c1240110819c4",
+      "category": "Økonomi",
+      "published": "18.12. 18:07",
+      "publishedISO": "2026-12-18T18:07:26+01:00",
+      "title": "Ingen ekte datasenterpause",
+      "summary": "Samme dag meldte Statnett at ingen nye datasentre skulle få reservert nettkapasitet frem til august 2027, og at mange av prosjektene som allerede sto i kø, ville bli rammet. Bare i løpet av denne midlertidige «stansen» vil datasentre som sluker 5,5 terawattimer (TWh) bli tilknyttet strømnettet, ifølge energiministeren. Hvor stor andel av kraftforbruket i de nye datasentrene som nå kommer, som vil gå til kryptoutvinning, kan ingen svare på.",
+      "keyPoints": [
+        "Samme dag meldte Statnett at ingen nye datasentre skulle få reservert nettkapasitet frem til august 2027, og at mange av prosjektene som allerede sto i kø, ville bli rammet.",
+        "Hvor stor andel av kraftforbruket i de nye datasentrene som nå kommer, som vil gå til kryptoutvinning, kan ingen svare på.",
+        "Bare i løpet av denne midlertidige «stansen» vil datasentre som sluker 5,5 terawattimer (TWh) bli tilknyttet strømnettet, ifølge energiministeren.",
+        "Regjeringens såkalte stans av nye datasentre er en illusjon."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/energi-og-klima/i/lMzJ53/ingen-ekte-datasenterpause",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/f18eeb31-2259-3c4e-9323-daf75e1159a7?fit=crop&h=675&upscale=true&w=1200&s=603a6fd32d23517a879b0b0d28875164868f9490",
+      "localImage": "assets/news/8c1240110819c4.jpg",
+      "score": 14
+    },
+    {
+      "id": "3f1e5520e8e771",
+      "category": "Norge",
+      "published": "19.12. 08:25",
+      "publishedISO": "2026-12-19T08:25:21+01:00",
+      "title": "Eline og Simen skal sikre norsk suverenitet: Men huset deres råtner og drikkevannet er borte",
+      "summary": "Men Eline og Simen føler de lever i et samfunn med sosiale forskjeller og store utfordringer. Småbarnspappa Simen Hystad Sjølie ser undrende over middagsbordet på kona Eline Sjølie Hystad. De er, ifølge regjeringen, viktige for at den norske staten skal beholde sin suverenitet på Svalbard. – Bare i løpet av tida vi har bodd her har det blitt mer prat om geopolitikk, sier Eline.",
+      "keyPoints": [
+        "Men Eline og Simen føler de lever i et samfunn med sosiale forskjeller og store utfordringer.",
+        "Småbarnspappa Simen Hystad Sjølie ser undrende over middagsbordet på kona Eline Sjølie Hystad.",
+        "De er, ifølge regjeringen, viktige for at den norske staten skal beholde sin suverenitet på Svalbard. – Bare i løpet av tida vi har bodd her har det blitt mer prat om geopolitikk, sier Eline.",
+        "Men Eline og Simen tenker ikke så mye på storpolitikk i hverdagen. – Vi tenker på vanlige ting som været, sier Simen."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/tromsogfinnmark/xl/familier-skal-sikre-norsk-suverenitet-pa-svalbard-1.18060831",
+      "source": "nrk.no",
+      "image": "https://gfx.nrk.no/aRnK9w1XJN576LJE2OYekQQVmp94ndgrm2QEGMb5_udg.jpg",
+      "localImage": "assets/news/3f1e5520e8e771.jpg",
+      "score": 13
+    },
+    {
+      "id": "db50b81db858ff",
+      "category": "Økonomi",
+      "published": "18.12. 09:04",
+      "publishedISO": "2026-12-18T09:04:19+01:00",
+      "title": "Kan oppgangen på Oslo Børs fortsette?",
+      "summary": "I skrivende stund er Hovedindeksen på Oslo Børs opp 27 prosent hittil i år. Årets oppgang kommer på toppen av flere år med solid avkastning på Oslo Børs. De fleste kurser er 15 minutter forsinket (abonnenter kan aktivere sanntidskurser for Oslo Børs).",
+      "keyPoints": [
+        "I skrivende stund er Hovedindeksen på Oslo Børs opp 27 prosent hittil i år.",
+        "De fleste kurser er 15 minutter forsinket (abonnenter kan aktivere sanntidskurser for Oslo Børs).",
+        "Årets oppgang kommer på toppen av flere år med solid avkastning på Oslo Børs.",
+        "Det var imidlertid etter et fall på 52 prosent året før, slik at børsen fremdeles var solid under sin daværende rekordnotering."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/EbwWqK/kan-oppgangen-paa-oslo-boers-fortsette",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/27bf0654-f13a-3557-990f-8b27c272e764?fit=crop&h=675&upscale=true&w=1200&s=fe0b415a1ffa76bc00f1b58b5caf3386017822dc",
+      "localImage": "assets/news/db50b81db858ff.jpg",
+      "score": 13
+    },
+    {
+      "id": "db278d88d9e2f0",
+      "category": "Norge",
+      "published": "18.12. 07:01",
+      "publishedISO": "2026-12-18T07:01:10+01:00",
+      "title": "Regjeringen vil gi tilskudd til gruvedrift i Sør-Varanger: – En gledens dag, sier ordføreren",
+      "summary": "Foto: Kristin Humstad / NRK Nyheten om at regjeringen vil bidra til å blåse liv i gruvedriften i Sør-Varanger i Kirkenes gleder Høyre-ordfører i kommunen Magnus Mæland. – Jeg vil berømme regjeringen. Mæland er ikke så opptatt av hvordan regjeringen tenker løse dette, men han sier at det viktige er at de holder fast på premisset om hvorfor gruvedriften må på beina igjen. Det er av stor strategisk betydning, derfor sier vi i dag at vi ønsker å bidra og strekke ut en hånd til Sør-Varanger, sier Myrseth til NRK.",
+      "keyPoints": [
+        "Det er av stor strategisk betydning, derfor sier vi i dag at vi ønsker å bidra og strekke ut en hånd til Sør-Varanger, sier Myrseth til NRK.",
+        "Foto: Kristin Humstad / NRK Nyheten om at regjeringen vil bidra til å blåse liv i gruvedriften i Sør-Varanger i Kirkenes gleder Høyre-ordfører i kommunen Magnus Mæland. – Jeg vil berømme regjeringen.",
+        "Mæland er ikke så opptatt av hvordan regjeringen tenker løse dette, men han sier at det viktige er at de holder fast på premisset om hvorfor gruvedriften må på beina igjen.",
+        "Dette betyr en ny tid for Kirkenes og Sør-Varanger, sier Mæland."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/regjeringen-vil-gi-tilskudd-til-gruvedrift-i-sor-varanger-en-gledens-dag-sier-ordforeren-1536409",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/85gIf2uZZ0JUR5vnEWfxyA?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829176713~hmac=b0e15589ab117cd8d82c31ca2907712daa725f3ca1c329e275ff78f182b2a81c",
+      "localImage": "assets/news/db278d88d9e2f0.jpg",
+      "score": 12
+    },
+    {
+      "id": "2fa43c2ce8ad8e",
+      "category": "Norge",
+      "published": "17.12. 10:24",
+      "publishedISO": "2026-12-17T10:24:23+01:00",
+      "title": "Forsvaret oppretter krigssykehus i Finnmark",
+      "summary": "Lange avstander og en aggressiv nabo i øst gjør at Forsvaret etablerer et mobilt sykehus i Finnmark. Forsvaret vil nå opprette et mobilt feltsykehus i Finnmark. Forsvaret kaller feltsykehuset de vil ha i Finnmark for Role 3-sykehus. – Forsvaret skal ha tilgang på minimum tre Role 3-sykehus: ett i sør, ett i nord og ett mobilt, sa forsvarssjef Eirik Kristoffersen i en tale onsdag.",
+      "keyPoints": [
+        "Forsvaret kaller feltsykehuset de vil ha i Finnmark for Role 3-sykehus. – Forsvaret skal ha tilgang på minimum tre Role 3-sykehus: ett i sør, ett i nord og ett mobilt, sa forsvarssjef Eirik Kristoffersen i en tale onsdag.",
+        "Lange avstander og en aggressiv nabo i øst gjør at Forsvaret etablerer et mobilt sykehus i Finnmark.",
+        "Forsvaret vil nå opprette et mobilt feltsykehus i Finnmark.",
+        "På den måten kan vi redde flest mulig liv hvis noen skulle komme til skade, sier generallege i Forsvaret Petter Iversen."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/forsvaret-oppretter-krigssykehus-i-finnmark-1536265",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/uksObEQAE73rr7h5-tFS-w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0784)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8433))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829176801~hmac=4d5791a4655b3506b7ae4dd969895259b3b7491846096d74d81fb2d2d4b0efee",
+      "localImage": "assets/news/2fa43c2ce8ad8e.jpg",
+      "score": 12
     }
   ]
 }
