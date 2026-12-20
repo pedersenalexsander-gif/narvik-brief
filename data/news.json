@@ -1,6 +1,6 @@
 {
-  "updatedAt": "20.12.2026 kl. 20:50",
-  "updatedISO": "2026-12-20T20:50:54.872417+01:00",
+  "updatedAt": "21.12.2026 kl. 00:07",
+  "updatedISO": "2026-12-21T00:07:58.419055+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,6 +22,132 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/LYkQqkS4cnsJ-AuzEeAKUw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.079)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8427))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829329655~hmac=f20c3833a8b44ec83b0f6eea669b98dca6cc623bc65509afef479b7a982e6bc5",
       "localImage": "assets/news/851bfaf72e4917.webp",
+      "score": 12
+    },
+    {
+      "id": "60ac278076f61b",
+      "category": "Norge",
+      "published": "20.12. 21:14",
+      "publishedISO": "2026-12-20T21:14:51+01:00",
+      "title": "Kampen om ledervervet: – Tar på meg oppgavene partiet ønsker",
+      "summary": "Selv sier han at han er «villig til å gjøre jobben partiet vil at jeg skal gjøre». Han overtok partiet i 2014, og er den lengstsittende Sp-lederen i historien. Han har også erfaring som landbruks- og matminister og som statssekretær i både Olje- og energidepartementet og Samferdselsdepartementet. – Jeg har ikke noen ambisjoner om å lansere meg selv som noe som helst, men bare si at jeg er villig til å gjøre den jobben som partiet vil at jeg skal gjøre.",
+      "keyPoints": [
+        "Han har også erfaring som landbruks- og matminister og som statssekretær i både Olje- og energidepartementet og Samferdselsdepartementet. – Jeg har ikke noen ambisjoner om å lansere meg selv som noe som helst, men bare si at jeg er villig til å gjøre den jobben som partiet vil at jeg skal gjøre.",
+        "Han overtok partiet i 2014, og er den lengstsittende Sp-lederen i historien.",
+        "POTENSIELL ARVTAKER?: Stortingsrepresentant Geir Pollestad (Sp) er en av kandidatene som nevnes for ledervervet i Senterpartiet.",
+        "Brita Skallerud, fylkesleder i Akershus Senterparti, bekrefter at de har levert sine innspill etter et styremøte lørdag – men ønsker ikke å si noe mer enn det. – Vi har foreslått aktuelle navn, og nå er det opp til valgkomiteen å behandle det og sette sammen en ledertrio."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/kampen-om-ledervervet-tar-pa-meg-oppgavene-partiet-onsker-1536548",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/vkipm_-gAdNlD-ZMm3vIAQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829339287~hmac=fc1cddd1373f329179b18d1ef1d16160ea8f5d5b3ff37a7a4768b367b3031d81",
+      "localImage": "assets/news/60ac278076f61b.webp",
+      "score": 13
+    },
+    {
+      "id": "a00bd032dd8d28",
+      "category": "Verden",
+      "published": "20.12. 23:19",
+      "publishedISO": "2026-12-20T23:19:15+01:00",
+      "title": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say",
+      "summary": "Broen har kontinuerlig vært mål for ukrainsk brann. Ytterligere angrep på en nøkkelbro som forbinder Russland med det okkuperte Krim har \"fullstendig stoppet\" jernbanetrafikken til halvøya, har Ukrainas generalstab sagt. Mer enn 20 treff ble registrert på jernbaneseksjonen av Kerch-broen, sa den ukrainske generalstaben med henvisning til de siste angrepene, med \"flere\" FP-5 Flamingo-missiler direkte treffer der buesøylen går sammen med broen ved \"en av de mest sårbare delene av strukturen\". Ukraina ødela en veiseksjon og en av de to buene til den 19 km lange (12 miles) Kerch-broen forrige måned.",
+      "keyPoints": [
+        "Broen har kontinuerlig vært mål for ukrainsk brann. Ytterligere angrep på en nøkkelbro som forbinder Russland med det okkuperte Krim har \"fullstendig stoppet\" jernbanetrafikken til halvøya, har Ukrainas generalstab sagt.",
+        "Mer enn 20 treff ble registrert på jernbaneseksjonen av Kerch-broen, sa den ukrainske generalstaben med henvisning til de siste angrepene, med \"flere\" FP-5 Flamingo-missiler direkte treffer der buesøylen går sammen med broen ved \"en av de mest sårbare delene av strukturen\".",
+        "Ukraina ødela en veiseksjon og en av de to buene til den 19 km lange (12 miles) Kerch-broen forrige måned.",
+        "I sin siste daglige rapport sa det Washington-baserte Institute for the Study of War at Ukrainas pågående streikekampanje hadde \"alvorlig degradert Russlands bakkekommunikasjonslinjer ... i det sørlige okkuperte Ukraina som forsyner okkuperte Krim via land- og sjøveier\"."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "localImage": "assets/news/a00bd032dd8d28.jpg",
+      "score": 17
+    },
+    {
+      "id": "c9bf5fa10d2e9b",
+      "category": "Økonomi",
+      "published": "20.12. 12:14",
+      "publishedISO": "2026-12-20T12:14:08+01:00",
+      "title": "Hvordan hindre at kunstig intelligens svekker vår evne til å tenke",
+      "summary": "CAMBRIDGE—Fordelene ved bruk av kunstig intelligens er nærmest grenseløse når det gjelder liv som kan reddes eller forbedres. I motsetning til andre maskiner, som kalkulatorer og datamaskiner, kan kunstig intelligens svekke disse evnene på en uopprettelig måte. Jo mer jeg stoler på AI, jo mindre forstår jeg, og jo mindre jeg forstår, jo mindre kan du lære av meg.",
+      "keyPoints": [
+        "CAMBRIDGE—Fordelene ved bruk av kunstig intelligens er nærmest grenseløse når det gjelder liv som kan reddes eller forbedres.",
+        "I motsetning til andre maskiner, som kalkulatorer og datamaskiner, kan kunstig intelligens svekke disse evnene på en uopprettelig måte.",
+        "Jo mer jeg stoler på AI, jo mindre forstår jeg, og jo mindre jeg forstår, jo mindre kan du lære av meg.",
+        "Etter hvert som vi overlater stadig flere oppgaver til AI, blir de særegne bidragene fra menneskelig tenkning uklare, insentivene til å investere i utviklingen av menneskelige evner undergraves, og resonnering, innsikt og forestillingsevne påføres langvarig skade."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/teknologi/i/nLwBEo/hvordan-hindre-at-kunstig-intelligens-svekker-vaar-evne-til-aa-tenke",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/85eaeafa-bcdd-3b6c-89cb-4d6b46e347fd?fit=crop&h=675&upscale=true&w=1200&s=3729efe1363509b3a42fd49f1f74f938986896fe",
+      "localImage": "assets/news/c9bf5fa10d2e9b.jpg",
+      "score": 16
+    },
+    {
+      "id": "0781b04b1868a2",
+      "category": "Økonomi",
+      "published": "20.12. 12:21",
+      "publishedISO": "2026-12-20T12:21:09+01:00",
+      "title": "Nybolig­markedet blør: – Det mest utfordrende jeg noen gang har jobbet med",
+      "summary": "Eiendomsmegler Iga Okon selger én leilighet i måneden der hun burde solgt én i uken. – Jeg vil ikke si at det var lettere før, men det gikk mye fortere, sier Iga Okon i Sem & Johnsen til E24. Salget av nye boliger falt 8 prosent i november og boligunderskuddet fortsetter å vokse, ifølge Boligprodusentene. – Det er det mest utfordrende markedet jeg noen gang har jobbet med, sier Okon om dagens marked. Målet er å være sluttsolgt når prosjektet er ferdig står ferdig i 2028. – Jeg bør selge en leilighet i uka, men selger en leilighet i måneden, sier Okon.",
+      "keyPoints": [
+        "Salget av nye boliger falt 8 prosent i november og boligunderskuddet fortsetter å vokse, ifølge Boligprodusentene. – Det er det mest utfordrende markedet jeg noen gang har jobbet med, sier Okon om dagens marked.",
+        "Eiendomsmegler Iga Okon selger én leilighet i måneden der hun burde solgt én i uken. – Jeg vil ikke si at det var lettere før, men det gikk mye fortere, sier Iga Okon i Sem & Johnsen til E24.",
+        "Målet er å være sluttsolgt når prosjektet er ferdig står ferdig i 2028. – Jeg bør selge en leilighet i uka, men selger en leilighet i måneden, sier Okon.",
+        "Eiendomsmegleren og partneren har jobbet med å selge nye boliger i snart ni år. – Det har skjedd mye i løpet av de årene."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/norsk-oekonomi/i/xJ4R8V/nyboligmarkedet-bloer-det-mest-utfordrende-jeg-noen-gang-har-jobbet-med",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/899deeaa-162c-3366-8b4c-a46683771a34?fit=crop&h=675&upscale=true&w=1200&s=1f7bb135812cb3ad2fa34922330a26b927e26f11",
+      "localImage": "assets/news/0781b04b1868a2.jpg",
+      "score": 14
+    },
+    {
+      "id": "7a8df290c0da76",
+      "category": "Verden",
+      "published": "20.12. 18:12",
+      "publishedISO": "2026-12-20T18:12:28+01:00",
+      "title": "Melania Trump calls Thomas Massie's Epstein allegations 'lies'",
+      "summary": "Førstedame Melania Trump har sagt at en republikansk kongressmedlem som uten bevis spekulerte i at Epstein-filene inneholder pinlig informasjon om henne, sprer «grunnløse løgner». Han kalte kommentarene hennes \"en distraksjon fra nedslaget Donald Trump tok denne uken\". \"Den eneste tingen Donald Trump gjør, du kan stole på at han gjør hele tiden, er å passe på seg selv, og jeg spekulerte i at han kanskje prøver å se etter Melania [Trump] også,\" sa Massie. Hun overrasket alle,\" sa han. \"Hvorfor følte hun at hun trengte å komme foran det?\" Melania Trump sa at hun ikke hadde vært et offer for Epstein, som hun bare kort \"krysset veier\" med i 2000.",
+      "keyPoints": [
+        "Førstedame Melania Trump har sagt at en republikansk kongressmedlem som uten bevis spekulerte i at Epstein-filene inneholder pinlig informasjon om henne, sprer «grunnløse løgner».",
+        "Hun overrasket alle,\" sa han. \"Hvorfor følte hun at hun trengte å komme foran det?\" Melania Trump sa at hun ikke hadde vært et offer for Epstein, som hun bare kort \"krysset veier\" med i 2000.",
+        "Han kalte kommentarene hennes \"en distraksjon fra nedslaget Donald Trump tok denne uken\". \"Den eneste tingen Donald Trump gjør, du kan stole på at han gjør hele tiden, er å passe på seg selv, og jeg spekulerte i at han kanskje prøver å se etter Melania [Trump] også,\" sa Massie.",
+        "Et bilde tatt i 2000 viser Donald Trump med sin daværende kjæreste og fremtidige kone Melania Knauss, stående ved siden av Jeffrey Epstein og Ghislaine Maxwell på Mar-a-Lago-klubben Mens presidenten har erkjent at han kjente Epstein en tid, hevdet han senere at han utviste ham fra Mar-a-Lago-klubben sin i Palm Beach, Florida, fordi han var en \"creep\"."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+      "localImage": "assets/news/7a8df290c0da76.jpg",
+      "score": 16
+    },
+    {
+      "id": "57c1b1343171a1",
+      "category": "Norge",
+      "published": "20.12. 20:46",
+      "publishedISO": "2026-12-20T20:46:18+01:00",
+      "title": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
+      "summary": "Den hardt pressede sporten henter inspirasjon fra Formel 1, og lanserer helt nye konkurranser denne vinteren. HJELP: Kombinertsporten og Einar Lurås Oftebro (t.h) henter inspirasjon fra verdens største bilsport, Formel 1 og Lewis Hamilton (t.v). Slik skal de revolusjonere en sport som er i ferd med å forsvinne. – Det er litt desperasjon, det er ingen tvil om det, sier Einar Lurås Oftebro til NRK.",
+      "keyPoints": [
+        "Slik skal de revolusjonere en sport som er i ferd med å forsvinne. – Det er litt desperasjon, det er ingen tvil om det, sier Einar Lurås Oftebro til NRK.",
+        "Den hardt pressede sporten henter inspirasjon fra Formel 1, og lanserer helt nye konkurranser denne vinteren.",
+        "HJELP: Kombinertsporten og Einar Lurås Oftebro (t.h) henter inspirasjon fra verdens største bilsport, Formel 1 og Lewis Hamilton (t.v).",
+        "Arrangøren i Lake Placid ønsker blant annet å kontakte amerikanske superstjerner som Lindsey Vonn og Jessie Diggins med spørsmål om de vil ta på seg rollen, forteller renndirektør i FIS, Lasse Ottesen, til NRK."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/henter-inn-superstjerner-som-trenere-det-er-litt-desperasjon-1536102",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/MNAQ3zVJio07ndlkiDbw_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0086)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9834))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829332005~hmac=05daedbff94b312113ecd841241ef51cd8785a2716c926449e237101a2eba55b",
+      "localImage": "assets/news/57c1b1343171a1.webp",
       "score": 13
     },
     {
@@ -46,69 +172,6 @@
       "score": 13
     },
     {
-      "id": "7a8df290c0da76",
-      "category": "Verden",
-      "published": "20.12. 18:12",
-      "publishedISO": "2026-12-20T18:12:28+01:00",
-      "title": "Melania Trump calls Thomas Massie's Epstein allegations 'lies'",
-      "summary": "Førstedame Melania Trump har sagt at en republikansk kongressmedlem som uten bevis spekulerte i at Epstein-filene inneholder pinlig informasjon om henne, sprer «grunnløse løgner». Han kalte kommentarene hennes \"en distraksjon fra nedslaget Donald Trump tok denne uken\". \"Den eneste tingen Donald Trump gjør, du kan stole på at han gjør hele tiden, er å passe på seg selv, og jeg spekulerte i at han kanskje prøver å se etter Melania [Trump] også,\" sa Massie. Hun overrasket alle,\" sa han. \"Hvorfor følte hun at hun trengte å komme foran det?\" Melania Trump sa at hun ikke hadde vært et offer for Epstein, som hun bare kort \"krysset veier\" med i 2000.",
-      "keyPoints": [
-        "Førstedame Melania Trump har sagt at en republikansk kongressmedlem som uten bevis spekulerte i at Epstein-filene inneholder pinlig informasjon om henne, sprer «grunnløse løgner».",
-        "Hun overrasket alle,\" sa han. \"Hvorfor følte hun at hun trengte å komme foran det?\" Melania Trump sa at hun ikke hadde vært et offer for Epstein, som hun bare kort \"krysset veier\" med i 2000.",
-        "Han kalte kommentarene hennes \"en distraksjon fra nedslaget Donald Trump tok denne uken\". \"Den eneste tingen Donald Trump gjør, du kan stole på at han gjør hele tiden, er å passe på seg selv, og jeg spekulerte i at han kanskje prøver å se etter Melania [Trump] også,\" sa Massie.",
-        "Et bilde tatt i 2000 viser Donald Trump med sin daværende kjæreste og fremtidige kone Melania Knauss, stående ved siden av Jeffrey Epstein og Ghislaine Maxwell på Mar-a-Lago-klubben Mens presidenten har erkjent at han kjente Epstein en tid, hevdet han senere at han utviste ham fra Mar-a-Lago-klubben sin i Palm Beach, Florida, fordi han var en \"creep\"."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-      "localImage": "assets/news/7a8df290c0da76.jpg",
-      "score": 17
-    },
-    {
-      "id": "c9bf5fa10d2e9b",
-      "category": "Økonomi",
-      "published": "20.12. 12:14",
-      "publishedISO": "2026-12-20T12:14:08+01:00",
-      "title": "Hvordan hindre at kunstig intelligens svekker vår evne til å tenke",
-      "summary": "CAMBRIDGE—Fordelene ved bruk av kunstig intelligens er nærmest grenseløse når det gjelder liv som kan reddes eller forbedres. I motsetning til andre maskiner, som kalkulatorer og datamaskiner, kan kunstig intelligens svekke disse evnene på en uopprettelig måte. Jo mer jeg stoler på AI, jo mindre forstår jeg, og jo mindre jeg forstår, jo mindre kan du lære av meg.",
-      "keyPoints": [
-        "CAMBRIDGE—Fordelene ved bruk av kunstig intelligens er nærmest grenseløse når det gjelder liv som kan reddes eller forbedres.",
-        "I motsetning til andre maskiner, som kalkulatorer og datamaskiner, kan kunstig intelligens svekke disse evnene på en uopprettelig måte.",
-        "Jo mer jeg stoler på AI, jo mindre forstår jeg, og jo mindre jeg forstår, jo mindre kan du lære av meg.",
-        "Etter hvert som vi overlater stadig flere oppgaver til AI, blir de særegne bidragene fra menneskelig tenkning uklare, insentivene til å investere i utviklingen av menneskelige evner undergraves, og resonnering, innsikt og forestillingsevne påføres langvarig skade."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/teknologi/i/nLwBEo/hvordan-hindre-at-kunstig-intelligens-svekker-vaar-evne-til-aa-tenke",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/85eaeafa-bcdd-3b6c-89cb-4d6b46e347fd?fit=crop&h=675&upscale=true&w=1200&s=3729efe1363509b3a42fd49f1f74f938986896fe",
-      "localImage": "assets/news/c9bf5fa10d2e9b.jpg",
-      "score": 17
-    },
-    {
-      "id": "0781b04b1868a2",
-      "category": "Økonomi",
-      "published": "20.12. 12:21",
-      "publishedISO": "2026-12-20T12:21:09+01:00",
-      "title": "Nybolig­markedet blør: – Det mest utfordrende jeg noen gang har jobbet med",
-      "summary": "Eiendomsmegler Iga Okon selger én leilighet i måneden der hun burde solgt én i uken. – Jeg vil ikke si at det var lettere før, men det gikk mye fortere, sier Iga Okon i Sem & Johnsen til E24. Salget av nye boliger falt 8 prosent i november og boligunderskuddet fortsetter å vokse, ifølge Boligprodusentene. – Det er det mest utfordrende markedet jeg noen gang har jobbet med, sier Okon om dagens marked. Målet er å være sluttsolgt når prosjektet er ferdig står ferdig i 2028. – Jeg bør selge en leilighet i uka, men selger en leilighet i måneden, sier Okon.",
-      "keyPoints": [
-        "Salget av nye boliger falt 8 prosent i november og boligunderskuddet fortsetter å vokse, ifølge Boligprodusentene. – Det er det mest utfordrende markedet jeg noen gang har jobbet med, sier Okon om dagens marked.",
-        "Eiendomsmegler Iga Okon selger én leilighet i måneden der hun burde solgt én i uken. – Jeg vil ikke si at det var lettere før, men det gikk mye fortere, sier Iga Okon i Sem & Johnsen til E24.",
-        "Målet er å være sluttsolgt når prosjektet er ferdig står ferdig i 2028. – Jeg bør selge en leilighet i uka, men selger en leilighet i måneden, sier Okon.",
-        "Eiendomsmegleren og partneren har jobbet med å selge nye boliger i snart ni år. – Det har skjedd mye i løpet av de årene."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/norsk-oekonomi/i/xJ4R8V/nyboligmarkedet-bloer-det-mest-utfordrende-jeg-noen-gang-har-jobbet-med",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/899deeaa-162c-3366-8b4c-a46683771a34?fit=crop&h=675&upscale=true&w=1200&s=1f7bb135812cb3ad2fa34922330a26b927e26f11",
-      "localImage": "assets/news/0781b04b1868a2.jpg",
-      "score": 15
-    },
-    {
       "id": "09cef04538f630",
       "category": "Norge",
       "published": "20.12. 19:24",
@@ -130,87 +193,24 @@
       "score": 13
     },
     {
-      "id": "a4fce0f06cf1d3",
-      "category": "Verden",
-      "published": "20.12. 18:57",
-      "publishedISO": "2026-12-20T18:57:08+01:00",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "Se: BBC rapporterer fra Hizbollah-protesten i Beirut Titusenvis av tilhengere av den libanesiske sjia-væpnede gruppen Hizbollah har sluttet seg til en protest i sentrale Beirut, ettersom motstanden med regjeringen intensiveres. Protesten kommer midt i gruppens verste konfrontasjon med den libanesiske staten på nesten to tiår og i kjølvannet av regjeringens beslutning om å avvæpne Hizbollah. Mer enn 150 000 Hizbollah-tilhengere deltok i protesten, rapporterte nyhetsbyrået AFP, som siterer en ikke navngitt sikkerhetskilde.",
+      "id": "88c7e8c11bdddc",
+      "category": "Norge",
+      "published": "19.12. 23:24",
+      "publishedISO": "2026-12-19T23:24:00+01:00",
+      "title": "Demonstrasjoner i Tel Aviv utviklet seg til opptøyer",
+      "summary": "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer. Lørdagens demonstrasjon i Tel Aviv der flere tusen mennesker deltok utviklet seg til opptøyer og sammenstøt mellom demonstranter og politi. Foto: Ohad Zwigenberg / AP / NTB Demonstrantene blokkerte blant annet en motorvei i Tel Aviv.",
       "keyPoints": [
-        "Se: BBC rapporterer fra Hizbollah-protesten i Beirut Titusenvis av tilhengere av den libanesiske sjia-væpnede gruppen Hizbollah har sluttet seg til en protest i sentrale Beirut, ettersom motstanden med regjeringen intensiveres.",
-        "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-        "Protesten kommer midt i gruppens verste konfrontasjon med den libanesiske staten på nesten to tiår og i kjølvannet av regjeringens beslutning om å avvæpne Hizbollah.",
-        "Noen demonstranter brente papirark som skildrer Libanons president Joseph Aoun og statsminister Nawaf Salam I nesten tre uker har Hizbollah organisert protester i Beirut og andre deler av landet."
+        "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer.",
+        "Lørdagens demonstrasjon i Tel Aviv der flere tusen mennesker deltok utviklet seg til opptøyer og sammenstøt mellom demonstranter og politi.",
+        "Foto: Ohad Zwigenberg / AP / NTB Demonstrantene blokkerte blant annet en motorvei i Tel Aviv.",
+        "I rekke israelske byer har det de siste dagene vært demonstrasjoner mot den nyutnevnte statsministeren Gadi Eisenkot og hans regjering."
       ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/a4fce0f06cf1d3.jpg",
-      "score": 13
-    },
-    {
-      "id": "ab80c10121f5ea",
-      "category": "Økonomi",
-      "published": "20.12. 18:11",
-      "publishedISO": "2026-12-20T18:11:06+01:00",
-      "title": "Får beholde feil strømstøtte",
-      "summary": "Myndighetene vil ikke kreve tilbake feil strømstøtte fra studentsamskipnader hvis pengene har kommet studentene til gode. Reguleringsmyndigheten for energi i NVE (RME) vil ikke kreve tilbake strømstøtte og Norgespris som feilaktig er gitt til studentsamskipnader og studentboligstiftelser. Fire nettselskaper har oppgitt at 13 kunder har fått feilutbetalt støtte. «RME kan kreve tilbake beløp som er utbetalt feil gjennom strømstøtte og Norgespris.",
-      "keyPoints": [
-        "Fire nettselskaper har oppgitt at 13 kunder har fått feilutbetalt støtte. «RME kan kreve tilbake beløp som er utbetalt feil gjennom strømstøtte og Norgespris.",
-        "Myndighetene vil ikke kreve tilbake feil strømstøtte fra studentsamskipnader hvis pengene har kommet studentene til gode.",
-        "Reguleringsmyndigheten for energi i NVE (RME) vil ikke kreve tilbake strømstøtte og Norgespris som feilaktig er gitt til studentsamskipnader og studentboligstiftelser.",
-        "I noen tilfeller gikk forbruket til næringsvirksomhet, og disse pengene må betales tilbake. – Strømstøtte og Norgespris gjelder husholdningers strømforbruk."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/53nR7X/faar-beholde-feil-stroemstoette",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/0c33eb00-c3c8-3b79-a308-3f0dcd30f0d7?fit=crop&h=675&upscale=true&w=1200&s=baab6309129ff6e313f0b4954eee2d24a42b4048",
-      "localImage": "assets/news/ab80c10121f5ea.jpg",
-      "score": 13
-    },
-    {
-      "id": "c3774dee4dad73",
-      "category": "Verden",
-      "published": "20.12. 17:23",
-      "publishedISO": "2026-12-20T17:23:27+01:00",
-      "title": "Lebanon: BBC reports from Hezbollah protest in Beirut",
-      "summary": "Titusenvis av tilhengere av den libanesiske sjia-væpnede gruppen Hizbollah sluttet seg til en protest i sentrale Beirut, ettersom motstanden med regjeringen intensiveres. BBCs Midtøsten-korrespondent Hugo Bachega rapporterer fra Beirut. Hizbollah-tilhengere protesterer i Beirut under motstand mot den libanesiske regjeringen.",
-      "keyPoints": [
-        "Titusenvis av tilhengere av den libanesiske sjia-væpnede gruppen Hizbollah sluttet seg til en protest i sentrale Beirut, ettersom motstanden med regjeringen intensiveres.",
-        "BBCs Midtøsten-korrespondent Hugo Bachega rapporterer fra Beirut.",
-        "Video, 00:01:39 Det oppstår sammenstøt i Beirut midt i Hizbollah-trusselen. Hva betyr Israels nye leder for USA og Trump?",
-        "Video, 00:01:18Hezbollah supporters protest in Beirut amid stand-off with Lebanese government Up Next."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
-      "localImage": "assets/news/c3774dee4dad73.jpg",
-      "score": 13
-    },
-    {
-      "id": "4906da446da0fa",
-      "category": "Verden",
-      "published": "20.12. 16:29",
-      "publishedISO": "2026-12-20T16:29:13+01:00",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "Se: USAs visepresident Vance utfordrer ham på Turning Point-arrangementet. USAs visepresident JD Vance ble utropt og utskældt gjentatte ganger under uttalelser han kom med på en konservativ konferanse i Arizona på lørdag. \"Nå vet jeg at det er mange mennesker der ute som er frustrerte,\" sa Vance og anerkjente meningsmotstanderne i mengden. På et tidspunkt under sine bemerkninger refererte Vance til Charlie Kirks praksis med å engasjere seg i politiske debatter med folk han var uenig med: \"La oss ha debatten, la oss ha samtalen.\" I forrige uke oppfordret den høyreekstreme kommentator Nick Fuentes sine følgere til å \"infiltrere\" konferansen og bølle visepresidenten. Imidlertid rapporterer Associated Press at motstanden mot Vance på arrangementet var mer utbredt enn bare kontingenten av grublerier som ble eskortert ut av lokalet.",
-      "keyPoints": [
-        "Se: USAs visepresident Vance utfordrer ham på Turning Point-arrangementet. USAs visepresident JD Vance ble utropt og utskældt gjentatte ganger under uttalelser han kom med på en konservativ konferanse i Arizona på lørdag. \"Nå vet jeg at det er mange mennesker der ute som er frustrerte,\" sa Vance og anerkjente meningsmotstanderne i mengden.",
-        "Imidlertid rapporterer Associated Press at motstanden mot Vance på arrangementet var mer utbredt enn bare kontingenten av grublerier som ble eskortert ut av lokalet.",
-        "På et tidspunkt under sine bemerkninger refererte Vance til Charlie Kirks praksis med å engasjere seg i politiske debatter med folk han var uenig med: \"La oss ha debatten, la oss ha samtalen.\" I forrige uke oppfordret den høyreekstreme kommentator Nick Fuentes sine følgere til å \"infiltrere\" konferansen og bølle visepresidenten.",
-        "Denne talen ble av noen sett på som en audition for republikanske velgere i forkant av valget. «Jeg hører de få ankelbiterne der ute», sa han mens demonstrantene sang sin motstand mot krigen i Iran – et tema som har blitt kilden til intense splittelser i konservativ politikk siden president Donald Trump startet operasjonen med Israel i februar."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
-      "localImage": "assets/news/4906da446da0fa.jpg",
+      "url": "https://www.nrk.no/artikkel/demonstrasjoner-i-tel-aviv-utviklet-seg-til-opptoyer-1536569",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/bInzXY4Xiko3v7tw8zXVRw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829325443~hmac=fdea35f8ef597229af09ceeb6728cdb8e8f58ea12ea25b350d1fb7ee277eff19",
+      "localImage": "assets/news/88c7e8c11bdddc.jpg",
       "score": 13
     }
   ]
