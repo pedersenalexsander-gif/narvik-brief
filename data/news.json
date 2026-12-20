@@ -1,91 +1,49 @@
 {
-  "updatedAt": "20.12.2026 kl. 01:08",
-  "updatedISO": "2026-12-20T01:08:39.018815+01:00",
+  "updatedAt": "20.12.2026 kl. 06:01",
+  "updatedISO": "2026-12-20T06:01:37.830941+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "092ea9e2b3873a",
-      "category": "Nord-Norge",
-      "published": "19.12. 16:36",
-      "publishedISO": "2026-12-19T16:36:17+01:00",
-      "title": "Brukar bannskap som medisin: – Får letta litt på trykket",
-      "summary": "Det følast som at du får letta litt på trykket, definitivt, seier ho. For Ida er det å banne litt som medisin, det lettar på trykket. Da kan det vere forløysande med grove gloser. – Viss ein står i ein spent situasjon der det kanskje er litt stilt og sånt, og ein person bryt saman og kjem med ein skikkeleg saftig bannskap, så sprekk det liksom hol på situasjonen, og så kan ein heller flire litt av det, fortel tromsøværingen. – Det er ein del av måten vi kommuniserer på, seier Grape.",
-      "keyPoints": [
-        "Det følast som at du får letta litt på trykket, definitivt, seier ho.",
-        "For Ida er det å banne litt som medisin, det lettar på trykket.",
-        "Da kan det vere forløysande med grove gloser. – Viss ein står i ein spent situasjon der det kanskje er litt stilt og sånt, og ein person bryt saman og kjem med ein skikkeleg saftig bannskap, så sprekk det liksom hol på situasjonen, og så kan ein heller flire litt av det, fortel tromsøværingen. – Det er ein del av måten vi kommuniserer på, seier Grape.",
-        "Ho meiner det er god hjelp i bannskap når dei er ute i Barentshavet: – Det er jo som medisin nesten."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/brukar-bannskap-som-medisin-far-letta-litt-pa-trykket-1535994",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/l95xlzR-vTszhPzc06nzDw?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829246003~hmac=bf7c725f5e1fbbc58d9aeab3fb40042a34be40b97387d3e5979efc909ceaf4ce",
-      "localImage": "assets/news/092ea9e2b3873a.jpg",
-      "score": 12
-    },
-    {
-      "id": "00caea308e70d2",
+      "id": "88c7e8c11bdddc",
       "category": "Norge",
       "published": "19.12. 23:24",
       "publishedISO": "2026-12-19T23:24:00+01:00",
-      "title": "Store demonstrasjoner i Tel Aviv – Netanyahu ber støttespillerne kjempe",
-      "summary": "Minst 29 politifolk er såret i sammenstøt mellom politi og demonstranter i Tel Aviv lørdag. STORE DEMONSTRASJONER: Tusenvis av demonstranter fra den israelske høyreopposisjonen protesterer i Tel Aviv lørdag kveld. Tidligere statsminister Benjamin Netanyahu ber støttespillerne kjempe mot den nye regjeringen.",
+      "title": "Demonstrasjoner i Tel Aviv utviklet seg til opptøyer",
+      "summary": "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer. STORE DEMONSTRASJONER: Tusenvis av demonstranter fra den israelske høyreopposisjonen demonstrerte i Tel Aviv lørdag kveld mot landets nye regjering. Lørdagens demonstrasjon i Tel Aviv der flere tusen mennesker deltok utviklet seg til opptøyer og sammenstøt mellom demonstranter og politi.",
       "keyPoints": [
-        "STORE DEMONSTRASJONER: Tusenvis av demonstranter fra den israelske høyreopposisjonen protesterer i Tel Aviv lørdag kveld.",
-        "Tidligere statsminister Benjamin Netanyahu ber støttespillerne kjempe mot den nye regjeringen.",
-        "Minst 29 politifolk er såret i sammenstøt mellom politi og demonstranter i Tel Aviv lørdag.",
-        "Foto: Ariel Schalit / AP / NTB Det er meldt om at en motorvei er sperret av demonstranter og forsinkelser på toglinjer som følge av demonstranter i sporet i Tel Aviv."
+        "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer.",
+        "Lørdagens demonstrasjon i Tel Aviv der flere tusen mennesker deltok utviklet seg til opptøyer og sammenstøt mellom demonstranter og politi.",
+        "STORE DEMONSTRASJONER: Tusenvis av demonstranter fra den israelske høyreopposisjonen demonstrerte i Tel Aviv lørdag kveld mot landets nye regjering.",
+        "Foto: Ohad Zwigenberg / AP / NTB Demonstrantene blokkerte blant annet en motorvei i Tel Aviv."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/store-demonstrasjoner-i-tel-aviv-netanyahu-ber-stottespillerne-kjempe-1536569",
+      "url": "https://www.nrk.no/artikkel/demonstrasjoner-i-tel-aviv-utviklet-seg-til-opptoyer-1536569",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/IDnYi99BjUWHJL66RMgsCQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829257951~hmac=882270a4187021ac18408f5666d2cef42d597e0d2991403600c068dce14b4f31",
-      "localImage": "assets/news/00caea308e70d2.jpg",
-      "score": 13
+      "image": "https://bilder.nrk.no/IDnYi99BjUWHJL66RMgsCQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829276775~hmac=aa2a86127caf5c7b6c3fccc12fa420a8edaf4bf85ed953ee13149cb377632905",
+      "localImage": "assets/news/88c7e8c11bdddc.jpg",
+      "score": 16
     },
     {
-      "id": "b2135d7f5a2ab9",
+      "id": "d29a2dcd06f318",
       "category": "Verden",
-      "published": "19.12. 13:37",
-      "publishedISO": "2026-12-19T13:37:58+01:00",
-      "title": "Dune-distributøren beklager kostymedesignerens kommentarer etter at Kina-premieren ble kansellert",
-      "summary": "Den kinesiske distributøren av Dune: Part Three har beklaget kommentarer fra filmens kostymedesigner, etter at premieren i Beijing ble avlyst. Flere kinoer i Beijing, Shanghai og Shenzhen fortalte BBC at alle helgens forhåndsvisninger for filmen, som offisielt åpner i Kina 31. desember, var kansellert og billettene refundert. I kommentarer som fortsatt er synlige på nettstedet og sett av BBC, uttrykte fans av franchisen sjokk. \"Hva mener du at Dune 3 er borte??\" skrev en innbygger i Beijing på Weibo. \"Nei, hvis du skal ta en, ta Avengers 5 ikke Dune 3,\" sa en annen fra Zhejiang, og refererte til den siste Marvel-filmen som har blitt mye panorert, men åpnet i Kina denne helgen.",
+      "published": "20.12. 01:49",
+      "publishedISO": "2026-12-20T01:49:44+01:00",
+      "title": "Seehaus fengsel: Denne familien deler hjemmet sitt med unge lovbrytere",
+      "summary": "Det ser ut som et vanlig hjemsted, bortsett fra at mennene er unge lovbrytere som soner fengselsstraff, og huset er en del av et åpent fengsel, som ligger like utenfor Stuttgart i Tyskland. Debbie og Carsten har en privat leilighet som er knyttet til hjemmet de deler med de unge mennene, og en av dem får utbetalt lønn. Han mente konvensjonelle fengsler ikke klarte å forberede unge lovbrytere på livet etter løslatelse og overtalte den regionale regjeringen i Baden-Württemberg til å prøve en annen tilnærming: å la fanger sone straffen i et familiemiljø.",
       "keyPoints": [
-        "Den kinesiske distributøren av Dune: Part Three har beklaget kommentarer fra filmens kostymedesigner, etter at premieren i Beijing ble avlyst.",
-        "I kommentarer som fortsatt er synlige på nettstedet og sett av BBC, uttrykte fans av franchisen sjokk. \"Hva mener du at Dune 3 er borte??\" skrev en innbygger i Beijing på Weibo. \"Nei, hvis du skal ta en, ta Avengers 5 ikke Dune 3,\" sa en annen fra Zhejiang, og refererte til den siste Marvel-filmen som har blitt mye panorert, men åpnet i Kina denne helgen.",
-        "Flere kinoer i Beijing, Shanghai og Shenzhen fortalte BBC at alle helgens forhåndsvisninger for filmen, som offisielt åpner i Kina 31. desember, var kansellert og billettene refundert.",
-        "Premieren og relaterte hendelser hadde vært planlagt til mandag og tirsdag, og filmens team sa tidligere at de hadde blitt kansellert \"på grunn av justeringer av ordningene\", uten å gi ytterligere detaljer."
+        "Han mente konvensjonelle fengsler ikke klarte å forberede unge lovbrytere på livet etter løslatelse og overtalte den regionale regjeringen i Baden-Württemberg til å prøve en annen tilnærming: å la fanger sone straffen i et familiemiljø.",
+        "Det ser ut som et vanlig hjemsted, bortsett fra at mennene er unge lovbrytere som soner fengselsstraff, og huset er en del av et åpent fengsel, som ligger like utenfor Stuttgart i Tyskland.",
+        "Debbie og Carsten har en privat leilighet som er knyttet til hjemmet de deler med de unge mennene, og en av dem får utbetalt lønn.",
+        "Men for åtte måneder siden bestemte hun og mannen hennes at all frykt de hadde for hva som kunne gå galt ble oppveid av deres ønske om å hjelpe til med å rehabilitere unge lovbrytere."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
-      "localImage": "assets/news/b2135d7f5a2ab9.jpg",
-      "score": 15
-    },
-    {
-      "id": "159dbc81c43530",
-      "category": "Økonomi",
-      "published": "18.12. 22:18",
-      "publishedISO": "2026-12-18T22:18:54+01:00",
-      "title": "Musk gir barn SpaceX-aksjer i julegave",
-      "summary": "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken. I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut. Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
-      "keyPoints": [
-        "Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
-        "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken.",
-        "I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut.",
-        "President og driftsdirektør i SpaceX, Gwynne Shotwell, har sammen med mannen Robert allerede delt ut over 2 millioner aksjer gjennom en gave til barn i områder med lavere husholdningsinntekter enn snittet i USA."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/aGW8j5/musk-gir-barn-spacex-aksjer-i-julegave",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/fe0b813d-3c06-39ba-8486-aa06dd0029a7?fit=crop&h=675&upscale=true&w=1200&s=12055b6ec44bea0c35a4494e0473e373bb96904c",
-      "localImage": "assets/news/159dbc81c43530.jpg",
-      "score": 15
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
+      "localImage": "assets/news/d29a2dcd06f318.png",
+      "score": 13
     },
     {
       "id": "d0c195bb0fba8b",
@@ -109,25 +67,25 @@
       "score": 15
     },
     {
-      "id": "ca24cd26a4cfc0",
-      "category": "AI",
-      "published": "18.12. 19:08",
-      "publishedISO": "2026-12-18T19:08:57+01:00",
-      "title": "007 First Light will return - IO Interactive working on sequel to James Bond game",
-      "summary": "IO Interactive har annonsert at de utvikler en oppfølger til James Bond-videospillet 007 First Light, i samarbeid med Amazon MGM Studios. 007 First Light spilte Patrick Gibson som en ung James Bond i en frittstående opprinnelseshistorie. Abrak antydet at disse linjene kan bli litt uskarpe med oppfølgeren, og antydet at det nye 007-spillet potensielt kan ha \"enda mer frihet som fortsatt bærer tro mot merkevaren og stilen til Bond\". \"Kanskje vi til og med kan se på noen strukturelle ting der du velger ikke bare hvilken rute, men hvilket oppdrag du skal ta før en annen, ting som det,\" sa han.",
+      "id": "159dbc81c43530",
+      "category": "Økonomi",
+      "published": "18.12. 22:18",
+      "publishedISO": "2026-12-18T22:18:54+01:00",
+      "title": "Musk gir barn SpaceX-aksjer i julegave",
+      "summary": "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken. I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut. Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
       "keyPoints": [
-        "IO Interactive har annonsert at de utvikler en oppfølger til James Bond-videospillet 007 First Light, i samarbeid med Amazon MGM Studios.",
-        "007 First Light starred Patrick Gibson as a young James Bond in a standalone origin story.",
-        "Abrak antydet at disse linjene kan bli litt uskarpe med oppfølgeren, og antydet at det nye 007-spillet potensielt kan ha \"enda mer frihet som fortsatt bærer tro mot merkevaren og stilen til Bond\". \"Kanskje vi til og med kan se på noen strukturelle ting der du velger ikke bare hvilken rute, men hvilket oppdrag du skal ta før en annen, ting som det,\" sa han.",
-        "007 First Light ble nominert til årets spill ved årets Game Awards - selv om det tapte mot Grand Theft Auto 6."
+        "Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
+        "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken.",
+        "I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut.",
+        "President og driftsdirektør i SpaceX, Gwynne Shotwell, har sammen med mannen Robert allerede delt ut over 2 millioner aksjer gjennom en gave til barn i områder med lavere husholdningsinntekter enn snittet i USA."
       ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-      "localImage": "assets/news/ca24cd26a4cfc0.jpg",
-      "score": 12
+      "url": "https://e24.no/boers-og-finans/i/aGW8j5/musk-gir-barn-spacex-aksjer-i-julegave",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/fe0b813d-3c06-39ba-8486-aa06dd0029a7?fit=crop&h=675&upscale=true&w=1200&s=12055b6ec44bea0c35a4494e0473e373bb96904c",
+      "localImage": "assets/news/159dbc81c43530.jpg",
+      "score": 14
     },
     {
       "id": "3faf6c23641486",
@@ -148,7 +106,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/7585adb0-f4b7-3856-8c0b-21749faf16da?fit=crop&h=675&upscale=true&w=1200&s=4e0b2967a442ef10a7c2d1ed1acbbc76bbac8b28",
       "localImage": "assets/news/3faf6c23641486.jpg",
-      "score": 14
+      "score": 13
     },
     {
       "id": "4e8449d8d4e08e",
@@ -169,48 +127,6 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/f216add0-b941-3c79-8bce-697937de800a?fit=crop&h=675&upscale=true&w=1200&s=ae3897e8eaceed4397d17bd1938953248638f355",
       "localImage": "assets/news/4e8449d8d4e08e.jpg",
-      "score": 13
-    },
-    {
-      "id": "9ab8cee9082af3",
-      "category": "Norge",
-      "published": "19.12. 19:40",
-      "publishedISO": "2026-12-19T19:40:03+01:00",
-      "title": "Domfelt har blitt ståande fast i kommunal bustadkø: – Det er jo heilt håplaust",
-      "summary": "Den domfelte mannen har venta på kommunal bustad i fire år, og no meiner advokaten at han har blitt ein kasteball i systemet. Innelåst på overtid: – Dette er ikkje noko liv Sunnmøre tingrett konkluderte med at det blir vanskeleg å rehabilitere mannen når han framleis ikkje har fått døgnbemanna kommunal bustad. Mannens advokat, Thor Kleppen Sættem, meiner at klienten hans no har blitt ein kasteball i systemet.",
-      "keyPoints": [
-        "Den domfelte mannen har venta på kommunal bustad i fire år, og no meiner advokaten at han har blitt ein kasteball i systemet.",
-        "Innelåst på overtid: – Dette er ikkje noko liv Sunnmøre tingrett konkluderte med at det blir vanskeleg å rehabilitere mannen når han framleis ikkje har fått døgnbemanna kommunal bustad.",
-        "Mannens advokat, Thor Kleppen Sættem, meiner at klienten hans no har blitt ein kasteball i systemet.",
-        "Synnøve Vasstrand Synnes er ikkje einig i ei framstilling av at kommunen er årsaka til at pasienten ikkje har fått kommunal bustad."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/domfelt-har-blitt-staande-fast-i-kommunal-bustadko-det-er-jo-heilt-haplaust-1535266",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/AGXCwoWNQ1Bw0ISiXGdQ2Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829241818~hmac=8c0243e025bf7384113430de2830ceb8fe2ca466a1c3485d68057b1d766948ad",
-      "localImage": "assets/news/9ab8cee9082af3.jpg",
-      "score": 12
-    },
-    {
-      "id": "1c39585155b44b",
-      "category": "Norge",
-      "published": "19.12. 17:59",
-      "publishedISO": "2026-12-19T17:59:10+01:00",
-      "title": "Haaland tangerte legendarisk Shearer-rekord",
-      "summary": "Erling Braut Haaland tangerte en 30 år gammel Premier League-rekord og scoret to ganger da Manchester City slo Hull. Erling Braut Haaland skrev seg nok en gang inn i Premier League-historien da han tangerte Alan Shearers rekord fra 1996 for raskeste vei til 150 målpoeng. Rekorden som raskeste spiller til 150 målpoeng i Premier League er fortsatt delt mellom Haaland og Alan Shearer.",
-      "keyPoints": [
-        "Erling Braut Haaland tangerte en 30 år gammel Premier League-rekord og scoret to ganger da Manchester City slo Hull.",
-        "Erling Braut Haaland skrev seg nok en gang inn i Premier League-historien da han tangerte Alan Shearers rekord fra 1996 for raskeste vei til 150 målpoeng.",
-        "Rekorden som raskeste spiller til 150 målpoeng i Premier League er fortsatt delt mellom Haaland og Alan Shearer.",
-        "Scoringen ble dermed kreditert Haaland, som nådde milepælen på 148 kamper – like raskt som Shearer."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/haaland-tangerte-legendarisk-shearer-rekord-1536560",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/Dab2jElUsrGTOyVGdi9qCg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8436))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829241815~hmac=2a11b3d73b945980b202e235bd8fb7f8a51dfcb5f4ee26fc75106d875a0c2916",
-      "localImage": "assets/news/1c39585155b44b.jpg",
       "score": 12
     }
   ]
