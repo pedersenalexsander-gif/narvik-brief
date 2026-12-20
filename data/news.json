@@ -1,48 +1,153 @@
 {
-  "updatedAt": "20.12.2026 kl. 06:01",
-  "updatedISO": "2026-12-20T06:01:37.830941+01:00",
+  "updatedAt": "20.12.2026 kl. 11:45",
+  "updatedISO": "2026-12-20T11:45:19.829850+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
+    {
+      "id": "16b3e29e49d58c",
+      "category": "Nord-Norge",
+      "published": "20.12. 09:03",
+      "publishedISO": "2026-12-20T09:03:07+01:00",
+      "title": "Tre personer pågrepet etter innbrudd i Bodø",
+      "summary": "I 23-tiden lørdag kveld fersket en politipatrulje tre personer under et innbrudd i en bedrift i Moloveien i Bodø. Alle ble pågrepet og satt i arresten natt til søndag. – Patruljen på stedet har kommet seg inn i bygningen og har kontroll på tre personer som alle er kjenninger av politiet. En annen person blandet seg i det som skjedde, og begge ble bortvist fra Bodø sentrum frem til klokken 08.00 søndag.",
+      "keyPoints": [
+        "I 23-tiden lørdag kveld fersket en politipatrulje tre personer under et innbrudd i en bedrift i Moloveien i Bodø.",
+        "Alle ble pågrepet og satt i arresten natt til søndag. – Patruljen på stedet har kommet seg inn i bygningen og har kontroll på tre personer som alle er kjenninger av politiet.",
+        "En annen person blandet seg i det som skjedde, og begge ble bortvist fra Bodø sentrum frem til klokken 08.00 søndag.",
+        "Slåsskamp, kvelertak og innbrudd preget nattens hendelser i Nordland."
+      ],
+      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/tre-personer-pagrepet-etter-innbrudd-i-bodo-1536577",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/-xEoQtDFM0g7ZfeEcHEtZA?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0054)%2C0%2C(func%3DoriginalWidth*0.9893)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829290412~hmac=99304f988467cae3d4f5cbeefe07810aa3b284e21db989a4765462122b4b3253",
+      "localImage": "assets/news/16b3e29e49d58c.webp",
+      "score": 13
+    },
     {
       "id": "88c7e8c11bdddc",
       "category": "Norge",
       "published": "19.12. 23:24",
       "publishedISO": "2026-12-19T23:24:00+01:00",
       "title": "Demonstrasjoner i Tel Aviv utviklet seg til opptøyer",
-      "summary": "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer. STORE DEMONSTRASJONER: Tusenvis av demonstranter fra den israelske høyreopposisjonen demonstrerte i Tel Aviv lørdag kveld mot landets nye regjering. Lørdagens demonstrasjon i Tel Aviv der flere tusen mennesker deltok utviklet seg til opptøyer og sammenstøt mellom demonstranter og politi.",
+      "summary": "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer. Lørdagens demonstrasjon i Tel Aviv der flere tusen mennesker deltok utviklet seg til opptøyer og sammenstøt mellom demonstranter og politi. Foto: Ohad Zwigenberg / AP / NTB Demonstrantene blokkerte blant annet en motorvei i Tel Aviv.",
       "keyPoints": [
         "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer.",
         "Lørdagens demonstrasjon i Tel Aviv der flere tusen mennesker deltok utviklet seg til opptøyer og sammenstøt mellom demonstranter og politi.",
-        "STORE DEMONSTRASJONER: Tusenvis av demonstranter fra den israelske høyreopposisjonen demonstrerte i Tel Aviv lørdag kveld mot landets nye regjering.",
-        "Foto: Ohad Zwigenberg / AP / NTB Demonstrantene blokkerte blant annet en motorvei i Tel Aviv."
+        "Foto: Ohad Zwigenberg / AP / NTB Demonstrantene blokkerte blant annet en motorvei i Tel Aviv.",
+        "I rekke israelske byer har det de siste dagene vært demonstrasjoner mot den nyutnevnte statsministeren Gadi Eisenkot og hans regjering."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/demonstrasjoner-i-tel-aviv-utviklet-seg-til-opptoyer-1536569",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/IDnYi99BjUWHJL66RMgsCQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829276775~hmac=aa2a86127caf5c7b6c3fccc12fa420a8edaf4bf85ed953ee13149cb377632905",
+      "image": "https://bilder.nrk.no/bInzXY4Xiko3v7tw8zXVRw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829290713~hmac=26733257476fc69001c4f94405e611fcfde5dae98ee7e1edd005bb2f29bbc892",
       "localImage": "assets/news/88c7e8c11bdddc.jpg",
-      "score": 16
+      "score": 15
     },
     {
-      "id": "d29a2dcd06f318",
+      "id": "c2da22667a0d46",
       "category": "Verden",
-      "published": "20.12. 01:49",
-      "publishedISO": "2026-12-20T01:49:44+01:00",
-      "title": "Seehaus fengsel: Denne familien deler hjemmet sitt med unge lovbrytere",
-      "summary": "Det ser ut som et vanlig hjemsted, bortsett fra at mennene er unge lovbrytere som soner fengselsstraff, og huset er en del av et åpent fengsel, som ligger like utenfor Stuttgart i Tyskland. Debbie og Carsten har en privat leilighet som er knyttet til hjemmet de deler med de unge mennene, og en av dem får utbetalt lønn. Han mente konvensjonelle fengsler ikke klarte å forberede unge lovbrytere på livet etter løslatelse og overtalte den regionale regjeringen i Baden-Württemberg til å prøve en annen tilnærming: å la fanger sone straffen i et familiemiljø.",
+      "published": "20.12. 06:26",
+      "publishedISO": "2026-12-20T06:26:43+01:00",
+      "title": "Australia: Home Affairs department hacked in wave of cyberattacks",
+      "summary": "Australias innenriksdepartement reagerer på en cyber-hendelse som den sier \"påvirker et begrenset antall ikke-kjernenetttjenester\". Innenriks- og cybersikkerhetsminister Tony Burke sa torsdag at bedrifter og myndigheter håndterer cyberangrep \"med en hastighet som ikke tidligere er sett\". Det var ikke det første angrepet på en myndighetsavdeling, med Australias føderale statsadvokat som bekreftet et cyberbrudd 11. desember som påvirket registeret for familietvistløsning.",
       "keyPoints": [
-        "Han mente konvensjonelle fengsler ikke klarte å forberede unge lovbrytere på livet etter løslatelse og overtalte den regionale regjeringen i Baden-Württemberg til å prøve en annen tilnærming: å la fanger sone straffen i et familiemiljø.",
-        "Det ser ut som et vanlig hjemsted, bortsett fra at mennene er unge lovbrytere som soner fengselsstraff, og huset er en del av et åpent fengsel, som ligger like utenfor Stuttgart i Tyskland.",
-        "Debbie og Carsten har en privat leilighet som er knyttet til hjemmet de deler med de unge mennene, og en av dem får utbetalt lønn.",
-        "Men for åtte måneder siden bestemte hun og mannen hennes at all frykt de hadde for hva som kunne gå galt ble oppveid av deres ønske om å hjelpe til med å rehabilitere unge lovbrytere."
+        "Australia's Department of Home Affairs is responding to a cyber-incident which it says is \"affecting a limited number of non-core online services\".",
+        "Det var ikke det første angrepet på en myndighetsavdeling, med Australias føderale statsadvokat som bekreftet et cyberbrudd 11. desember som påvirket registeret for familietvistløsning.",
+        "Innenriks- og cybersikkerhetsminister Tony Burke sa torsdag at bedrifter og myndigheter håndterer cyberangrep \"med en hastighet som ikke tidligere er sett\".",
+        "De som er berørt inkluderer store forhandlere, inkludert Woolworths, Kmart, Coles og Aldi, sammen med Australia Post, National Australia Bank (NAB) og føderale og statlige myndigheter."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
-      "localImage": "assets/news/d29a2dcd06f318.png",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+      "localImage": "assets/news/c2da22667a0d46.jpg",
+      "score": 12
+    },
+    {
+      "id": "b5e3dd826b59c3",
+      "category": "Økonomi",
+      "published": "20.12. 10:19",
+      "publishedISO": "2026-12-20T10:19:52+01:00",
+      "title": "– Folk mister all tillit",
+      "summary": "Per 1. november var det kommet inn rett under 27.000 anmeldelser av bedragerier bare i år. Dette er ifølge et skriv fra Riksadvokaten den henleggelseskoden som indikerer at det har vært gjort noe etterforskning i saken. – Med så lav oppklaringsprosent mister folk all tillit, og det er ekstremt farlig, sier Steensby. Han mener flere anmeldelser, og gjennom det mer data om kriminaliteten, gjør at de kan arbeide kunnskapsbasert. – Jeg håper også Politijuristene kan være med på å understøtte at vi trenger at de som utsettes for bedragerier, faktisk anmelder sakene, fordi informasjonen de gir til slutt kan være med på å ramme den som de ble svindlet av, selv om saken mest sannsynlig blir henlagt, skriver Lønseth.",
+      "keyPoints": [
+        "Dette er ifølge et skriv fra Riksadvokaten den henleggelseskoden som indikerer at det har vært gjort noe etterforskning i saken. – Med så lav oppklaringsprosent mister folk all tillit, og det er ekstremt farlig, sier Steensby.",
+        "Per 1. november var det kommet inn rett under 27.000 anmeldelser av bedragerier bare i år.",
+        "Han mener flere anmeldelser, og gjennom det mer data om kriminaliteten, gjør at de kan arbeide kunnskapsbasert. – Jeg håper også Politijuristene kan være med på å understøtte at vi trenger at de som utsettes for bedragerier, faktisk anmelder sakene, fordi informasjonen de gir til slutt kan være med på å ramme den som de ble svindlet av, selv om saken mest sannsynlig blir henlagt, skriver Lønseth.",
+        "Uttalelsen får leder av Politijuristene i Juristforbundet, Marianne Børseth Steensby, til å reagere: – Noe av hensikten med å få frem mørketallene må jo være at vi faktisk skal gjøre noe med dem."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/naeringsliv/i/Lo1k3x/folk-mister-all-tillit",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/f1726a28-f140-38e8-848c-8c118f2d11ed?fit=crop&h=675&upscale=true&w=1200&s=782d705b41e7867b222c196838077197eb0d1a0d",
+      "localImage": "assets/news/b5e3dd826b59c3.jpg",
+      "score": 13
+    },
+    {
+      "id": "159dbc81c43530",
+      "category": "Økonomi",
+      "published": "18.12. 22:18",
+      "publishedISO": "2026-12-18T22:18:54+01:00",
+      "title": "Musk gir barn SpaceX-aksjer i julegave",
+      "summary": "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken. I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut. Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
+      "keyPoints": [
+        "Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
+        "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken.",
+        "I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut.",
+        "President og driftsdirektør i SpaceX, Gwynne Shotwell, har sammen med mannen Robert allerede delt ut over 2 millioner aksjer gjennom en gave til barn i områder med lavere husholdningsinntekter enn snittet i USA."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/aGW8j5/musk-gir-barn-spacex-aksjer-i-julegave",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/fe0b813d-3c06-39ba-8486-aa06dd0029a7?fit=crop&h=675&upscale=true&w=1200&s=12055b6ec44bea0c35a4494e0473e373bb96904c",
+      "localImage": "assets/news/159dbc81c43530.jpg",
+      "score": 13
+    },
+    {
+      "id": "ab7b7fc22a025a",
+      "category": "Norge",
+      "published": "20.12. 09:55",
+      "publishedISO": "2026-12-20T09:55:05+01:00",
+      "title": "Lite håp om å finne overlevende etter gruveulykke i India",
+      "summary": "Foto: DIBYANGSHU SARKAR / AFP / NTB På kvelden søndag 13. desember skjedde det en eksplosjon i en kullgruve Asansol-Durgapur-regionen øst i India. De lokale myndighetene sier sjansen for å finne overlevende er minimal. Foto: DIBYANGSHU SARKAR / AFP / NTB Utenfor gruven har Kumaresa Tanti ventet på nyheter om den 26 år gamle nevøen sin.",
+      "keyPoints": [
+        "Foto: DIBYANGSHU SARKAR / AFP / NTB På kvelden søndag 13. desember skjedde det en eksplosjon i en kullgruve Asansol-Durgapur-regionen øst i India.",
+        "De lokale myndighetene sier sjansen for å finne overlevende er minimal.",
+        "Foto: DIBYANGSHU SARKAR / AFP / NTB Utenfor gruven har Kumaresa Tanti ventet på nyheter om den 26 år gamle nevøen sin.",
+        "I dagene som fulgte ble det funnet 42 omkomne, opplyser det statlige selskapet Eastern Coalfields Limited som eier gruven."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/lite-hap-om-a-finne-overlevende-etter-gruveulykke-i-india-1536571",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/sfiDrtTTTmT1A69OGOqUmg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829294582~hmac=5da930028e21c7fc4f544638c30edf200f6e42c4677a726f83157201ff0e9de5",
+      "localImage": "assets/news/ab7b7fc22a025a.webp",
+      "score": 13
+    },
+    {
+      "id": "50727cf90ca13f",
+      "category": "Norge",
+      "published": "20.12. 08:44",
+      "publishedISO": "2026-12-20T08:44:07+01:00",
+      "title": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
+      "summary": "I Vest rakk dei ikkje over alle oppdraga, medan Øst og Agder melder om høgt alkoholinntak og mykje folk på byen. Foto: Simon Skjelvik Brandseth / NRK Siste helga før jul betyr tradisjonelt mykje folk på byen, og natt til søndag har fleire politidistrikt hatt stor pågang. Dessverre er det ikkje alle desse oppdraga me har hatt kapasitet til å rykkja ut på, skriv han i politiloggen.",
+      "keyPoints": [
+        "I Vest rakk dei ikkje over alle oppdraga, medan Øst og Agder melder om høgt alkoholinntak og mykje folk på byen.",
+        "Dessverre er det ikkje alle desse oppdraga me har hatt kapasitet til å rykkja ut på, skriv han i politiloggen.",
+        "Foto: Simon Skjelvik Brandseth / NRK Siste helga før jul betyr tradisjonelt mykje folk på byen, og natt til søndag har fleire politidistrikt hatt stor pågang.",
+        "I Bergen rykte politiet ut klokka 02.08 etter melding om ein rusa og hissig mann på ein buss som truga med å banka opp og drepa alle passasjerane."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/travel-siste-helg-for-jul-politiet-rakk-ikkje-over-alle-oppdraga-1536574",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/e3KfMzSJOEZLeF2ijeoJGA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0784)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8434))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829296475~hmac=c54a377722cc449a3a77339fa5adf89d19f8a610143d854503384a8c37ac2616",
+      "localImage": "assets/news/50727cf90ca13f.jpg",
       "score": 13
     },
     {
@@ -64,69 +169,27 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/4d3991fc-a7bb-366a-a5b4-8475d291a7ae?fit=crop&h=675&upscale=true&w=1200&s=b7265299c066c98729428827e0a896b9badcc4ee",
       "localImage": "assets/news/d0c195bb0fba8b.jpg",
-      "score": 15
-    },
-    {
-      "id": "159dbc81c43530",
-      "category": "Økonomi",
-      "published": "18.12. 22:18",
-      "publishedISO": "2026-12-18T22:18:54+01:00",
-      "title": "Musk gir barn SpaceX-aksjer i julegave",
-      "summary": "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken. I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut. Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
-      "keyPoints": [
-        "Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
-        "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken.",
-        "I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut.",
-        "President og driftsdirektør i SpaceX, Gwynne Shotwell, har sammen med mannen Robert allerede delt ut over 2 millioner aksjer gjennom en gave til barn i områder med lavere husholdningsinntekter enn snittet i USA."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/aGW8j5/musk-gir-barn-spacex-aksjer-i-julegave",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/fe0b813d-3c06-39ba-8486-aa06dd0029a7?fit=crop&h=675&upscale=true&w=1200&s=12055b6ec44bea0c35a4494e0473e373bb96904c",
-      "localImage": "assets/news/159dbc81c43530.jpg",
-      "score": 14
-    },
-    {
-      "id": "3faf6c23641486",
-      "category": "Økonomi",
-      "published": "19.12. 10:23",
-      "publishedISO": "2026-12-19T10:23:40+01:00",
-      "title": "Oljefondssjefen tiet om podkastgjestens fengselsdom",
-      "summary": "Finansmann Michael Milken var en av inspirasjonskildene bak filmfiguren Gordon Gekko i filmen «Wall Street» fra 1987, ifølge New York Times. Men i løpet av den nesten 40 minutter lange podkasten nevnte ikke Tangen dommen med ett ord. Oljefondet har ikke svart direkte på spørsmål fra E24 om hvorfor Tangen ikke nevnte dommen. – Vi kjente selvsagt til Milkens bakgrunn, også straffesaken mot ham, da vi inviterte ham.",
-      "keyPoints": [
-        "Finansmann Michael Milken var en av inspirasjonskildene bak filmfiguren Gordon Gekko i filmen «Wall Street» fra 1987, ifølge New York Times.",
-        "Oljefondet har ikke svart direkte på spørsmål fra E24 om hvorfor Tangen ikke nevnte dommen. – Vi kjente selvsagt til Milkens bakgrunn, også straffesaken mot ham, da vi inviterte ham.",
-        "Men i løpet av den nesten 40 minutter lange podkasten nevnte ikke Tangen dommen med ett ord.",
-        "E-postene viser blant annet en lang rekke spørsmål Tangen ønsket å stille, og at han ville runde av podkasten med Milkens refleksjoner over egne feiltrinn: «Mange av lytterne våre synes det er inspirerende å ikke bare høre om suksessene, men også hva som gikk galt og hva man kan lære av feil»."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/bkzXlA/oljefondssjefen-tiet-om-podkastgjestens-fengselsdom",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/7585adb0-f4b7-3856-8c0b-21749faf16da?fit=crop&h=675&upscale=true&w=1200&s=4e0b2967a442ef10a7c2d1ed1acbbc76bbac8b28",
-      "localImage": "assets/news/3faf6c23641486.jpg",
       "score": 13
     },
     {
-      "id": "4e8449d8d4e08e",
-      "category": "Økonomi",
-      "published": "19.12. 09:11",
-      "publishedISO": "2026-12-19T09:11:12+01:00",
-      "title": "Håper på lønnsomt Wisting: – Må jobbe knallhardt",
-      "summary": "Etter hvert er avgjørelsen utsatt igjen til sent i 2027. – Partnerne har slitt med å få lønnsomhet i Wisting? – I denne beslutningen ligger det en tro på at vi kan gjøre dette lønnsomt. Vi må jobbe knallhardt også i den kommende fasen for å vise at vi har et case som kan stå seg, sier Stian Vere. – Vi har sett en vesentlig forbedring av prosjektet, og det muliggjør det konseptvalget vi har tatt i dag. Teodor Sveen-Nilsen i Sparebank1 Markets tror Wisting vil være lønnsomt med en oljepris på rundt 45 dollar fatet. – Dette konseptvalget bidrar til å gjøre det mer troverdig at vi faktisk kan få en investeringsbeslutning til neste år, sier Sveen-Nilsen.",
+      "id": "d29a2dcd06f318",
+      "category": "Verden",
+      "published": "20.12. 01:49",
+      "publishedISO": "2026-12-20T01:49:44+01:00",
+      "title": "Seehaus fengsel: Denne familien deler hjemmet sitt med unge lovbrytere",
+      "summary": "Det ser ut som et vanlig hjemsted, bortsett fra at mennene er unge lovbrytere som soner fengselsstraff, og huset er en del av et åpent fengsel, som ligger like utenfor Stuttgart i Tyskland. Han mente konvensjonelle fengsler ikke klarte å forberede unge lovbrytere på livet etter løslatelse og overtalte den regionale regjeringen i Baden-Württemberg til å prøve en annen tilnærming: å la fanger sone straffen i et familiemiljø. Det er begrensninger på hvem som kan delta i åpne fengselsordninger, for eksempel på Seehaus må unge lovbrytere søke om å bli med og bli rusfrie. \"De innlagte har derfor en tendens til å ha lavere risiko [for gjentakelse] fra begynnelsen,\" sier Merten Neumann, fra Kriminologisk forskningsinstitutt i Niedersachsen som studerer overføringer av voksne menn til åpne fengsler.",
       "keyPoints": [
-        "Teodor Sveen-Nilsen i Sparebank1 Markets tror Wisting vil være lønnsomt med en oljepris på rundt 45 dollar fatet. – Dette konseptvalget bidrar til å gjøre det mer troverdig at vi faktisk kan få en investeringsbeslutning til neste år, sier Sveen-Nilsen.",
-        "Etter hvert er avgjørelsen utsatt igjen til sent i 2027. – Partnerne har slitt med å få lønnsomhet i Wisting? – I denne beslutningen ligger det en tro på at vi kan gjøre dette lønnsomt.",
-        "Vi må jobbe knallhardt også i den kommende fasen for å vise at vi har et case som kan stå seg, sier Stian Vere. – Vi har sett en vesentlig forbedring av prosjektet, og det muliggjør det konseptvalget vi har tatt i dag.",
-        "Equinor vurderer å bygge et nytt gassrør fra oljefeltet Wisting, men prosjektet må fortsatt modnes. –⁠ Jobben er ikke over, sier Stian Vere i Equinor."
+        "Han mente konvensjonelle fengsler ikke klarte å forberede unge lovbrytere på livet etter løslatelse og overtalte den regionale regjeringen i Baden-Württemberg til å prøve en annen tilnærming: å la fanger sone straffen i et familiemiljø.",
+        "Det er begrensninger på hvem som kan delta i åpne fengselsordninger, for eksempel på Seehaus må unge lovbrytere søke om å bli med og bli rusfrie. \"De innlagte har derfor en tendens til å ha lavere risiko [for gjentakelse] fra begynnelsen,\" sier Merten Neumann, fra Kriminologisk forskningsinstitutt i Niedersachsen som studerer overføringer av voksne menn til åpne fengsler.",
+        "Det ser ut som et vanlig hjemsted, bortsett fra at mennene er unge lovbrytere som soner fengselsstraff, og huset er en del av et åpent fengsel, som ligger like utenfor Stuttgart i Tyskland.",
+        "Debbie og Carsten har en privat leilighet som er knyttet til hjemmet de deler med de unge mennene, og en av dem får utbetalt lønn."
       ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/energi-og-klima/i/kM3dGL/haaper-paa-loennsomt-wisting-maa-jobbe-knallhardt",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/f216add0-b941-3c79-8bce-697937de800a?fit=crop&h=675&upscale=true&w=1200&s=ae3897e8eaceed4397d17bd1938953248638f355",
-      "localImage": "assets/news/4e8449d8d4e08e.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
+      "localImage": "assets/news/d29a2dcd06f318.png",
       "score": 12
     }
   ]
