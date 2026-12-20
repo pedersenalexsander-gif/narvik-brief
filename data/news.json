@@ -1,27 +1,27 @@
 {
-  "updatedAt": "20.12.2026 kl. 11:45",
-  "updatedISO": "2026-12-20T11:45:19.829850+01:00",
+  "updatedAt": "20.12.2026 kl. 16:54",
+  "updatedISO": "2026-12-20T16:54:48.965654+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "16b3e29e49d58c",
+      "id": "6f299da6d86a77",
       "category": "Nord-Norge",
-      "published": "20.12. 09:03",
-      "publishedISO": "2026-12-20T09:03:07+01:00",
-      "title": "Tre personer pågrepet etter innbrudd i Bodø",
-      "summary": "I 23-tiden lørdag kveld fersket en politipatrulje tre personer under et innbrudd i en bedrift i Moloveien i Bodø. Alle ble pågrepet og satt i arresten natt til søndag. – Patruljen på stedet har kommet seg inn i bygningen og har kontroll på tre personer som alle er kjenninger av politiet. En annen person blandet seg i det som skjedde, og begge ble bortvist fra Bodø sentrum frem til klokken 08.00 søndag.",
+      "published": "20.12. 12:59",
+      "publishedISO": "2026-12-20T12:59:28+01:00",
+      "title": "Løslatt fiskerileder: – Kampklare til å stå imot anklagene",
+      "summary": "Foto: Mikaela Berg/Dagens Næringsliv Ted Robin Endresen, som er daglig leder i Myre fiksemottak og Havøysund Fisk, ble løslatt fra varetekt 8. desember. Fiskerilederen tar avstand fra anklagene som er rettet mot ham og de seks andre. Flere innbyggere i Myre har reagert på omfanget av aksjonen. – Men jeg kan si at vi alle er kampklare til å stå imot disse anklagene, skriver Ted Robin Endresen i et innlegg på Facebook.",
       "keyPoints": [
-        "I 23-tiden lørdag kveld fersket en politipatrulje tre personer under et innbrudd i en bedrift i Moloveien i Bodø.",
-        "Alle ble pågrepet og satt i arresten natt til søndag. – Patruljen på stedet har kommet seg inn i bygningen og har kontroll på tre personer som alle er kjenninger av politiet.",
-        "En annen person blandet seg i det som skjedde, og begge ble bortvist fra Bodø sentrum frem til klokken 08.00 søndag.",
-        "Slåsskamp, kvelertak og innbrudd preget nattens hendelser i Nordland."
+        "Flere innbyggere i Myre har reagert på omfanget av aksjonen. – Men jeg kan si at vi alle er kampklare til å stå imot disse anklagene, skriver Ted Robin Endresen i et innlegg på Facebook.",
+        "Foto: Mikaela Berg/Dagens Næringsliv Ted Robin Endresen, som er daglig leder i Myre fiksemottak og Havøysund Fisk, ble løslatt fra varetekt 8. desember.",
+        "Fiskerilederen tar avstand fra anklagene som er rettet mot ham og de seks andre.",
+        "Han ønsker ikke å kommentere saken utover det han skriver på sosiale medier, og viser videre til sin advokat John Christian Elden. – Når det er sagt var vårt ufrivillige opphold i hvert vårt fengsel en spesiell opplevelse, hvor de små tingene i hverdagen skal settes pris på fremover, skriver han om tiden i varetekt."
       ],
       "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/tre-personer-pagrepet-etter-innbrudd-i-bodo-1536577",
+      "url": "https://www.nrk.no/artikkel/loslatt-fiskerileder-kampklare-til-a-sta-imot-anklagene-1536580",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/-xEoQtDFM0g7ZfeEcHEtZA?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0054)%2C0%2C(func%3DoriginalWidth*0.9893)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829290412~hmac=99304f988467cae3d4f5cbeefe07810aa3b284e21db989a4765462122b4b3253",
-      "localImage": "assets/news/16b3e29e49d58c.webp",
+      "image": "https://bilder.nrk.no/fREE90KEOWFPMgrsePnv6w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0786)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8428))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829307075~hmac=aa5dec10712bee7d73a14fb0a69c0f8e9c0bb7dd661d077eb52f2dbd60b0a99c",
+      "localImage": "assets/news/6f299da6d86a77.jpg",
       "score": 13
     },
     {
@@ -43,154 +43,175 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/bInzXY4Xiko3v7tw8zXVRw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829290713~hmac=26733257476fc69001c4f94405e611fcfde5dae98ee7e1edd005bb2f29bbc892",
       "localImage": "assets/news/88c7e8c11bdddc.jpg",
-      "score": 15
+      "score": 14
     },
     {
-      "id": "c2da22667a0d46",
+      "id": "4906da446da0fa",
       "category": "Verden",
-      "published": "20.12. 06:26",
-      "publishedISO": "2026-12-20T06:26:43+01:00",
-      "title": "Australia: Home Affairs department hacked in wave of cyberattacks",
-      "summary": "Australias innenriksdepartement reagerer på en cyber-hendelse som den sier \"påvirker et begrenset antall ikke-kjernenetttjenester\". Innenriks- og cybersikkerhetsminister Tony Burke sa torsdag at bedrifter og myndigheter håndterer cyberangrep \"med en hastighet som ikke tidligere er sett\". Det var ikke det første angrepet på en myndighetsavdeling, med Australias føderale statsadvokat som bekreftet et cyberbrudd 11. desember som påvirket registeret for familietvistløsning.",
+      "published": "20.12. 16:29",
+      "publishedISO": "2026-12-20T16:29:13+01:00",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "Se: USAs visepresident Vance utfordrer ham på Turning Point-arrangementet. USAs visepresident JD Vance ble utropt og utskældt gjentatte ganger under uttalelser han kom med på en konservativ konferanse i Arizona på lørdag. \"Nå vet jeg at det er mange mennesker der ute som er frustrerte,\" sa Vance og anerkjente meningsmotstanderne i mengden. På et tidspunkt under sine bemerkninger refererte Vance til Charlie Kirks praksis med å engasjere seg i politiske debatter med folk han var uenig med: \"La oss ha debatten, la oss ha samtalen.\" I forrige uke oppfordret den høyreekstreme kommentator Nick Fuentes sine følgere til å \"infiltrere\" konferansen og bue visepresidenten. Imidlertid rapporterer Associated Press at motstanden mot Vance på arrangementet var mer utbredt enn bare kontingenten av grublerier som ble eskortert ut av lokalet.",
       "keyPoints": [
-        "Australia's Department of Home Affairs is responding to a cyber-incident which it says is \"affecting a limited number of non-core online services\".",
-        "Det var ikke det første angrepet på en myndighetsavdeling, med Australias føderale statsadvokat som bekreftet et cyberbrudd 11. desember som påvirket registeret for familietvistløsning.",
-        "Innenriks- og cybersikkerhetsminister Tony Burke sa torsdag at bedrifter og myndigheter håndterer cyberangrep \"med en hastighet som ikke tidligere er sett\".",
-        "De som er berørt inkluderer store forhandlere, inkludert Woolworths, Kmart, Coles og Aldi, sammen med Australia Post, National Australia Bank (NAB) og føderale og statlige myndigheter."
+        "Se: USAs visepresident Vance utfordrer ham på Turning Point-arrangementet. USAs visepresident JD Vance ble utropt og utskældt gjentatte ganger under uttalelser han kom med på en konservativ konferanse i Arizona på lørdag. \"Nå vet jeg at det er mange mennesker der ute som er frustrerte,\" sa Vance og anerkjente meningsmotstanderne i mengden.",
+        "Imidlertid rapporterer Associated Press at motstanden mot Vance på arrangementet var mer utbredt enn bare kontingenten av grublerier som ble eskortert ut av lokalet.",
+        "På et tidspunkt under sine bemerkninger refererte Vance til Charlie Kirks praksis med å engasjere seg i politiske debatter med folk han var uenig med: \"La oss ha debatten, la oss ha samtalen.\" I forrige uke oppfordret den høyreekstreme kommentator Nick Fuentes sine følgere til å \"infiltrere\" konferansen og bue visepresidenten.",
+        "Denne talen ble av noen sett på som en audition for republikanske velgere i forkant av valget. «Jeg hører de få ankelbiterne der ute», sa han mens demonstrantene sang sin motstand mot krigen i Iran – et tema som har blitt kilden til intense splittelser i konservativ politikk siden president Donald Trump startet operasjonen med Israel i februar."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
-      "localImage": "assets/news/c2da22667a0d46.jpg",
-      "score": 12
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+      "localImage": "assets/news/4906da446da0fa.jpg",
+      "score": 13
     },
     {
-      "id": "b5e3dd826b59c3",
+      "id": "c9bf5fa10d2e9b",
       "category": "Økonomi",
-      "published": "20.12. 10:19",
-      "publishedISO": "2026-12-20T10:19:52+01:00",
-      "title": "– Folk mister all tillit",
-      "summary": "Per 1. november var det kommet inn rett under 27.000 anmeldelser av bedragerier bare i år. Dette er ifølge et skriv fra Riksadvokaten den henleggelseskoden som indikerer at det har vært gjort noe etterforskning i saken. – Med så lav oppklaringsprosent mister folk all tillit, og det er ekstremt farlig, sier Steensby. Han mener flere anmeldelser, og gjennom det mer data om kriminaliteten, gjør at de kan arbeide kunnskapsbasert. – Jeg håper også Politijuristene kan være med på å understøtte at vi trenger at de som utsettes for bedragerier, faktisk anmelder sakene, fordi informasjonen de gir til slutt kan være med på å ramme den som de ble svindlet av, selv om saken mest sannsynlig blir henlagt, skriver Lønseth.",
+      "published": "20.12. 12:14",
+      "publishedISO": "2026-12-20T12:14:08+01:00",
+      "title": "Hvordan hindre at kunstig intelligens svekker vår evne til å tenke",
+      "summary": "CAMBRIDGE—Fordelene ved bruk av kunstig intelligens er nærmest grenseløse når det gjelder liv som kan reddes eller forbedres. I motsetning til andre maskiner, som kalkulatorer og datamaskiner, kan kunstig intelligens svekke disse evnene på en uopprettelig måte. Jo mer jeg stoler på AI, jo mindre forstår jeg, og jo mindre jeg forstår, jo mindre kan du lære av meg.",
       "keyPoints": [
-        "Dette er ifølge et skriv fra Riksadvokaten den henleggelseskoden som indikerer at det har vært gjort noe etterforskning i saken. – Med så lav oppklaringsprosent mister folk all tillit, og det er ekstremt farlig, sier Steensby.",
-        "Per 1. november var det kommet inn rett under 27.000 anmeldelser av bedragerier bare i år.",
-        "Han mener flere anmeldelser, og gjennom det mer data om kriminaliteten, gjør at de kan arbeide kunnskapsbasert. – Jeg håper også Politijuristene kan være med på å understøtte at vi trenger at de som utsettes for bedragerier, faktisk anmelder sakene, fordi informasjonen de gir til slutt kan være med på å ramme den som de ble svindlet av, selv om saken mest sannsynlig blir henlagt, skriver Lønseth.",
-        "Uttalelsen får leder av Politijuristene i Juristforbundet, Marianne Børseth Steensby, til å reagere: – Noe av hensikten med å få frem mørketallene må jo være at vi faktisk skal gjøre noe med dem."
+        "CAMBRIDGE—Fordelene ved bruk av kunstig intelligens er nærmest grenseløse når det gjelder liv som kan reddes eller forbedres.",
+        "I motsetning til andre maskiner, som kalkulatorer og datamaskiner, kan kunstig intelligens svekke disse evnene på en uopprettelig måte.",
+        "Jo mer jeg stoler på AI, jo mindre forstår jeg, og jo mindre jeg forstår, jo mindre kan du lære av meg.",
+        "Etter hvert som vi overlater stadig flere oppgaver til AI, blir de særegne bidragene fra menneskelig tenkning uklare, insentivene til å investere i utviklingen av menneskelige evner undergraves, og resonnering, innsikt og forestillingsevne påføres langvarig skade."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/Lo1k3x/folk-mister-all-tillit",
+      "url": "https://e24.no/teknologi/i/nLwBEo/hvordan-hindre-at-kunstig-intelligens-svekker-vaar-evne-til-aa-tenke",
       "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/f1726a28-f140-38e8-848c-8c118f2d11ed?fit=crop&h=675&upscale=true&w=1200&s=782d705b41e7867b222c196838077197eb0d1a0d",
-      "localImage": "assets/news/b5e3dd826b59c3.jpg",
-      "score": 13
+      "image": "https://akamai.vgc.no/v2/images/85eaeafa-bcdd-3b6c-89cb-4d6b46e347fd?fit=crop&h=675&upscale=true&w=1200&s=3729efe1363509b3a42fd49f1f74f938986896fe",
+      "localImage": "assets/news/c9bf5fa10d2e9b.jpg",
+      "score": 18
     },
     {
-      "id": "159dbc81c43530",
+      "id": "0781b04b1868a2",
       "category": "Økonomi",
-      "published": "18.12. 22:18",
-      "publishedISO": "2026-12-18T22:18:54+01:00",
-      "title": "Musk gir barn SpaceX-aksjer i julegave",
-      "summary": "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken. I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut. Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
+      "published": "20.12. 12:21",
+      "publishedISO": "2026-12-20T12:21:09+01:00",
+      "title": "Nybolig­markedet blør: – Det mest utfordrende jeg noen gang har jobbet med",
+      "summary": "Eiendomsmegler Iga Okon selger én leilighet i måneden der hun burde solgt én i uken. – Jeg vil ikke si at det var lettere før, men det gikk mye fortere, sier Iga Okon i Sem & Johnsen til E24. Salget av nye boliger falt 8 prosent i november og boligunderskuddet fortsetter å vokse, ifølge Boligprodusentene. – Det er det mest utfordrende markedet jeg noen gang har jobbet med, sier Okon om dagens marked. Målet er å være sluttsolgt når prosjektet er ferdig står ferdig i 2028. – Jeg bør selge en leilighet i uka, men selger en leilighet i måneden, sier Okon.",
       "keyPoints": [
-        "Musk, som er verdens desidert rikeste mann, varslet allerede i oktober at han ville gi bort SpaceX-aksjer til alle barn i USA.",
-        "SpaceX-sjef Elon Musk skriver på X at amerikanske barn vil få utdelt aksjer i børsgiganten i dagene før julaften. «Det ser ut som USAs finansdepartement mest sannsynlig mest sannsynlig vil dele ut aksjer på tirsdag», skrev Musk torsdag denne uken.",
-        "I slutten av november varslet SpaceX at de vil dele ut en aksje til hver aktive «Trump-konto», og at Musk personlig vil matche antallet aksjer som selskapet gir ut.",
-        "President og driftsdirektør i SpaceX, Gwynne Shotwell, har sammen med mannen Robert allerede delt ut over 2 millioner aksjer gjennom en gave til barn i områder med lavere husholdningsinntekter enn snittet i USA."
+        "Salget av nye boliger falt 8 prosent i november og boligunderskuddet fortsetter å vokse, ifølge Boligprodusentene. – Det er det mest utfordrende markedet jeg noen gang har jobbet med, sier Okon om dagens marked.",
+        "Eiendomsmegler Iga Okon selger én leilighet i måneden der hun burde solgt én i uken. – Jeg vil ikke si at det var lettere før, men det gikk mye fortere, sier Iga Okon i Sem & Johnsen til E24.",
+        "Målet er å være sluttsolgt når prosjektet er ferdig står ferdig i 2028. – Jeg bør selge en leilighet i uka, men selger en leilighet i måneden, sier Okon.",
+        "Eiendomsmegleren og partneren har jobbet med å selge nye boliger i snart ni år. – Det har skjedd mye i løpet av de årene."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/aGW8j5/musk-gir-barn-spacex-aksjer-i-julegave",
+      "url": "https://e24.no/norsk-oekonomi/i/xJ4R8V/nyboligmarkedet-bloer-det-mest-utfordrende-jeg-noen-gang-har-jobbet-med",
       "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/fe0b813d-3c06-39ba-8486-aa06dd0029a7?fit=crop&h=675&upscale=true&w=1200&s=12055b6ec44bea0c35a4494e0473e373bb96904c",
-      "localImage": "assets/news/159dbc81c43530.jpg",
-      "score": 13
+      "image": "https://akamai.vgc.no/v2/images/899deeaa-162c-3366-8b4c-a46683771a34?fit=crop&h=675&upscale=true&w=1200&s=1f7bb135812cb3ad2fa34922330a26b927e26f11",
+      "localImage": "assets/news/0781b04b1868a2.jpg",
+      "score": 16
     },
     {
-      "id": "ab7b7fc22a025a",
-      "category": "Norge",
-      "published": "20.12. 09:55",
-      "publishedISO": "2026-12-20T09:55:05+01:00",
-      "title": "Lite håp om å finne overlevende etter gruveulykke i India",
-      "summary": "Foto: DIBYANGSHU SARKAR / AFP / NTB På kvelden søndag 13. desember skjedde det en eksplosjon i en kullgruve Asansol-Durgapur-regionen øst i India. De lokale myndighetene sier sjansen for å finne overlevende er minimal. Foto: DIBYANGSHU SARKAR / AFP / NTB Utenfor gruven har Kumaresa Tanti ventet på nyheter om den 26 år gamle nevøen sin.",
-      "keyPoints": [
-        "Foto: DIBYANGSHU SARKAR / AFP / NTB På kvelden søndag 13. desember skjedde det en eksplosjon i en kullgruve Asansol-Durgapur-regionen øst i India.",
-        "De lokale myndighetene sier sjansen for å finne overlevende er minimal.",
-        "Foto: DIBYANGSHU SARKAR / AFP / NTB Utenfor gruven har Kumaresa Tanti ventet på nyheter om den 26 år gamle nevøen sin.",
-        "I dagene som fulgte ble det funnet 42 omkomne, opplyser det statlige selskapet Eastern Coalfields Limited som eier gruven."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/lite-hap-om-a-finne-overlevende-etter-gruveulykke-i-india-1536571",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/sfiDrtTTTmT1A69OGOqUmg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829294582~hmac=5da930028e21c7fc4f544638c30edf200f6e42c4677a726f83157201ff0e9de5",
-      "localImage": "assets/news/ab7b7fc22a025a.webp",
-      "score": 13
-    },
-    {
-      "id": "50727cf90ca13f",
-      "category": "Norge",
-      "published": "20.12. 08:44",
-      "publishedISO": "2026-12-20T08:44:07+01:00",
-      "title": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
-      "summary": "I Vest rakk dei ikkje over alle oppdraga, medan Øst og Agder melder om høgt alkoholinntak og mykje folk på byen. Foto: Simon Skjelvik Brandseth / NRK Siste helga før jul betyr tradisjonelt mykje folk på byen, og natt til søndag har fleire politidistrikt hatt stor pågang. Dessverre er det ikkje alle desse oppdraga me har hatt kapasitet til å rykkja ut på, skriv han i politiloggen.",
-      "keyPoints": [
-        "I Vest rakk dei ikkje over alle oppdraga, medan Øst og Agder melder om høgt alkoholinntak og mykje folk på byen.",
-        "Dessverre er det ikkje alle desse oppdraga me har hatt kapasitet til å rykkja ut på, skriv han i politiloggen.",
-        "Foto: Simon Skjelvik Brandseth / NRK Siste helga før jul betyr tradisjonelt mykje folk på byen, og natt til søndag har fleire politidistrikt hatt stor pågang.",
-        "I Bergen rykte politiet ut klokka 02.08 etter melding om ein rusa og hissig mann på ein buss som truga med å banka opp og drepa alle passasjerane."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/travel-siste-helg-for-jul-politiet-rakk-ikkje-over-alle-oppdraga-1536574",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/e3KfMzSJOEZLeF2ijeoJGA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0784)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8434))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829296475~hmac=c54a377722cc449a3a77339fa5adf89d19f8a610143d854503384a8c37ac2616",
-      "localImage": "assets/news/50727cf90ca13f.jpg",
-      "score": 13
-    },
-    {
-      "id": "d0c195bb0fba8b",
-      "category": "Økonomi",
-      "published": "18.12. 19:06",
-      "publishedISO": "2026-12-18T19:06:51+01:00",
-      "title": "Nvidia snakket med Trumps menn dagen etter Huang-oppsigelse",
-      "summary": "Der skriver Nvidia-styret at de begynte å snakke med Trump-administrasjonen dagen etter Huang leverte oppsigelsen sin 11. november. Styret snakket også med etterretningssjef Jay Clayton og finansminister Scott Bessent fra 12 til 16 november om «selskapets rolle i nasjonal og økonomisk sikkerhet». En representant for styret snakket også med sikkerhetsrådgiveren til visepresident JD Vance, Cliff Sims, den 22. november – samme dag som styret vedtok å gjeninsette Huang.",
-      "keyPoints": [
-        "Der skriver Nvidia-styret at de begynte å snakke med Trump-administrasjonen dagen etter Huang leverte oppsigelsen sin 11. november.",
-        "En representant for styret snakket også med sikkerhetsrådgiveren til visepresident JD Vance, Cliff Sims, den 22. november – samme dag som styret vedtok å gjeninsette Huang.",
-        "Styret snakket også med etterretningssjef Jay Clayton og finansminister Scott Bessent fra 12 til 16 november om «selskapets rolle i nasjonal og økonomisk sikkerhet».",
-        "Jensen Huang trakk seg som Nvidia-sjef og gjorde comeback kun elleve dager senere – med president Donald Trumps velsignelse."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/qORQKm/nvidia-snakket-med-trumps-menn-dagen-etter-huang-oppsigelse",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/4d3991fc-a7bb-366a-a5b4-8475d291a7ae?fit=crop&h=675&upscale=true&w=1200&s=b7265299c066c98729428827e0a896b9badcc4ee",
-      "localImage": "assets/news/d0c195bb0fba8b.jpg",
-      "score": 13
-    },
-    {
-      "id": "d29a2dcd06f318",
+      "id": "a4fce0f06cf1d3",
       "category": "Verden",
-      "published": "20.12. 01:49",
-      "publishedISO": "2026-12-20T01:49:44+01:00",
-      "title": "Seehaus fengsel: Denne familien deler hjemmet sitt med unge lovbrytere",
-      "summary": "Det ser ut som et vanlig hjemsted, bortsett fra at mennene er unge lovbrytere som soner fengselsstraff, og huset er en del av et åpent fengsel, som ligger like utenfor Stuttgart i Tyskland. Han mente konvensjonelle fengsler ikke klarte å forberede unge lovbrytere på livet etter løslatelse og overtalte den regionale regjeringen i Baden-Württemberg til å prøve en annen tilnærming: å la fanger sone straffen i et familiemiljø. Det er begrensninger på hvem som kan delta i åpne fengselsordninger, for eksempel på Seehaus må unge lovbrytere søke om å bli med og bli rusfrie. \"De innlagte har derfor en tendens til å ha lavere risiko [for gjentakelse] fra begynnelsen,\" sier Merten Neumann, fra Kriminologisk forskningsinstitutt i Niedersachsen som studerer overføringer av voksne menn til åpne fengsler.",
+      "published": "20.12. 15:38",
+      "publishedISO": "2026-12-20T15:38:23+01:00",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "Se: BBC rapporterer fra Hizbollah-protesten i Beirut Titusenvis av tilhengere av den libanesiske sjia-væpnede gruppen Hizbollah har sluttet seg til en protest i sentrale Beirut, ettersom motstanden med regjeringen intensiveres. Mer enn 150 000 Hizbollah-tilhengere deltok i protesten, rapporterte nyhetsbyrået AFP, som siterer en ikke navngitt sikkerhetskilde. Noen demonstranter brente papirark som skildrer Libanons president Joseph Aoun og statsminister Nawaf Salam I nesten tre uker har Hizbollah organisert protester i Beirut og andre deler av landet.",
       "keyPoints": [
-        "Han mente konvensjonelle fengsler ikke klarte å forberede unge lovbrytere på livet etter løslatelse og overtalte den regionale regjeringen i Baden-Württemberg til å prøve en annen tilnærming: å la fanger sone straffen i et familiemiljø.",
-        "Det er begrensninger på hvem som kan delta i åpne fengselsordninger, for eksempel på Seehaus må unge lovbrytere søke om å bli med og bli rusfrie. \"De innlagte har derfor en tendens til å ha lavere risiko [for gjentakelse] fra begynnelsen,\" sier Merten Neumann, fra Kriminologisk forskningsinstitutt i Niedersachsen som studerer overføringer av voksne menn til åpne fengsler.",
-        "Det ser ut som et vanlig hjemsted, bortsett fra at mennene er unge lovbrytere som soner fengselsstraff, og huset er en del av et åpent fengsel, som ligger like utenfor Stuttgart i Tyskland.",
-        "Debbie og Carsten har en privat leilighet som er knyttet til hjemmet de deler med de unge mennene, og en av dem får utbetalt lønn."
+        "Se: BBC rapporterer fra Hizbollah-protesten i Beirut Titusenvis av tilhengere av den libanesiske sjia-væpnede gruppen Hizbollah har sluttet seg til en protest i sentrale Beirut, ettersom motstanden med regjeringen intensiveres.",
+        "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+        "Noen demonstranter brente papirark som skildrer Libanons president Joseph Aoun og statsminister Nawaf Salam I nesten tre uker har Hizbollah organisert protester i Beirut og andre deler av landet.",
+        "Folkemengder i hovedstaden Beirut sang og bar bilder av Hizbollahs avdøde leder Hassan Nasrallah, som en del av en av de største demonstrasjonene organisert av gruppen nylig."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
-      "localImage": "assets/news/d29a2dcd06f318.png",
-      "score": 12
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/a4fce0f06cf1d3.jpg",
+      "score": 13
+    },
+    {
+      "id": "fe0cdbfa90a66e",
+      "category": "Økonomi",
+      "published": "20.12. 15:36",
+      "publishedISO": "2026-12-20T15:36:11+01:00",
+      "title": "Testet Temu-elektronikk: – Skremmende",
+      "summary": "Grenuttak ble over 90 grader varmt på under en halvtime. Grenuttaket ble etter hvert 90 grader varmt, forteller Gjensidige. Konklusjonen hans er klar: – Produktene har sannsynligvis aldri vært kontrollert eller testet for noe som helst.",
+      "keyPoints": [
+        "Konklusjonen hans er klar: – Produktene har sannsynligvis aldri vært kontrollert eller testet for noe som helst.",
+        "Grenuttak ble over 90 grader varmt på under en halvtime.",
+        "Grenuttaket ble etter hvert 90 grader varmt, forteller Gjensidige.",
+        "USB-laderne er blitt testet over tid, og ennå har de ikke slått negativt ut. – Heldigvis er det nok slik at de fleste dårlige produkter bare slutter å virke etter hvert, sier han."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/naeringsliv/i/xJ4laB/testet-temu-elektronikk-skremmende",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/8e31c9b0-4fa0-3c88-853d-11e5dd6bc7f7?fit=crop&h=675&upscale=true&w=1200&s=f7327902ea18788d1ec4dc534ac71877d3dcd47a",
+      "localImage": "assets/news/fe0cdbfa90a66e.jpg",
+      "score": 13
+    },
+    {
+      "id": "ad7ca9c42ab509",
+      "category": "Norge",
+      "published": "20.12. 14:48",
+      "publishedISO": "2026-12-20T14:48:26+01:00",
+      "title": "Norsk VM-sensasjon i dramatisk avslutning: – Hva er det som skjer?",
+      "summary": "Søndag gjorde han det igjen. – Det var nerver som bare det, sier han til NRK. Det ble så en dramatisk avslutning etter White ledet 2-1 i «legs» i det fjerde settet. Norsk-nederlenderen Dekker slo tilbake flere ganger i kampen mot den meritterte engelskmannen, og til slutt avgjorde han i et dramatisk tiebreak. – Jeg spilte bare spillet mitt, prøvde å holde meg rolig og bare gjøre det jeg gjør.",
+      "keyPoints": [
+        "Det ble så en dramatisk avslutning etter White ledet 2-1 i «legs» i det fjerde settet.",
+        "Norsk-nederlenderen Dekker slo tilbake flere ganger i kampen mot den meritterte engelskmannen, og til slutt avgjorde han i et dramatisk tiebreak. – Jeg spilte bare spillet mitt, prøvde å holde meg rolig og bare gjøre det jeg gjør.",
+        "Søndag gjorde han det igjen. – Det var nerver som bare det, sier han til NRK.",
+        "Foto: Ben Whitley / AP / NTB Cor Dekker skrev forrige søndag historie da han tok den første norske seieren i dart-VM noensinne."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/norsk-vm-sensasjon-i-dramatisk-avslutning-hva-er-det-som-skjer-1536592",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/toqc1u07C-JP9PQJvT1f1g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829315873~hmac=f662b2fc3abcc36135059f608e1d37bfb945c9202f9d252beaaa8be7e2646a11",
+      "localImage": "assets/news/ad7ca9c42ab509.jpg",
+      "score": 13
+    },
+    {
+      "id": "c0cb8108ed2137",
+      "category": "Norge",
+      "published": "20.12. 14:48",
+      "publishedISO": "2026-12-20T14:48:14+01:00",
+      "title": "Lucas Pinheiro Braathen fortsetter å herje – vant storslalåmen i Alta Badia",
+      "summary": "Lucas Pinheiro Braathen suste ned til sin fjerde storslalåmseier for sesongen i Alta Badia i Italia søndag. SEIER: Lucas Braathen seiret igjen Foto: Leonhard Foeger / Reuters / NTB Braathen ledet med ett fattig hundredel før finaleomgangen, men leverte der en ny god prestasjon og sikret seieren. I slalåm har det også blitt to seirer, og Braathen har med andre ord vist seg som alpintsirkusets suverent beste utøver i de tekniske disiplinene denne vinteren.",
+      "keyPoints": [
+        "Lucas Pinheiro Braathen suste ned til sin fjerde storslalåmseier for sesongen i Alta Badia i Italia søndag.",
+        "SEIER: Lucas Braathen seiret igjen Foto: Leonhard Foeger / Reuters / NTB Braathen ledet med ett fattig hundredel før finaleomgangen, men leverte der en ny god prestasjon og sikret seieren.",
+        "I slalåm har det også blitt to seirer, og Braathen har med andre ord vist seg som alpintsirkusets suverent beste utøver i de tekniske disiplinene denne vinteren.",
+        "Han tok seg trygt videre til finaleomgangen og endte på en 15.-plass. – Jeg syns det er godkjent i første renn tilbake etter skade, sa Kjetil André Amodt på TV 2s sending."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/lucas-pinheiro-braathen-fortsetter-a-herje-vant-storslalamen-i-alta-badia-1536595",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/2cUuXRg8hLeNqTjlFJNXMg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8433))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829310548~hmac=0304f49221a3bf7c7fe498f1426a11ce9732882e6dfb8bb1fa403ab533ce7a75",
+      "localImage": "assets/news/c0cb8108ed2137.jpg",
+      "score": 13
+    },
+    {
+      "id": "e6207a6a11a03d",
+      "category": "Verden",
+      "published": "20.12. 14:11",
+      "publishedISO": "2026-12-20T14:11:23+01:00",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "summary": "Et brev fra Sultan Hassan IX fra 1560 (til venstre) og (til høyre) et opptrykk av et brev fra oppdagelsesreisende Álvaro Fernandes til kong Manuel I, som Maldivene sier støtter dens påstand. Maldivene har utgitt en rekke gamle dokumenter som de sier viser at de har et historisk krav på Chagos-øyene, som går før Mauritius. Nå sier Maldivene, som er nærmere Chagos-øyene enn Mauritius, at de har bevis på at eierskapskravet strekker seg mer enn 500 år tilbake. Blant dokumentene den produserte var et brev fra 1560 fra Sultan Hassan, også kjent som Dom Manoel, som i det karakteriserte seg som konge av Maldivene \"og av de syv øyene Pullobay\" - et navn assosiert med Chagos-øyene.",
+      "keyPoints": [
+        "Et brev fra Sultan Hassan IX fra 1560 (til venstre) og (til høyre) et opptrykk av et brev fra oppdagelsesreisende Álvaro Fernandes til kong Manuel I, som Maldivene sier støtter dens påstand. Maldivene har utgitt en rekke gamle dokumenter som de sier viser at de har et historisk krav på Chagos-øyene, som går før Mauritius.",
+        "Nå sier Maldivene, som er nærmere Chagos-øyene enn Mauritius, at de har bevis på at eierskapskravet strekker seg mer enn 500 år tilbake.",
+        "Blant dokumentene den produserte var et brev fra 1560 fra Sultan Hassan, også kjent som Dom Manoel, som i det karakteriserte seg som konge av Maldivene \"og av de syv øyene Pullobay\" - et navn assosiert med Chagos-øyene.",
+        "Maldivene sier til Storbritannia at de ikke anerkjenner Chagos Islands-avtalen. Hva er Storbritannias Chagos Islands-avtale og hva har Trump sagt om den?"
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/e6207a6a11a03d.jpg",
+      "score": 13
     }
   ]
 }
