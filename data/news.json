@@ -1,49 +1,133 @@
 {
-  "updatedAt": "21.12.2026 kl. 03:05",
-  "updatedISO": "2026-12-21T03:05:59.493154+01:00",
+  "updatedAt": "21.12.2026 kl. 09:57",
+  "updatedISO": "2026-12-21T09:57:26.692974+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "851bfaf72e4917",
-      "category": "Nord-Norge",
-      "published": "20.12. 17:29",
-      "publishedISO": "2026-12-20T17:29:59+01:00",
-      "title": "Varsler kraftig nordlys i kveld – her er sjansen størst",
-      "summary": "I kveld kan det bli lysshow over hele landet dersom været spiller på lag. Fra klokka 20 i kveld er det store sjanser for at folk over hele landet får se det spektakulære himmelfenomenet. Dette skjedde 17. desember, og solvinden og partiklene derfra er ventet å treffe jorda i kveld. – Nå er det bare å vente på veldig fint nordlys, sier Danielsen, som selv bor på Østlandet.",
-      "keyPoints": [
-        "Dette skjedde 17. desember, og solvinden og partiklene derfra er ventet å treffe jorda i kveld. – Nå er det bare å vente på veldig fint nordlys, sier Danielsen, som selv bor på Østlandet.",
-        "Fra klokka 20 i kveld er det store sjanser for at folk over hele landet får se det spektakulære himmelfenomenet.",
-        "I kveld kan det bli lysshow over hele landet dersom været spiller på lag.",
-        "Det gjør at man kan få mye nordlys, og kanskje enda mer året etter denne solmaksimumstoppen enn når det faktisk er topp, sier Danielsen og legger til: – Så det er veldig gode sjanser for nordlys denne vinteren her."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/varsler-kraftig-nordlys-i-kveld-her-er-sjansen-storst-1536596",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/LYkQqkS4cnsJ-AuzEeAKUw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.079)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8427))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829329659~hmac=5c81d2eded80e004d9f93ed23fecd44a78ebacf190764898687a6af065d282cc",
-      "localImage": "assets/news/851bfaf72e4917.webp",
-      "score": 12
-    },
-    {
-      "id": "60ac278076f61b",
+      "id": "4b3058df4e1048",
       "category": "Norge",
-      "published": "20.12. 21:14",
-      "publishedISO": "2026-12-20T21:14:51+01:00",
-      "title": "Kampen om ledervervet: – Tar på meg oppgavene partiet ønsker",
-      "summary": "Selv sier han at han er «villig til å gjøre jobben partiet vil at jeg skal gjøre». Han overtok partiet i 2014, og er den lengstsittende Sp-lederen i historien. Han har også erfaring som landbruks- og matminister og som statssekretær i både Olje- og energidepartementet og Samferdselsdepartementet. – Jeg har ikke noen ambisjoner om å lansere meg selv som noe som helst, men bare si at jeg er villig til å gjøre den jobben som partiet vil at jeg skal gjøre.",
+      "published": "21.12. 09:03",
+      "publishedISO": "2026-12-21T09:03:26+01:00",
+      "title": "Statsministeren varsler endringer i regjeringen",
+      "summary": "ENDRER: Statsminister Jonas Gahr Støre besøkte NRK mandag morgen, men ville ikke røpe hvilke endringer i regjeringen det er snakk om. I pressemeldingen skriver Regjeringen at første nøkkeloverrekkelse blir klokken 13, noe som kan tyde på at det blir flere enn én endring blant regjeringens medlemmer. Foto: Christian Breidlid / NRK Regjeringen varsler også endringer blant statssekretærene og de politiske rådgiverne, noe som er vanlig ved slike endringer.",
       "keyPoints": [
-        "Han har også erfaring som landbruks- og matminister og som statssekretær i både Olje- og energidepartementet og Samferdselsdepartementet. – Jeg har ikke noen ambisjoner om å lansere meg selv som noe som helst, men bare si at jeg er villig til å gjøre den jobben som partiet vil at jeg skal gjøre.",
-        "Han overtok partiet i 2014, og er den lengstsittende Sp-lederen i historien.",
-        "POTENSIELL ARVTAKER?: Stortingsrepresentant Geir Pollestad (Sp) er en av kandidatene som nevnes for ledervervet i Senterpartiet.",
-        "Brita Skallerud, fylkesleder i Akershus Senterparti, bekrefter at de har levert sine innspill etter et styremøte lørdag – men ønsker ikke å si noe mer enn det. – Vi har foreslått aktuelle navn, og nå er det opp til valgkomiteen å behandle det og sette sammen en ledertrio."
+        "Foto: Christian Breidlid / NRK Regjeringen varsler også endringer blant statssekretærene og de politiske rådgiverne, noe som er vanlig ved slike endringer.",
+        "ENDRER: Statsminister Jonas Gahr Støre besøkte NRK mandag morgen, men ville ikke røpe hvilke endringer i regjeringen det er snakk om.",
+        "I pressemeldingen skriver Regjeringen at første nøkkeloverrekkelse blir klokken 13, noe som kan tyde på at det blir flere enn én endring blant regjeringens medlemmer.",
+        "Statsministeren skal klokken 12.15 møte pressen om endringene."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/kampen-om-ledervervet-tar-pa-meg-oppgavene-partiet-onsker-1536548",
+      "url": "https://www.nrk.no/artikkel/statsministeren-varsler-endringer-i-regjeringen-1536621",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/vkipm_-gAdNlD-ZMm3vIAQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829339287~hmac=fc1cddd1373f329179b18d1ef1d16160ea8f5d5b3ff37a7a4768b367b3031d81",
-      "localImage": "assets/news/60ac278076f61b.webp",
-      "score": 12
+      "image": "https://bilder.nrk.no/lLxH4hXISWRpX5sEtFe9jg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829379259~hmac=40224700d28aa8bc484300f77b4e17ce560f3148838c586e264ea8c308999dc3",
+      "localImage": "assets/news/4b3058df4e1048.jpg",
+      "score": 17
+    },
+    {
+      "id": "a00bd032dd8d28",
+      "category": "Verden",
+      "published": "21.12. 07:32",
+      "publishedISO": "2026-12-21T07:32:34+01:00",
+      "title": "Ukraine war: Crimean Bridge strikes 'completely halt' rail traffic, officials say",
+      "summary": "Broen har vært målrettet av ukrainsk brann. Ukrainas generalstab sa at den hadde \"fullstendig stoppet\" jernbanetrafikken til det okkuperte Krim etter ytterligere streik i helgen på en nøkkelbro som forbinder halvøya med Russland. Russland startet en fullskala invasjon av Ukraina i februar 2022 og president Vladimir Putin åpnet Krimbroen med stor fanfare i 2018 – fire år etter Russlands annektering av halvøya. Landmark Krim-broen truffet mens Russland rapporterer det største ukrainske droneangrepet i krig Hvordan angrepet på Putins verdsatte Krim-bro utfoldet seg Russlands megarike forestiller seg allerede en fremtid etter Putin",
+      "keyPoints": [
+        "Broen har vært målrettet av ukrainsk brann. Ukrainas generalstab sa at den hadde \"fullstendig stoppet\" jernbanetrafikken til det okkuperte Krim etter ytterligere streik i helgen på en nøkkelbro som forbinder halvøya med Russland.",
+        "Russland startet en fullskala invasjon av Ukraina i februar 2022 og president Vladimir Putin åpnet Krimbroen med stor fanfare i 2018 – fire år etter Russlands annektering av halvøya.",
+        "Landmark Krim-broen truffet mens Russland rapporterer det største ukrainske droneangrepet i krig Hvordan angrepet på Putins verdsatte Krim-bro utfoldet seg Russlands megarike forestiller seg allerede en fremtid etter Putin",
+        "Ukrainske styrker gjennomførte en «flertrinns»-operasjon på Krimbroens bue- og jernbaneparti, heter det i en uttalelse søndag."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "localImage": "assets/news/a00bd032dd8d28.jpg",
+      "score": 17
+    },
+    {
+      "id": "7a8df290c0da76",
+      "category": "USA",
+      "published": "20.12. 18:12",
+      "publishedISO": "2026-12-20T18:12:28+01:00",
+      "title": "Melania Trump calls Thomas Massie's Epstein allegations 'lies'",
+      "summary": "Førstedame Melania Trump har sagt at en republikansk kongressmedlem som uten bevis spekulerte i at Epstein-filene inneholder pinlig informasjon om henne, sprer «grunnløse løgner». Han kalte kommentarene hennes \"en distraksjon fra nedslaget Donald Trump tok denne uken\". \"Den eneste tingen Donald Trump gjør, du kan stole på at han gjør hele tiden, er å passe på seg selv, og jeg spekulerte i at han kanskje prøver å se etter Melania [Trump] også,\" sa Massie. Hun overrasket alle,\" sa han. \"Hvorfor følte hun at hun trengte å komme foran det?\" Melania Trump sa at hun ikke hadde vært et offer for Epstein, som hun bare kort \"krysset veier\" med i 2000.",
+      "keyPoints": [
+        "Førstedame Melania Trump har sagt at en republikansk kongressmedlem som uten bevis spekulerte i at Epstein-filene inneholder pinlig informasjon om henne, sprer «grunnløse løgner».",
+        "Hun overrasket alle,\" sa han. \"Hvorfor følte hun at hun trengte å komme foran det?\" Melania Trump sa at hun ikke hadde vært et offer for Epstein, som hun bare kort \"krysset veier\" med i 2000.",
+        "Han kalte kommentarene hennes \"en distraksjon fra nedslaget Donald Trump tok denne uken\". \"Den eneste tingen Donald Trump gjør, du kan stole på at han gjør hele tiden, er å passe på seg selv, og jeg spekulerte i at han kanskje prøver å se etter Melania [Trump] også,\" sa Massie.",
+        "Et bilde tatt i 2000 viser Donald Trump med sin daværende kjæreste og fremtidige kone Melania Knauss, stående ved siden av Jeffrey Epstein og Ghislaine Maxwell på Mar-a-Lago-klubben Mens presidenten har erkjent at han kjente Epstein en stund, hevdet han senere at han utviste ham fra Mar-a-Lago-klubben sin i Palm Beach, Florida, fordi han var en \"creep\"."
+      ],
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+      "localImage": "assets/news/7a8df290c0da76.jpg",
+      "score": 14
+    },
+    {
+      "id": "346c5e52e6307e",
+      "category": "Økonomi",
+      "published": "21.12. 06:39",
+      "publishedISO": "2026-12-21T06:39:44+01:00",
+      "title": "Kan demokratier konkurrere med KI på Chinaspeed?",
+      "summary": "Med ei uke i Kina bak meg, på vei oppover Dunning-Kruger-kurven, er overskriften på reisebrevet: Hvordan i all verden skal vi klare å konkurrere? Langsiktig retning – med politiske bremser Chinaspeed er selvsagt underordnet retningen man løper i. Demokratier kan ikke konkurrere ved å løpe i alle retninger samtidig.",
+      "keyPoints": [
+        "Med ei uke i Kina bak meg, på vei oppover Dunning-Kruger-kurven, er overskriften på reisebrevet: Hvordan i all verden skal vi klare å konkurrere?",
+        "Langsiktig retning – med politiske bremser Chinaspeed er selvsagt underordnet retningen man løper i.",
+        "Demokratier kan ikke konkurrere ved å løpe i alle retninger samtidig.",
+        "Målet er å bli verdens primære senter for KI-innovasjon innen 2030, ifølge den første nasjonale KI-planen fra 2017."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/teknologi/i/vkAjkV/kan-demokratier-konkurrere-med-ki-paa-chinaspeed",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/5d331fa0-e1ba-3f42-9f5c-761c1f698646?fit=crop&h=675&upscale=true&w=1200&s=ad86b4f721514bd0a9715622df7618aea0a0cdb9",
+      "localImage": "assets/news/346c5e52e6307e.jpg",
+      "score": 21
+    },
+    {
+      "id": "1176c46164bcb2",
+      "category": "Økonomi",
+      "published": "21.12. 09:04",
+      "publishedISO": "2026-12-21T09:04:08+01:00",
+      "title": "Opplysninger til VG: Landbruks­minister Nils Kristen Sandtrøen på vei ut av regjeringen",
+      "summary": "I et statsråd på Slottet i dag klokken 11 vil det bli gjort endringer i regjeringen. Ifølge VGs opplysninger skal landbruks- og matminister Nils Kristen Sandtrøen (Ap) byttes ut. Endringene vil skje formelt når regjeringen møter kong Haakon til Kongen i statsråd fredag klokken 11. – Det er ingen dramatikk.",
+      "keyPoints": [
+        "Ifølge VGs opplysninger skal landbruks- og matminister Nils Kristen Sandtrøen (Ap) byttes ut.",
+        "Endringene vil skje formelt når regjeringen møter kong Haakon til Kongen i statsråd fredag klokken 11. – Det er ingen dramatikk.",
+        "I et statsråd på Slottet i dag klokken 11 vil det bli gjort endringer i regjeringen.",
+        "Kongen i statsråd er navnet på møtet hvor regjeringen under ledelse av kongen samles og treffer avgjørelser."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/norsk-oekonomi/i/vkOb85/statsministeren-varsler-endringer-i-regjeringen",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/5bb79e0f-77f6-3250-b637-a87e3ec280d9?fit=crop&h=675&upscale=true&w=1200&s=26bd50de7224838024f7ec5188aed364e9514cb1",
+      "localImage": "assets/news/1176c46164bcb2.jpg",
+      "score": 17
+    },
+    {
+      "id": "e5ba1326eadf70",
+      "category": "Norge",
+      "published": "21.12. 05:15",
+      "publishedISO": "2026-12-21T05:15:47+01:00",
+      "title": "KrF vil snu norgespris på hodet: Kan koste 2,3 milliarder ekstra",
+      "summary": "Nå vil partileder Dag-Inge Ulstein snu hele systemet på hodet og gi alle i de fire sørligste prisområdene norgespris automatisk. – Når så mange som én av fire står utenfor, mener jeg vi må gjøre det enklere, sier Ulstein. Straumstøtte-smell: Kan koste det dobbelte av budsjett I høst kom regjeringen med nye anslag og venter å bla opp over 30 milliarder til norgespris og strømstøtte i år, ifølge et dokument fra Energidepartementet. Dersom forslaget til KrF får gjennomslag, vil det koste 2,3 milliarder kroner ekstra, ifølge partiet selv, gitt at ingen i de fire sørligste strømregionene velger å melde seg av. – Det er det faktisk ikke.",
+      "keyPoints": [
+        "Dersom forslaget til KrF får gjennomslag, vil det koste 2,3 milliarder kroner ekstra, ifølge partiet selv, gitt at ingen i de fire sørligste strømregionene velger å melde seg av. – Det er det faktisk ikke.",
+        "Nå vil partileder Dag-Inge Ulstein snu hele systemet på hodet og gi alle i de fire sørligste prisområdene norgespris automatisk. – Når så mange som én av fire står utenfor, mener jeg vi må gjøre det enklere, sier Ulstein.",
+        "Straumstøtte-smell: Kan koste det dobbelte av budsjett I høst kom regjeringen med nye anslag og venter å bla opp over 30 milliarder til norgespris og strømstøtte i år, ifølge et dokument fra Energidepartementet.",
+        "Da regjeringen la fram statsbudsjettet for 2026, regnet den med at norgespris og den ordinære strømstøtten til sammen ville koste 11,5 milliarder kroner."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/krf-vil-snu-norgespris-pa-hodet-kan-koste-2-3-milliarder-ekstra-1536434",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/nG2ZyvttjuZNfsF1m-mupA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0003)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9997))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829377651~hmac=8b85e552debe4579e30d1dc45bf4327ce51cea9d1051e6cb38359db6e1b88d67",
+      "localImage": "assets/news/e5ba1326eadf70.jpg",
+      "score": 17
     },
     {
       "id": "c9bf5fa10d2e9b",
@@ -64,133 +148,70 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/85eaeafa-bcdd-3b6c-89cb-4d6b46e347fd?fit=crop&h=675&upscale=true&w=1200&s=3729efe1363509b3a42fd49f1f74f938986896fe",
       "localImage": "assets/news/c9bf5fa10d2e9b.jpg",
-      "score": 16
-    },
-    {
-      "id": "0781b04b1868a2",
-      "category": "Økonomi",
-      "published": "20.12. 12:21",
-      "publishedISO": "2026-12-20T12:21:09+01:00",
-      "title": "Nybolig­markedet blør: – Det mest utfordrende jeg noen gang har jobbet med",
-      "summary": "Eiendomsmegler Iga Okon selger én leilighet i måneden der hun burde solgt én i uken. – Jeg vil ikke si at det var lettere før, men det gikk mye fortere, sier Iga Okon i Sem & Johnsen til E24. Salget av nye boliger falt 8 prosent i november og boligunderskuddet fortsetter å vokse, ifølge Boligprodusentene. – Det er det mest utfordrende markedet jeg noen gang har jobbet med, sier Okon om dagens marked. Målet er å være sluttsolgt når prosjektet er ferdig står ferdig i 2028. – Jeg bør selge en leilighet i uka, men selger en leilighet i måneden, sier Okon.",
-      "keyPoints": [
-        "Salget av nye boliger falt 8 prosent i november og boligunderskuddet fortsetter å vokse, ifølge Boligprodusentene. – Det er det mest utfordrende markedet jeg noen gang har jobbet med, sier Okon om dagens marked.",
-        "Eiendomsmegler Iga Okon selger én leilighet i måneden der hun burde solgt én i uken. – Jeg vil ikke si at det var lettere før, men det gikk mye fortere, sier Iga Okon i Sem & Johnsen til E24.",
-        "Målet er å være sluttsolgt når prosjektet er ferdig står ferdig i 2028. – Jeg bør selge en leilighet i uka, men selger en leilighet i måneden, sier Okon.",
-        "Eiendomsmegleren og partneren har jobbet med å selge nye boliger i snart ni år. – Det har skjedd mye i løpet av de årene."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/norsk-oekonomi/i/xJ4R8V/nyboligmarkedet-bloer-det-mest-utfordrende-jeg-noen-gang-har-jobbet-med",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/899deeaa-162c-3366-8b4c-a46683771a34?fit=crop&h=675&upscale=true&w=1200&s=1f7bb135812cb3ad2fa34922330a26b927e26f11",
-      "localImage": "assets/news/0781b04b1868a2.jpg",
       "score": 14
     },
     {
-      "id": "57c1b1343171a1",
-      "category": "Norge",
-      "published": "20.12. 20:46",
-      "publishedISO": "2026-12-20T20:46:18+01:00",
-      "title": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
-      "summary": "Den hardt pressede sporten henter inspirasjon fra Formel 1, og lanserer helt nye konkurranser denne vinteren. HJELP: Kombinertsporten og Einar Lurås Oftebro (t.h) henter inspirasjon fra verdens største bilsport, Formel 1 og Lewis Hamilton (t.v). Slik skal de revolusjonere en sport som er i ferd med å forsvinne. – Det er litt desperasjon, det er ingen tvil om det, sier Einar Lurås Oftebro til NRK.",
+      "id": "2332aee62179c9",
+      "category": "Verden",
+      "published": "21.12. 08:25",
+      "publishedISO": "2026-12-21T08:25:04+01:00",
+      "title": "William Tyrrell: Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell forsvant fra sin fosterbestemors hus i 2014 En australsk pjokk som forsvant for mer enn et tiår siden - som utløste en av landets mest høyprofilerte forkjølelsessaker - er død, har en årelang koronial undersøkelse funnet. I september 2014 forsvant tre år gamle William Tyrrell fra sin fosterbestemors hus i den landlige byen Kendall. Hans etterfølgere satte seg på en teori om at William døde etter et utilsiktet fall og at fostermoren hans hadde gjemt kroppen hans - noe Grahame avfeide i funnene hennes. \"Jeg er komfortabelt fornøyd med at det ikke ble presentert bevis som kunne bekrefte at William falt i døden den 12. september 2014, at den kvinnelige fosterpleieren fant ham død, eller at hun fraktet kroppen hans,\" sa hun.",
       "keyPoints": [
-        "Slik skal de revolusjonere en sport som er i ferd med å forsvinne. – Det er litt desperasjon, det er ingen tvil om det, sier Einar Lurås Oftebro til NRK.",
-        "Den hardt pressede sporten henter inspirasjon fra Formel 1, og lanserer helt nye konkurranser denne vinteren.",
-        "HJELP: Kombinertsporten og Einar Lurås Oftebro (t.h) henter inspirasjon fra verdens største bilsport, Formel 1 og Lewis Hamilton (t.v).",
-        "Arrangøren i Lake Placid ønsker blant annet å kontakte amerikanske superstjerner som Lindsey Vonn og Jessie Diggins med spørsmål om de vil ta på seg rollen, forteller renndirektør i FIS, Lasse Ottesen, til NRK."
+        "William Tyrrell forsvant fra sin fosterbestemors hus i 2014 En australsk pjokk som forsvant for mer enn et tiår siden - som utløste en av landets mest høyprofilerte forkjølelsessaker - er død, har en årelang koronial undersøkelse funnet.",
+        "Hans etterfølgere satte seg på en teori om at William døde etter et utilsiktet fall og at fostermoren hans hadde gjemt kroppen hans - noe Grahame avfeide i funnene hennes. \"Jeg er komfortabelt fornøyd med at det ikke ble presentert bevis som kunne bekrefte at William falt i døden den 12. september 2014, at den kvinnelige fosterpleieren fant ham død, eller at hun fraktet kroppen hans,\" sa hun.",
+        "I september 2014 forsvant tre år gamle William Tyrrell fra sin fosterbestemors hus i den landlige byen Kendall.",
+        "Mandag sa rettsmedisineren hvordan William døde forble et mysterium, men sa at hun trodde det var sannsynlig at det var \"menneskelig involvering\" i hans forsvinning. \"Med andre ord, jeg aksepterer ikke at han bare vandret av gårde og gikk seg vill i bushen,\" sa assisterende rettsmedisiner Harriet Grahame."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
+      "localImage": "assets/news/2332aee62179c9.jpg",
+      "score": 13
+    },
+    {
+      "id": "3b124ef002ba1a",
+      "category": "Norge",
+      "published": "21.12. 07:55",
+      "publishedISO": "2026-12-21T07:55:27+01:00",
+      "title": "Ein per­son kri­tisk skadd et­ter front-mot-front-ulyk­ke på Jær­ve­gen",
+      "summary": "Ein per­son er var fast­klemd, og er frak­ta til Stav­an­ger uni­ver­si­tets­sju­ke­hus med luft­am­bu­lan­se. Fram­står kri­tisk skadd, opp­ly­ser opp­drags­lei­ar Arnt Hen­ning Larsen rett før klok­ka 09. – Kriminalteknikarane til politiet er på veg til staden. Nød­eta­ta­ne ryk­te mån­dag mor­gon ut til ei tra­fikk­ulyk­ke mel­lom ein las­te­bil og ein per­son­bil på fyl­kes­veg 44 på Jæ­ren.",
+      "keyPoints": [
+        "Nød­eta­ta­ne ryk­te mån­dag mor­gon ut til ei tra­fikk­ulyk­ke mel­lom ein las­te­bil og ein per­son­bil på fyl­kes­veg 44 på Jæ­ren.",
+        "Fram­står kri­tisk skadd, opp­ly­ser opp­drags­lei­ar Arnt Hen­ning Larsen rett før klok­ka 09. – Kriminalteknikarane til politiet er på veg til staden.",
+        "Ein per­son er var fast­klemd, og er frak­ta til Stav­an­ger uni­ver­si­tets­sju­ke­hus med luft­am­bu­lan­se.",
+        "Vedkommande skal ha vore vaken då politiet kom til staden. – Vegen blir stengd ein lengre periode, og det blir jobba med å frigjere den fastklemde."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/henter-inn-superstjerner-som-trenere-det-er-litt-desperasjon-1536102",
+      "url": "https://www.nrk.no/artikkel/ein-person-kritisk-skadd-etter-front-mot-front-ulykke-pa-jarvegen-1536618",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/MNAQ3zVJio07ndlkiDbw_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0086)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9834))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829331980~hmac=8c8d2ce79504bba37e5aeb7fc091a51dc9235e09c147d97dbef150121b92bd8e",
-      "localImage": "assets/news/57c1b1343171a1.webp",
-      "score": 12
+      "image": "https://bilder.nrk.no/SWxOnmGhF4qUCUUmkTXqAg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8433))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829379355~hmac=cdb83fdd8467731982c703f0b7f9f220561ecef0af1551004bb7c4609164a79b",
+      "localImage": "assets/news/3b124ef002ba1a.jpg",
+      "score": 13
     },
     {
-      "id": "05e16dc9de060a",
-      "category": "Norge",
-      "published": "20.12. 20:11",
-      "publishedISO": "2026-12-20T20:11:17+01:00",
-      "title": "Julie spilte bort alt på nettkasino: – Som en desperat ekskjæreste",
-      "summary": "«Julie» beskriver nettkasinoet som en desperat kjæreste. Så kom dagen da Julie stilte et spørsmål hun hadde gruet seg til: Hvor mye hadde hun spilt for på CasinoFriday? Når Julie ikke spilte, planla hun når hun kunne gjøre det.",
+      "id": "12a1c3c06b5001",
+      "category": "Verden",
+      "published": "21.12. 07:24",
+      "publishedISO": "2026-12-21T07:24:40+01:00",
+      "title": "Punjab: Drones carrying heroin across the border plague Indian state's skies",
+      "summary": "Familier i Indias Punjab mister barna sine på grunn av overdoser av narkotika når droner frakter heroin over grensen fra Pakistan. BBCs internasjonale korrespondent Yogita Limaye rapporterer fra Indias nordlige delstat Punjab. «De unge dør»: Droner som bærer heroinpest-himmelen i Indias Punjab. Video, 00:01:59'De unge dør': Droner som bærer himmelen med heroinpest i Indias Punjab Up Next. «Plidelig ventetid» på familier til gruvearbeidere som er fanget i Indias Vest-Bengal.",
       "keyPoints": [
-        "«Julie» beskriver nettkasinoet som en desperat kjæreste.",
-        "Så kom dagen da Julie stilte et spørsmål hun hadde gruet seg til: Hvor mye hadde hun spilt for på CasinoFriday?",
-        "Når Julie ikke spilte, planla hun når hun kunne gjøre det.",
-        "Julie har fått hundrevis av meldinger og tusenvis av e-poster fra nett­kasinoet de siste årene."
+        "BBC international correspondent Yogita Limaye reports from India's northern state of Punjab. 'The young are dying': Drones carrying heroin plague skies of India's Punjab.",
+        "Video, 00:01:59'The young are dying': Drones carrying heroin plague skies of India's Punjab Up Next. 'Agonising wait' for families of miners trapped in India's West Bengal.",
+        "Familier i Indias Punjab mister barna sine på grunn av overdoser av narkotika når droner frakter heroin over grensen fra Pakistan.",
+        "I løpet av de første 11 månedene av 2026 ble mer enn tre ganger så mye heroin beslaglagt fra dronedrop i Punjab enn i hele 2025, ifølge data delt med BBC av Indias grensesikkerhetsstyrke (BSF)."
       ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/buskerud/xl/ulovlig-nettkasino-i-norge_-julie-spilte-bort-arv-og-lante-penger-pa-casinofriday-1.18067939",
-      "source": "nrk.no",
-      "image": "https://gfx.nrk.no/JooOE3HiNrC86b2kAUyfKwFweY8Qg4DOOaCTBk0w0MxA.jpg",
-      "localImage": "assets/news/05e16dc9de060a.jpg",
-      "score": 12
-    },
-    {
-      "id": "09cef04538f630",
-      "category": "Norge",
-      "published": "20.12. 19:24",
-      "publishedISO": "2026-12-20T19:24:16+01:00",
-      "title": "Haaland reagerte på straffesituasjon i gigantoppgjøret: – I alle dager",
-      "summary": "Bruno Fernandes holdt liv i et kriserammet Manchester United mot serieleder Arsenal med en straffesituasjon som engasjerte Erling Braut Haaland fra sofaen. Det var likevel en straffesituasjon i første omgang som fikk mest oppmerksomhet. Innenfor sekstenmeteren tok Gabriel Magalhães et grep rundt overkroppen til Harry Maguire som falt rett i bakken og dommer blåste for straffe. – Hvordan i alle dager er det straffe, reagerte Erling Braut Haaland på sin egen konto på Snapchat.",
-      "keyPoints": [
-        "Innenfor sekstenmeteren tok Gabriel Magalhães et grep rundt overkroppen til Harry Maguire som falt rett i bakken og dommer blåste for straffe. – Hvordan i alle dager er det straffe, reagerte Erling Braut Haaland på sin egen konto på Snapchat.",
-        "Bruno Fernandes holdt liv i et kriserammet Manchester United mot serieleder Arsenal med en straffesituasjon som engasjerte Erling Braut Haaland fra sofaen.",
-        "Det var likevel en straffesituasjon i første omgang som fikk mest oppmerksomhet.",
-        "Foto: Hannah McKay / Reuters / NTB Med dagens tap ligger Manchester United nederst på tabellen i Premier League, som betyr julefeiring på nedrykksplass."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/haaland-reagerte-pa-straffesituasjon-i-gigantoppgjoret-i-alle-dager-1536604",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/JXRIlaSoLOx3WHGR9Xqz7Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8436))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829330094~hmac=7776541ed16f6ced42da561344d6fc48e678e99e5f3c5b3559917650beaa3629",
-      "localImage": "assets/news/09cef04538f630.webp",
-      "score": 12
-    },
-    {
-      "id": "ab80c10121f5ea",
-      "category": "Økonomi",
-      "published": "20.12. 18:11",
-      "publishedISO": "2026-12-20T18:11:06+01:00",
-      "title": "Får beholde feil strømstøtte",
-      "summary": "Myndighetene vil ikke kreve tilbake feil strømstøtte fra studentsamskipnader hvis pengene har kommet studentene til gode. Reguleringsmyndigheten for energi i NVE (RME) vil ikke kreve tilbake strømstøtte og Norgespris som feilaktig er gitt til studentsamskipnader og studentboligstiftelser. Fire nettselskaper har oppgitt at 13 kunder har fått feilutbetalt støtte. «RME kan kreve tilbake beløp som er utbetalt feil gjennom strømstøtte og Norgespris.",
-      "keyPoints": [
-        "Fire nettselskaper har oppgitt at 13 kunder har fått feilutbetalt støtte. «RME kan kreve tilbake beløp som er utbetalt feil gjennom strømstøtte og Norgespris.",
-        "Myndighetene vil ikke kreve tilbake feil strømstøtte fra studentsamskipnader hvis pengene har kommet studentene til gode.",
-        "Reguleringsmyndigheten for energi i NVE (RME) vil ikke kreve tilbake strømstøtte og Norgespris som feilaktig er gitt til studentsamskipnader og studentboligstiftelser.",
-        "I noen tilfeller gikk forbruket til næringsvirksomhet, og disse pengene må betales tilbake. – Strømstøtte og Norgespris gjelder husholdningers strømforbruk."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/53nR7X/faar-beholde-feil-stroemstoette",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/0c33eb00-c3c8-3b79-a308-3f0dcd30f0d7?fit=crop&h=675&upscale=true&w=1200&s=baab6309129ff6e313f0b4954eee2d24a42b4048",
-      "localImage": "assets/news/ab80c10121f5ea.jpg",
-      "score": 12
-    },
-    {
-      "id": "88c7e8c11bdddc",
-      "category": "Norge",
-      "published": "19.12. 23:24",
-      "publishedISO": "2026-12-19T23:24:00+01:00",
-      "title": "Demonstrasjoner i Tel Aviv utviklet seg til opptøyer",
-      "summary": "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer. Lørdagens demonstrasjon i Tel Aviv der flere tusen mennesker deltok utviklet seg til opptøyer og sammenstøt mellom demonstranter og politi. Foto: Ohad Zwigenberg / AP / NTB Demonstrantene blokkerte blant annet en motorvei i Tel Aviv.",
-      "keyPoints": [
-        "Lørdagens demonstrasjon i Tel Aviv mot Israels nye regjering utviklet seg til opptøyer.",
-        "Lørdagens demonstrasjon i Tel Aviv der flere tusen mennesker deltok utviklet seg til opptøyer og sammenstøt mellom demonstranter og politi.",
-        "Foto: Ohad Zwigenberg / AP / NTB Demonstrantene blokkerte blant annet en motorvei i Tel Aviv.",
-        "I rekke israelske byer har det de siste dagene vært demonstrasjoner mot den nyutnevnte statsministeren Gadi Eisenkot og hans regjering."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/demonstrasjoner-i-tel-aviv-utviklet-seg-til-opptoyer-1536569",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/bInzXY4Xiko3v7tw8zXVRw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829325442~hmac=fd0b948c6f35612f277dfe381a30e33eb6696a9065e0709f73b070568644f09c",
-      "localImage": "assets/news/88c7e8c11bdddc.jpg",
-      "score": 12
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg",
+      "localImage": "assets/news/12a1c3c06b5001.jpg",
+      "score": 13
     }
   ]
 }
