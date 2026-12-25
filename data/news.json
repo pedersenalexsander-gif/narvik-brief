@@ -1,29 +1,8 @@
 {
-  "updatedAt": "24.12.2026 kl. 21:30",
-  "updatedISO": "2026-12-24T21:30:55.983346+01:00",
+  "updatedAt": "25.12.2026 kl. 01:38",
+  "updatedISO": "2026-12-25T01:38:39.150188+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
-    {
-      "id": "c9c150d129f622",
-      "category": "Nord-Norge",
-      "published": "24.12. 12:58",
-      "publishedISO": "2026-12-24T12:58:59+01:00",
-      "title": "Sara (28) vil dyrke egen mat på småbruk – men finner ingenting å kjøpe",
-      "summary": "Sara Magnadottir fra Bodø er en av mange som drømmer om å eie sitt eget småbruk. Som «plaster på såret» fant paret seg et gammelt hus med egen, stor hage sentralt i kommunen. – Vi trives jo godt i dette huset, jeg skal ikke klage på det, men jeg drømmer om småbruk. I tillegg brukes 330 helårsboliger som fritidsbolig. – Det er altfor mange fritidsboliger på et sted som egentlig har lyst til å være i vekst, mener Magnadottir. – Det er veldig mange som har lyst til å flytte til Hamarøy og fortsette å bo her, og så stoppes det av at man ikke finner en plass å bo.",
-      "keyPoints": [
-        "Som «plaster på såret» fant paret seg et gammelt hus med egen, stor hage sentralt i kommunen. – Vi trives jo godt i dette huset, jeg skal ikke klage på det, men jeg drømmer om småbruk.",
-        "Sara Magnadottir fra Bodø er en av mange som drømmer om å eie sitt eget småbruk.",
-        "I tillegg brukes 330 helårsboliger som fritidsbolig. – Det er altfor mange fritidsboliger på et sted som egentlig har lyst til å være i vekst, mener Magnadottir. – Det er veldig mange som har lyst til å flytte til Hamarøy og fortsette å bo her, og så stoppes det av at man ikke finner en plass å bo.",
-        "Flere de kjenner har vært nødt til å flytte vekk fra Hamarøy – til tross for at kommunen skriker etter flere, yngre innbyggere. – Jeg synes det er veldig synd at folk flytter herfra bare fordi de ikke finner plass å bo."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/sara-28-vil-dyrke-egen-mat-pa-smabruk-men-finner-ingenting-a-kjope-1535114",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/IIjjk0jZ1EoJ1d-ZlBskpg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0003)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9995))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829651419~hmac=e08ec0962dd3f2733e159a73920171bfe6db199be088b4f2de0f9728d2a5d450",
-      "localImage": "assets/news/c9c150d129f622.jpg",
-      "score": 12
-    },
     {
       "id": "1c48ea36bab3f6",
       "category": "Norge",
@@ -41,9 +20,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/y0BdyXLMwZ7keatqIDxRUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829669189~hmac=365ae9eee01db4a4d0641e846331448c2c9c0e30b9a6b765f924aafce7ddac7a",
+      "image": "https://bilder.nrk.no/y0BdyXLMwZ7keatqIDxRUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829690488~hmac=ed4b4efe3caef78f7fb3b4534cec348b67babc76f9a78d4de5d1144aceb49d11",
       "localImage": "assets/news/1c48ea36bab3f6.webp",
-      "score": 21
+      "score": 20
     },
     {
       "id": "67bd2e5b2fabaa",
@@ -64,7 +43,7 @@
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
       "localImage": "assets/news/67bd2e5b2fabaa.jpg",
-      "score": 13
+      "score": 12
     },
     {
       "id": "7e3f748e9b88e2",
@@ -85,7 +64,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/9ef8db19-9ccc-3b14-8b77-b4fcdb6b3dc6?fit=crop&h=675&upscale=true&w=1200&s=e1c82fdd722d0a5b9b3cc99c021c52841cc3f325",
       "localImage": "assets/news/7e3f748e9b88e2.jpg",
-      "score": 20
+      "score": 19
     },
     {
       "id": "6a8e7f59242a1c",
@@ -127,7 +106,7 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/V2MsL4GkU4p6xy0aLNVVEw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0787)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8427))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829651423~hmac=cda1da99b124ce1133540918bedc451a9215eee267ffc2977d82acad71ecfca1",
       "localImage": "assets/news/e2f4645897d0ba.jpg",
-      "score": 16
+      "score": 15
     },
     {
       "id": "93413e0ab94dfc",
@@ -146,9 +125,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/trump-forventer-at-vapenhviler-holder-1536826",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/z5EBAh_rXLs4THt0hQRgFA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0778)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829651425~hmac=30839827fafb6adef8b066ccd6eb9d7f33b57ecfdf6037988385b1a233792e70",
+      "image": "https://bilder.nrk.no/z5EBAh_rXLs4THt0hQRgFA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0778)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829690496~hmac=fb2101037fccc92f0098ddcbfd12f14b0c8b565edbaf753d9a5bc72f8d55ddaa",
       "localImage": "assets/news/93413e0ab94dfc.jpg",
-      "score": 16
+      "score": 15
     },
     {
       "id": "c782f71f975680",
@@ -169,7 +148,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/4145016e-4eaf-3086-b96a-4cd5195f0084?fit=crop&h=675&upscale=true&w=1200&s=d76a3c7c4bacfd1c9f5d13e7ef26729b316c5943",
       "localImage": "assets/news/c782f71f975680.jpg",
-      "score": 15
+      "score": 14
     },
     {
       "id": "c1433ecd027851",
@@ -188,8 +167,29 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/nasa-feirar-jul-med-bilde-av-juletreklynge-1536923",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/biBB15zuCRSFX_tevtGAcg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.3109)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.3789))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829678562~hmac=d3c62bd86506359fcd416bd92e99c3c071d813c26174465ef43cf53fdb2f3d59",
+      "image": "https://bilder.nrk.no/biBB15zuCRSFX_tevtGAcg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.3109)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.3789))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829690485~hmac=60c6723abb97d9ab3798bdb3929110f186c951623d7b0954b07baf135a8d4571",
       "localImage": "assets/news/c1433ecd027851.webp",
+      "score": 13
+    },
+    {
+      "id": "93943f26128efa",
+      "category": "Økonomi",
+      "published": "23.12. 10:07",
+      "publishedISO": "2026-12-23T10:07:36+01:00",
+      "title": "Offshoreaksjen AHTS raste 75 prosent",
+      "summary": "I offshorerederiet AHTS Group, tidligere 2020 Bulkers, ble rundt 1,2 milliarder aksjer, som før ble handlet på gråmarkedsbørsen NOTC, tatt opp til ordinær handel. Ved stengetid var aksjen ned 75,2 prosent til 3,3 kroner. Det skjedde ved at 2020 Bulkers kjøpte selskapet AHTS as og flere tilknyttede selskaper, som eide eller hadde avtale om å kjøpe 15 store AHTS-fartøy.",
+      "keyPoints": [
+        "I offshorerederiet AHTS Group, tidligere 2020 Bulkers, ble rundt 1,2 milliarder aksjer, som før ble handlet på gråmarkedsbørsen NOTC, tatt opp til ordinær handel.",
+        "Ved stengetid var aksjen ned 75,2 prosent til 3,3 kroner.",
+        "Det skjedde ved at 2020 Bulkers kjøpte selskapet AHTS as og flere tilknyttede selskaper, som eide eller hadde avtale om å kjøpe 15 store AHTS-fartøy.",
+        "Offshoreaksjen kollapset etter at en flom av aksjer kom til handel på Oslo Børs."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/Wmq37a/flom-av-aksjer-i-handel-i-offshorerederiet-ahts-kursen-raser-76-prosent",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/239fcf46-f98c-310c-a078-5331e6749f98?fit=crop&h=675&upscale=true&w=1200&s=7c5d8028f0b392704a7aaf09c6f94e5fcd133de9",
+      "localImage": "assets/news/93943f26128efa.jpg",
       "score": 13
     },
     {
@@ -209,9 +209,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/da-tor-aanen-42-sa-i-doskala-skjonte-han-at-noe-var-galt-1535224",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/wv37gQJA_ThyJ9TyeDJhUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0906)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.4219))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829672707~hmac=76768407670a406fe7749eda82ec03e0cff9f9129e0ae915b94c57e847caad66",
+      "image": "https://bilder.nrk.no/wv37gQJA_ThyJ9TyeDJhUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0906)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.4219))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829686053~hmac=80bc9b1518728534b26a87a2d0666f523f8bd046f7dfdead6f064f8f247a5ded",
       "localImage": "assets/news/654f80d83325e8.jpg",
-      "score": 13
+      "score": 12
     }
   ]
 }
