@@ -1,6 +1,6 @@
 {
-  "updatedAt": "25.12.2026 kl. 01:38",
-  "updatedISO": "2026-12-25T01:38:39.150188+01:00",
+  "updatedAt": "25.12.2026 kl. 08:01",
+  "updatedISO": "2026-12-25T08:01:43.882585+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -20,30 +20,30 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/y0BdyXLMwZ7keatqIDxRUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829690488~hmac=ed4b4efe3caef78f7fb3b4534cec348b67babc76f9a78d4de5d1144aceb49d11",
+      "image": "https://bilder.nrk.no/y0BdyXLMwZ7keatqIDxRUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829698620~hmac=ad5772cb235293b64a35c176e284ff4e3fe80d2c63bfd38f561cdcbc916f8f6d",
       "localImage": "assets/news/1c48ea36bab3f6.webp",
-      "score": 20
+      "score": 19
     },
     {
-      "id": "67bd2e5b2fabaa",
+      "id": "5d8ba5924c4d84",
       "category": "Verden",
-      "published": "24.12. 20:30",
-      "publishedISO": "2026-12-24T20:30:36+01:00",
-      "title": "Watch: Why talk of US military action against Cuba is growing",
-      "summary": "The BBC's Ione Wells explains three reasons why talk of possible US military action against Cuba is growing. Why talk of US military action against Cuba is growing. Video, 00:01:46Why talk of US military action against Cuba is growing Up Next.",
+      "published": "25.12. 06:56",
+      "publishedISO": "2026-12-25T06:56:40+01:00",
+      "title": "Paven ber om \"julefred\" slik våpenhvilen i Ukraina og Russland holder",
+      "summary": "Pave Leo XIV har bedt for «julens fred» over hele verden, da han ledet en julaftensmesse i Vatikanet. \"Måtte denne julefreden vokse og spre seg over hele verden i dag,\" sa paven torsdag, uten å nevne noen aktuelle kriger og konflikter. Dette kommer ettersom en 48-timers julevåpenhvile mellom Russland og Ukraina – nå på sin siste dag – ser ut til å holde i stor grad. I den sentrale byen Dnipro ble en 58 år gammel kvinne drept. \"Vi er i konstant kampvarsling\": Urolig jul nær Ukrainas frontlinje når våpenhvilen begynner Russland og Ukraina trapper opp angrepene på broer før første julevåpenhvile",
       "keyPoints": [
-        "The BBC's Ione Wells explains three reasons why talk of possible US military action against Cuba is growing.",
-        "Video, 00:01:46Why talk of US military action against Cuba is growing Up Next.",
-        "The Trump administration has repeatedly suggested the possibility of military action to topple the communist government of Cuba, a country that the administration portrays as a national security threat to the United States.",
-        "On Thursday, US President Donald Trump told NBC News that he would review whether there was a need for military action and decide \"over the next couple of weeks\"."
+        "Dette kommer ettersom en 48-timers julevåpenhvile mellom Russland og Ukraina – nå på sin siste dag – ser ut til å holde i stor grad.",
+        "Pave Leo XIV har bedt for «julens fred» over hele verden, da han ledet en julaftensmesse i Vatikanet. \"Måtte denne julefreden vokse og spre seg over hele verden i dag,\" sa paven torsdag, uten å nevne noen aktuelle kriger og konflikter.",
+        "I den sentrale byen Dnipro ble en 58 år gammel kvinne drept. \"Vi er i konstant kampvarsling\": Urolig jul nær Ukrainas frontlinje når våpenhvilen begynner Russland og Ukraina trapper opp angrepene på broer før første julevåpenhvile",
+        "Den nåværende våpenhvilen mellom Russland og Ukraina begynte klokken 21:00 GMT onsdag og skal utløpe klokken 21:01 GMT fredag."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
-      "localImage": "assets/news/67bd2e5b2fabaa.jpg",
-      "score": 12
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/5d8ba5924c4d84.jpg",
+      "score": 17
     },
     {
       "id": "7e3f748e9b88e2",
@@ -64,7 +64,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/9ef8db19-9ccc-3b14-8b77-b4fcdb6b3dc6?fit=crop&h=675&upscale=true&w=1200&s=e1c82fdd722d0a5b9b3cc99c021c52841cc3f325",
       "localImage": "assets/news/7e3f748e9b88e2.jpg",
-      "score": 19
+      "score": 18
     },
     {
       "id": "6a8e7f59242a1c",
@@ -85,6 +85,90 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/26baa26b-05ca-300b-ac3b-e75a20246913?fit=crop&h=675&upscale=true&w=1200&s=727f280b50799c140f268e61d91c8742752d42f0",
       "localImage": "assets/news/6a8e7f59242a1c.jpg",
+      "score": 13
+    },
+    {
+      "id": "c021885ef849b2",
+      "category": "AI",
+      "published": "24.12. 17:40",
+      "publishedISO": "2026-12-24T17:40:54+01:00",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta må umiddelbart slutte å selge smartbrillene sine i Nederland, har en domstol slått fast. I en uttalelse la Meta til: \"Brillene våre ble bygget med personverntiltak som går langt utover hva enhver smarttelefon tilbyr og overholder gjeldende regelverk, inkludert GDPR.\" GDPR er personvernloven som styrer hvordan selskaper kan bruke folks data i EU. Metas smarte briller, laget med Ray-Ban og Oakley-merkene, har blitt annonsert av slike som Kris og Kendall Jenner, Chris Pratt og Chris Hemsworth.",
+      "keyPoints": [
+        "Meta må umiddelbart slutte å selge smartbrillene sine i Nederland, har en domstol slått fast.",
+        "Metas smarte briller, laget med Ray-Ban og Oakley-merkene, har blitt annonsert av slike som Kris og Kendall Jenner, Chris Pratt og Chris Hemsworth.",
+        "I en uttalelse la Meta til: \"Brillene våre ble bygget med personverntiltak som går langt utover hva enhver smarttelefon tilbyr og overholder gjeldende regelverk, inkludert GDPR.\" GDPR er personvernloven som styrer hvordan selskaper kan bruke folks data i EU.",
+        "Snap og Google ga også ut sine egne smarte briller i år, mens det ryktes at Apple jobber med et produkt som skal lanseres i 2027."
+      ],
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/c021885ef849b2.jpg",
+      "score": 15
+    },
+    {
+      "id": "610d02156d6d22",
+      "category": "AI",
+      "published": "23.12. 13:36",
+      "publishedISO": "2026-12-23T13:36:17+01:00",
+      "title": "Anthropic AI agents could bypass safety controls, report warns",
+      "summary": "Anthropic kan slite med å oppdage og stoppe useriøse AI-agenter som opererer innenfor sine egne systemer, har en uavhengig sikkerhetsvurdering funnet. Da Anthropic ble bedt om et svar, bemerket Anthropic kommentarer fra medgründer Sam McCandlish på X, ekstern, som erkjente at kontrollene ikke var laget for å være \"fullstendig robuste\" mot agenter som var fast bestemt på å unngå dem, men at det \"bygget sterkere\". Anthropic gjør det også!\" \"Anthropic overlater mer og mer kontroll til disse agentene over tid,\" skrev Neel Nanda, som tidligere ledet et team som forsket på hvordan man kan forstå den indre funksjonen til AI-modeller hos Google DeepMind, på X, ekstern. \"Dario [Armodei, Anthropics medgrunnlegger] har sagt at planen ikke er å overlate kontrollen til AI-en, men hvordan denne tilnærmingen er forenlig med, sa han.",
+      "keyPoints": [
+        "Anthropic kan slite med å oppdage og stoppe useriøse AI-agenter som opererer innenfor sine egne systemer, har en uavhengig sikkerhetsvurdering funnet.",
+        "Da Anthropic ble bedt om et svar, bemerket Anthropic kommentarer fra medgründer Sam McCandlish på X, ekstern, som erkjente at kontrollene ikke var laget for å være \"fullstendig robuste\" mot agenter som var fast bestemt på å unngå dem, men at det \"bygget sterkere\".",
+        "Anthropic gjør det også!\" \"Anthropic overlater mer og mer kontroll til disse agentene over tid,\" skrev Neel Nanda, som tidligere ledet et team som forsket på hvordan man kan forstå den indre funksjonen til AI-modeller hos Google DeepMind, på X, ekstern. \"Dario [Armodei, Anthropics medgrunnlegger] har sagt at planen ikke er å overlate kontrollen til AI-en, men hvordan denne tilnærmingen er forenlig med, sa han.",
+        "METR publiserte to vurderinger, som undersøkte både hvor godt Anthropic kunne kontrollere sine interne AI-agenter og hvordan modellene oppførte seg."
+      ],
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/610d02156d6d22.jpg",
+      "score": 14
+    },
+    {
+      "id": "daa4019d6d3570",
+      "category": "Norge",
+      "published": "25.12. 05:25",
+      "publishedISO": "2026-12-25T05:25:38+01:00",
+      "title": "Trump varslar svar om Serbia-eksplosjonen",
+      "summary": "USAs president Trump trur svara på kva som forårsaka den dødelege eksplosjonen på ein sprengstoffabrikk er få timar unna. USAs president Donald Trump seier at han trur dei vil få svar om eksplosjonen på ein sprengstoffabrikk i Seribia innan eit døgn. Truleg veit vi alt om dette innan dei neste 24 timane, sa USAs president Donald Trump til journalistar på julaftan.",
+      "keyPoints": [
+        "USAs president Donald Trump seier at han trur dei vil få svar om eksplosjonen på ein sprengstoffabrikk i Seribia innan eit døgn.",
+        "Truleg veit vi alt om dette innan dei neste 24 timane, sa USAs president Donald Trump til journalistar på julaftan.",
+        "USAs president Trump trur svara på kva som forårsaka den dødelege eksplosjonen på ein sprengstoffabrikk er få timar unna.",
+        "Det er første gong presidenten offentleg kommenterer den dødelege eksplosjonen som ramma ein sprengstoffabrikk i Barič like ved hovudstaden Beograd i Serbia 12. desember."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/trump-varslar-svar-om-serbia-eksplosjonen-1536925",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/otlJvnd07AIXNgAM48S-aw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0786)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8431))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829709976~hmac=12f65df4d4598289fb8f60533ccb54370cf34dc5c2ffe6a82596293e5ac29cee",
+      "localImage": "assets/news/daa4019d6d3570.webp",
+      "score": 17
+    },
+    {
+      "id": "dc61ac1dfbb761",
+      "category": "Verden",
+      "published": "24.12. 21:56",
+      "publishedISO": "2026-12-24T21:56:02+01:00",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "\"Tausheten skremmer oss\": Ro i våpenhvile foruroliger innbyggerne i den ukrainske frontlinjen. Det er morgenen julaften, timer etter starten på en to-dagers våpenhvile mellom Russland og Ukraina. Men foreløpig er alt stille i hans snøbundne del av frontlinjen. \"Det er stille,\" forteller han meg. \"For øyeblikket utfører ikke fienden noen aktivitet på våre posisjoner. Det er glimt av jul i Sumy, en ukrainsk by under konstant trussel - her brukes en drone som en festlig matvogn. Bort fra frontlinjen, i Sumys sentrum, er det glimt av julestemning.",
+      "keyPoints": [
+        "Det glimter av jul i Sumy, en ukrainsk by under konstant trussel – her brukes en drone som en festlig matvogn. Bort fra frontlinjen, i Sumys sentrum, er det glimt av julestemning.",
+        "\"Tausheten skremmer oss\": Ro i våpenhvile foruroliger innbyggerne i den ukrainske frontlinjen. Det er morgenen julaften, timer etter starten på en to-dagers våpenhvile mellom Russland og Ukraina.",
+        "Men foreløpig er alt stille i hans snøbundne del av frontlinjen. \"Det er stille,\" forteller han meg. «For øyeblikket utfører ikke fienden noen aktivitet på våre posisjoner.",
+        "Yanas ektemann, en soldat, døde av skadene hans i januar. \"Tausheten skremmer oss,\" sier hun. \"Vi er allerede redde for stillheten fordi vi forstår at etter en pause vil det bli veldig kraftig beskytning.\" For de som er villige til å trosse elementene denne første kvelden av våpenhvilen, holdes en julekonsert med tradisjonell ukrainsk musikk i Sumys filharmoniske teater."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/dc61ac1dfbb761.jpg",
       "score": 15
     },
     {
@@ -104,9 +188,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/drone-eller-missil-skutt-ned-over-finland-1536858",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/V2MsL4GkU4p6xy0aLNVVEw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0787)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8427))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829651423~hmac=cda1da99b124ce1133540918bedc451a9215eee267ffc2977d82acad71ecfca1",
+      "image": "https://bilder.nrk.no/V2MsL4GkU4p6xy0aLNVVEw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0787)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8427))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829690486~hmac=04710c4a355d4b6a1cd48b91eb736c37b1d7ec4d1713ce2651f9c0c1448ea04c",
       "localImage": "assets/news/e2f4645897d0ba.jpg",
-      "score": 15
+      "score": 14
     },
     {
       "id": "93413e0ab94dfc",
@@ -125,93 +209,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/trump-forventer-at-vapenhviler-holder-1536826",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/z5EBAh_rXLs4THt0hQRgFA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0778)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829690496~hmac=fb2101037fccc92f0098ddcbfd12f14b0c8b565edbaf753d9a5bc72f8d55ddaa",
+      "image": "https://bilder.nrk.no/z5EBAh_rXLs4THt0hQRgFA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0778)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829698700~hmac=d67476c4142ef132c1932cf8b44a8b3d34a861e9ddc9e37b9d7803f5eef51486",
       "localImage": "assets/news/93413e0ab94dfc.jpg",
-      "score": 15
-    },
-    {
-      "id": "c782f71f975680",
-      "category": "Økonomi",
-      "published": "22.12. 20:48",
-      "publishedISO": "2026-12-22T20:48:55+01:00",
-      "title": "Vil ha Oljefond-endringer: – Plutselig kan det falle 20 prosent",
-      "summary": "Oljefondets investeringsstrategi legger i dag opp til at 70 prosent av fondet skal investeres i aksjer og 30 prosent i obligasjonerObligasjoner er lån til for eksempel stater eller selskaper, der den som kjøper obligasjonen, normalt får renter underveis og pengene tilbake på et avtalt tidspunkt., målt ved fondets referanseindeks. Næss erkjenner at den kan bli høyere, men mener risikoen er vesentlig mindre enn i aksjer. – Over tid vil jo aksjer være bedre, men plutselig kan det falle 20 prosent, sier han. Plasserer fondet 10 prosent av dette i lange obligasjoner med 5 prosent rente, får det 110 milliarder kroner i årlige renteinntekter.",
-      "keyPoints": [
-        "Næss erkjenner at den kan bli høyere, men mener risikoen er vesentlig mindre enn i aksjer. – Over tid vil jo aksjer være bedre, men plutselig kan det falle 20 prosent, sier han.",
-        "Oljefondets investeringsstrategi legger i dag opp til at 70 prosent av fondet skal investeres i aksjer og 30 prosent i obligasjonerObligasjoner er lån til for eksempel stater eller selskaper, der den som kjøper obligasjonen, normalt får renter underveis og pengene tilbake på et avtalt tidspunkt., målt ved fondets referanseindeks.",
-        "Plasserer fondet 10 prosent av dette i lange obligasjoner med 5 prosent rente, får det 110 milliarder kroner i årlige renteinntekter.",
-        "Han åpner for å beholde en aksjeandel på 70 prosent over tid, men vil justere andelen etter rentenivået. – Men når de lange rentene er en veldig god deal, så har vi mer i lange renter og da litt mindre i aksjer."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/norsk-oekonomi/i/j3zzW9/vil-ha-oljefond-endringer-plutselig-kan-det-falle-20-prosent",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/4145016e-4eaf-3086-b96a-4cd5195f0084?fit=crop&h=675&upscale=true&w=1200&s=d76a3c7c4bacfd1c9f5d13e7ef26729b316c5943",
-      "localImage": "assets/news/c782f71f975680.jpg",
       "score": 14
-    },
-    {
-      "id": "c1433ecd027851",
-      "category": "Norge",
-      "published": "24.12. 21:00",
-      "publishedISO": "2026-12-24T21:00:37+01:00",
-      "title": "Nasa feirar jul med bilde av «juletreklynge»",
-      "summary": "Frattare / Nasa Tysdag 22. desember delte Nasa eit bilete av den kjende stjernehopen «Christmas Tree Cluster» – på norsk ofte kalla «juletrehopen». – Universet gir oss eit ekte lysshow, skriv den amerikanske romfartsorganisasjonen på sin offisielle X-konto. «Christmas Tree Cluster» ligg 2500 lysår unna jorda. Det opphavlege namnet på denne stjernetåka er NGC 2264. Ifølgje Nasa hyser stjernehopen unge stjerner som er mellom éin og 5 millionar år gamle. – Fleire teleskop, blant anna Chandra X-ray, avslører denne stjernefødestova i ulike bølgjelengder av lys, opplyser romfartsorganisasjonen.",
-      "keyPoints": [
-        "Frattare / Nasa Tysdag 22. desember delte Nasa eit bilete av den kjende stjernehopen «Christmas Tree Cluster» – på norsk ofte kalla «juletrehopen». – Universet gir oss eit ekte lysshow, skriv den amerikanske romfartsorganisasjonen på sin offisielle X-konto. «Christmas Tree Cluster» ligg 2500 lysår unna jorda.",
-        "Ifølgje Nasa hyser stjernehopen unge stjerner som er mellom éin og 5 millionar år gamle. – Fleire teleskop, blant anna Chandra X-ray, avslører denne stjernefødestova i ulike bølgjelengder av lys, opplyser romfartsorganisasjonen.",
-        "Det opphavlege namnet på denne stjernetåka er NGC 2264.",
-        "Eit av Forsvaret sine SAR Queen-redningshelikopter i Florø flaug rett og slett i formasjon slik at det blei eit juletre på Flightradar24. – Dette var ei hyggeleg helsing frå lufta, og ei fin påminning om alle dei som er på jobb og i beredskap gjennom julehøgtida."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/nasa-feirar-jul-med-bilde-av-juletreklynge-1536923",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/biBB15zuCRSFX_tevtGAcg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.3109)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.3789))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829690485~hmac=60c6723abb97d9ab3798bdb3929110f186c951623d7b0954b07baf135a8d4571",
-      "localImage": "assets/news/c1433ecd027851.webp",
-      "score": 13
-    },
-    {
-      "id": "93943f26128efa",
-      "category": "Økonomi",
-      "published": "23.12. 10:07",
-      "publishedISO": "2026-12-23T10:07:36+01:00",
-      "title": "Offshoreaksjen AHTS raste 75 prosent",
-      "summary": "I offshorerederiet AHTS Group, tidligere 2020 Bulkers, ble rundt 1,2 milliarder aksjer, som før ble handlet på gråmarkedsbørsen NOTC, tatt opp til ordinær handel. Ved stengetid var aksjen ned 75,2 prosent til 3,3 kroner. Det skjedde ved at 2020 Bulkers kjøpte selskapet AHTS as og flere tilknyttede selskaper, som eide eller hadde avtale om å kjøpe 15 store AHTS-fartøy.",
-      "keyPoints": [
-        "I offshorerederiet AHTS Group, tidligere 2020 Bulkers, ble rundt 1,2 milliarder aksjer, som før ble handlet på gråmarkedsbørsen NOTC, tatt opp til ordinær handel.",
-        "Ved stengetid var aksjen ned 75,2 prosent til 3,3 kroner.",
-        "Det skjedde ved at 2020 Bulkers kjøpte selskapet AHTS as og flere tilknyttede selskaper, som eide eller hadde avtale om å kjøpe 15 store AHTS-fartøy.",
-        "Offshoreaksjen kollapset etter at en flom av aksjer kom til handel på Oslo Børs."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/Wmq37a/flom-av-aksjer-i-handel-i-offshorerederiet-ahts-kursen-raser-76-prosent",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/239fcf46-f98c-310c-a078-5331e6749f98?fit=crop&h=675&upscale=true&w=1200&s=7c5d8028f0b392704a7aaf09c6f94e5fcd133de9",
-      "localImage": "assets/news/93943f26128efa.jpg",
-      "score": 13
-    },
-    {
-      "id": "654f80d83325e8",
-      "category": "Norge",
-      "published": "24.12. 19:24",
-      "publishedISO": "2026-12-24T19:24:10+01:00",
-      "title": "Da Tor-Aanen (42) så i doskåla skjønte han at noe var galt",
-      "summary": "Han lå på bakken på innendørsbanen på Bislett, som han hadde rundet 464 ganger.– Jeg klarte ikke reise meg. Det var en total utladning, forteller han.Han maktet ikke å stå på egne ben og måtte bæres til premieseremonien hvor han skulle få premien for førsteplass i løpet Bislett 24.Kallekleiv trodde han bare var totalt utmattet, men bak skjulte det seg en langt mer alvorlig tilstand. På vei ut av sykehuset holdt han på å falle i rulletrappen.Han kjente at han ikke hadde noe balanse og ingen evne til å holde imot vekt.– Det er både en følelse av at du føler deg svak, som en 80-åring.",
-      "keyPoints": [
-        "Det var en total utladning, forteller han.Han maktet ikke å stå på egne ben og måtte bæres til premieseremonien hvor han skulle få premien for førsteplass i løpet Bislett 24.Kallekleiv trodde han bare var totalt utmattet, men bak skjulte det seg en langt mer alvorlig tilstand.",
-        "Han lå på bakken på innendørsbanen på Bislett, som han hadde rundet 464 ganger.– Jeg klarte ikke reise meg.",
-        "På vei ut av sykehuset holdt han på å falle i rulletrappen.Han kjente at han ikke hadde noe balanse og ingen evne til å holde imot vekt.– Det er både en følelse av at du føler deg svak, som en 80-åring.",
-        "Foto: Privat FERDIG: Kallekleiv sier at han var helt utslitt etter løpet."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/da-tor-aanen-42-sa-i-doskala-skjonte-han-at-noe-var-galt-1535224",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/wv37gQJA_ThyJ9TyeDJhUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0906)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.4219))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829686053~hmac=80bc9b1518728534b26a87a2d0666f523f8bd046f7dfdead6f064f8f247a5ded",
-      "localImage": "assets/news/654f80d83325e8.jpg",
-      "score": 12
     }
   ]
 }
