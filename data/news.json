@@ -1,6 +1,6 @@
 {
-  "updatedAt": "26.12.2026 kl. 13:34",
-  "updatedISO": "2026-12-26T13:34:13.267621+01:00",
+  "updatedAt": "26.12.2026 kl. 18:52",
+  "updatedISO": "2026-12-26T18:52:41.375945+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,49 +22,28 @@
       "source": "nrk.no",
       "image": "https://gfx.nrk.no/OArmiQoypvGTR0JOaanFcQzFrQOhtk67FruFFCGOAM9w.jpg",
       "localImage": "assets/news/b748776435f5b6.jpg",
-      "score": 13
+      "score": 12
     },
     {
-      "id": "f0dc19e1f8c5c1",
+      "id": "9ee8279db97996",
       "category": "Norge",
-      "published": "25.12. 23:27",
-      "publishedISO": "2026-12-25T23:27:04+01:00",
-      "title": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
-      "summary": "Minst to er drept og flere såret etter russiske angrep mot Ukraina i natt – kort tid etter at julevåpenhvilen gikk ut fredag kveld. Foto: MYKOLA TYMCHENKO / AFP / NTB Minst 13 personer er skadd i russisk rakettangrep mot Kyiv natt til 2. juledag, opplyser lokale myndigheter. Én person er omkommet. – Hovedstaden er under ballistisk angrep, opphold dere i tilfluktsrom, skrev Kyivs ordfører Vitalij Klitsjko på meldingstjenesten Telegram. En time etter at julevåpenhvilen mellom Russland og Ukraina tok slutt, ble det meldt om eksplosjoner i hovedstaden Kyiv.",
+      "published": "26.12. 17:48",
+      "publishedISO": "2026-12-26T17:48:21+01:00",
+      "title": "– Vi ser teikn på at Russland har rota det til",
+      "summary": "Foto: Det finske luftforsvaret Häkkänen ser teikn på at det kan vere eit russisk uhell at kryssarmissilet kom inn over Finland. Petersburg åtvara Finland om eit missil eller ein drone som var på veg inn i finsk luftrom, peikar mot at det ikkje var med vilje. – Vi ser teikn på at Russland har rota det til eller retta inn missilet feil. Han ser på Russland si framferd dei siste dagane som ei eskalering, altså ei utviding av krisa. – Eit sju meter langt høgteknologisk kryssarmissil som veg to–tre tonn, kan i verste fall gjere massiv skade.",
       "keyPoints": [
-        "Minst to er drept og flere såret etter russiske angrep mot Ukraina i natt – kort tid etter at julevåpenhvilen gikk ut fredag kveld.",
-        "Foto: MYKOLA TYMCHENKO / AFP / NTB Minst 13 personer er skadd i russisk rakettangrep mot Kyiv natt til 2. juledag, opplyser lokale myndigheter. Én person er omkommet. – Hovedstaden er under ballistisk angrep, opphold dere i tilfluktsrom, skrev Kyivs ordfører Vitalij Klitsjko på meldingstjenesten Telegram.",
-        "En time etter at julevåpenhvilen mellom Russland og Ukraina tok slutt, ble det meldt om eksplosjoner i hovedstaden Kyiv.",
-        "Arbeidere reparerer en av strømledningene til de elektriske bussene i Kyiv som ble skadet i de russiske angrepene natt til 2. juledag."
+        "Petersburg åtvara Finland om eit missil eller ein drone som var på veg inn i finsk luftrom, peikar mot at det ikkje var med vilje. – Vi ser teikn på at Russland har rota det til eller retta inn missilet feil.",
+        "Foto: Det finske luftforsvaret Häkkänen ser teikn på at det kan vere eit russisk uhell at kryssarmissilet kom inn over Finland.",
+        "Han ser på Russland si framferd dei siste dagane som ei eskalering, altså ei utviding av krisa. – Eit sju meter langt høgteknologisk kryssarmissil som veg to–tre tonn, kan i verste fall gjere massiv skade.",
+        "Foto: AFP Russland er òg mistenkt for ei to minutts luftromskrenking første juledag. – Vi må få forklaringar frå Russland, men kor truverdige dei blir, står att å sjå, seier Häkkänen i eit intervju med Yle."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
+      "url": "https://www.nrk.no/artikkel/vi-ser-teikn-pa-at-russland-har-rota-det-til-1536982",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/9rkb2r26c_whs7G_cugZPQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829820612~hmac=bdde2d5f8c22e102da92cfeb17113fad72ea4a18cfb4b92e16c9e097b661e123",
-      "localImage": "assets/news/f0dc19e1f8c5c1.jpg",
-      "score": 15
-    },
-    {
-      "id": "fc75faa413a09c",
-      "category": "Verden",
-      "published": "26.12. 09:34",
-      "publishedISO": "2026-12-26T09:34:20+01:00",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "Tsjadsjøen-regionen ser ofte tsjadiske styrker målrettet av Boko Haram Boko Haram har drept 56 tsjadiske soldater og skadet mer enn 100 andre i den militante gruppens siste grenseoverskridende angrep i Tsjadsjøen-området, ifølge landets hær. Mer enn 200 Boko Haram-medlemmer ble drept, inkludert fire seniorledere, sa Tsjads militærtalsmann Gen Chanane Issakha Acheikha, og la til at ytterligere 79 var blitt skadet. Boko Haram og en utbryterfraksjon, Islamic State West Africa Province (Iswap), har ført et langvarig opprør i Nigerias nordøstlige del, med angrep som også påvirker andre nasjoner som grenser til Tsjadsjøen.",
-      "keyPoints": [
-        "Tsjadsjøen-regionen ser ofte tsjadiske styrker målrettet av Boko Haram Boko Haram har drept 56 tsjadiske soldater og skadet mer enn 100 andre i den militante gruppens siste grenseoverskridende angrep i Tsjadsjøen-området, ifølge landets hær.",
-        "Boko Haram og en utbryterfraksjon, Islamic State West Africa Province (Iswap), har ført et langvarig opprør i Nigerias nordøstlige del, med angrep som også påvirker andre nasjoner som grenser til Tsjadsjøen.",
-        "More than 200 Boko Haram members were killed including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.",
-        "Tsjadiske soldater er ofte målrettet av den Nigeria-baserte gruppen i Lake Chad-regionen, en vannkilde for millioner i Vest-Afrika som grenser til Nigeria, Tsjad, Niger og Kamerun."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-      "localImage": "assets/news/fc75faa413a09c.jpg",
-      "score": 13
+      "image": "https://bilder.nrk.no/U9L8uGNOJ7Ygd5Dom4Tldw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.078)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8444))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829841023~hmac=19ac783481ce291e295277feb6c8352475207b00df2c11b8dbadf822ef161573",
+      "localImage": "assets/news/9ee8279db97996.jpg",
+      "score": 17
     },
     {
       "id": "05e212d1996b6c",
@@ -85,70 +64,112 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/3a0ea8a4-b976-3388-99ca-7a53dbf4c2b8?fit=crop&h=675&upscale=true&w=1200&s=004c586d18c63c33125328952b38d43eb4982512",
       "localImage": "assets/news/05e212d1996b6c.jpg",
-      "score": 13
-    },
-    {
-      "id": "a96e347e68f194",
-      "category": "Økonomi",
-      "published": "26.12. 05:00",
-      "publishedISO": "2026-12-26T05:00:00+01:00",
-      "title": "Tjente 7 mill. – Jobber opptil 70 timer i uken",
-      "summary": "I 2025 hadde trønderen en inntekt på 7 millioner kroner, mest av alle Rema-kjøpmenn det året, ifølge E24s oversikt. – Jeg tar ut en god lønn fra butikkdriften, og har de siste årene også tatt utbytte fra holdingselskapet som eier butikken. Kona Siri jobber både som operasjonssykepleier og i butikken. – Det er en mindre stilling på sykehuset, men så jobber hun sikkert 100 prosent her i tillegg, sier Tungseth. Selv har han aldri ført oversikt over egen arbeidsmengde. – Men det blir fort 60–70 timer i løpet av en uke.",
-      "keyPoints": [
-        "Kona Siri jobber både som operasjonssykepleier og i butikken. – Det er en mindre stilling på sykehuset, men så jobber hun sikkert 100 prosent her i tillegg, sier Tungseth.",
-        "I 2025 hadde trønderen en inntekt på 7 millioner kroner, mest av alle Rema-kjøpmenn det året, ifølge E24s oversikt. – Jeg tar ut en god lønn fra butikkdriften, og har de siste årene også tatt utbytte fra holdingselskapet som eier butikken.",
-        "Selv har han aldri ført oversikt over egen arbeidsmengde. – Men det blir fort 60–70 timer i løpet av en uke.",
-        "Med en Rema 1000-typisk driftsmarginHvor stor andel av pengene en butikk får inn som er igjen når kostnadene er betalt. på om lag 3 prosent har det gitt mellom tre og fem millioner kroner i årlige overskudd."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/Lo1XbJ/tjente-7-mill-jobber-opptil-70-timer-i-uken",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/84ff69d4-99ac-3c84-bd73-6881d2a77b2c?fit=crop&h=675&upscale=true&w=1200&s=8df3ee70272c99ae42eab9cd078b8a6ebbd2a5a5",
-      "localImage": "assets/news/a96e347e68f194.jpg",
       "score": 12
     },
     {
-      "id": "f74877876b75db",
-      "category": "AI",
-      "published": "24.12. 13:52",
-      "publishedISO": "2026-12-24T13:52:12+01:00",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "Elon Musks SpaceX har bekreftet at de innførte fartsgrenser på internettsatellitttjenesten i Ukraina i oktober, og påsto at Kyiv hadde brutt vilkårene i kontrakten ved å bruke den til dronekrigføring. SpaceX begrunnet avgjørelsen sin med å anklage Ukraina i en uttalelse for å ha deltatt i \"utstrakt\" og \"uautorisert\" dronebruk under krigen med Russland. Ukraina sier de har bedt SpaceX og det amerikanske militæret om klarhet i saken.",
-      "keyPoints": [
-        "Elon Musks SpaceX har bekreftet at de innførte fartsgrenser på internettsatellitttjenesten i Ukraina i oktober, og påsto at Kyiv hadde brutt vilkårene i kontrakten ved å bruke den til dronekrigføring.",
-        "SpaceX begrunnet avgjørelsen sin med å anklage Ukraina i en uttalelse for å ha deltatt i \"utstrakt\" og \"uautorisert\" dronebruk under krigen med Russland.",
-        "Ukraina sier de har bedt SpaceX og det amerikanske militæret om klarhet i saken.",
-        "I oktober sa Musk at han begrenset Ukrainas tilgang til Starlink på grunn av at det hadde brutt selskapets tjenestevilkår, som forbyr bruken til militær aktivitet."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-      "localImage": "assets/news/f74877876b75db.jpg",
-      "score": 12
-    },
-    {
-      "id": "93f61e65370e86",
+      "id": "f0dc19e1f8c5c1",
       "category": "Norge",
-      "published": "26.12. 12:39",
-      "publishedISO": "2026-12-26T12:39:10+01:00",
-      "title": "Drømmestart for Carlsen – norsk 16-åring med sensasjonell seier",
-      "summary": "Magnus Carlsen hadde få problemer med å vinne sitt første parti i VM i hurtigsjakk. SEIER: Magnus Carlsen viste styrke i sitt første parti i VM i Istanbul. – Det var bra. Til slutt måtte Juffa gi seg, og dermed fikk Carlsen en drømmestart på VM.",
+      "published": "25.12. 23:27",
+      "publishedISO": "2026-12-25T23:27:04+01:00",
+      "title": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
+      "summary": "Minst to er drept og flere såret etter russiske angrep mot Ukraina i natt – kort tid etter at julevåpenhvilen gikk ut fredag kveld. Foto: MYKOLA TYMCHENKO / AFP / NTB Minst 13 personer er skadd i russisk rakettangrep mot Kyiv natt til 2. juledag, opplyser lokale myndigheter. Én person er omkommet. – Hovedstaden er under ballistisk angrep, opphold dere i tilfluktsrom, skrev Kyivs ordfører Vitalij Klitsjko på meldingstjenesten Telegram. En time etter at julevåpenhvilen mellom Russland og Ukraina tok slutt, ble det meldt om eksplosjoner i hovedstaden Kyiv.",
       "keyPoints": [
-        "SEIER: Magnus Carlsen viste styrke i sitt første parti i VM i Istanbul. – Det var bra.",
-        "Til slutt måtte Juffa gi seg, og dermed fikk Carlsen en drømmestart på VM.",
-        "Magnus Carlsen hadde få problemer med å vinne sitt første parti i VM i hurtigsjakk.",
-        "Jeg har vært sliten og småsyk ganske lenge, og i dag var den beste dagsformen på lenge, sier Carlsen til NRK."
+        "Minst to er drept og flere såret etter russiske angrep mot Ukraina i natt – kort tid etter at julevåpenhvilen gikk ut fredag kveld.",
+        "Foto: MYKOLA TYMCHENKO / AFP / NTB Minst 13 personer er skadd i russisk rakettangrep mot Kyiv natt til 2. juledag, opplyser lokale myndigheter. Én person er omkommet. – Hovedstaden er under ballistisk angrep, opphold dere i tilfluktsrom, skrev Kyivs ordfører Vitalij Klitsjko på meldingstjenesten Telegram.",
+        "En time etter at julevåpenhvilen mellom Russland og Ukraina tok slutt, ble det meldt om eksplosjoner i hovedstaden Kyiv.",
+        "Arbeidere reparerer en av strømledningene til de elektriske bussene i Kyiv som ble skadet i de russiske angrepene natt til 2. juledag."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/sport/drommestart-for-carlsen-_-norsk-16-aring-med-sensasjonell-seier-1.18098398",
+      "url": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
       "source": "nrk.no",
-      "image": "https://gfx.nrk.no/93bsfhFp8BTVNraYvCWRigogut5OcYQvzB4rkwAa8ylA.jpg",
-      "localImage": "assets/news/93f61e65370e86.jpg",
+      "image": "https://bilder.nrk.no/9rkb2r26c_whs7G_cugZPQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8437))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829841038~hmac=0b2598ffe30424a1274702cb8c165947bbb27e21af7b28e92b9056809517109f",
+      "localImage": "assets/news/f0dc19e1f8c5c1.jpg",
+      "score": 14
+    },
+    {
+      "id": "d7131354efb6b1",
+      "category": "Norge",
+      "published": "26.12. 16:29",
+      "publishedISO": "2026-12-26T16:29:48+01:00",
+      "title": "Båt med fire personer om bord kantret i Trøndelag",
+      "summary": "Klokken 16.46 meldte politiet at alle fire hadde kommet seg trygt på land. Den siste personen ble reddet opp av en båt som kom til unnsetning. – Skadeomfanget er ukjent, men alle er oppegående. Innledningsvis ble det meldt om at én av de fire personene om bord i fritidsbåten hadde kommet seg på land. – Kun en person er igjen i vannet og holder seg fast i båten, skrev politiet i Politiloggen klokken 16.33.",
+      "keyPoints": [
+        "Innledningsvis ble det meldt om at én av de fire personene om bord i fritidsbåten hadde kommet seg på land. – Kun en person er igjen i vannet og holder seg fast i båten, skrev politiet i Politiloggen klokken 16.33.",
+        "Klokken 16.46 meldte politiet at alle fire hadde kommet seg trygt på land.",
+        "Den siste personen ble reddet opp av en båt som kom til unnsetning. – Skadeomfanget er ukjent, men alle er oppegående.",
+        "Det er bare seks grader i vannet der båten kantret, opplyser politiet."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/bat-med-fire-personer-om-bord-kantret-i-trondelag-1536978",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/_H1Kgj-Qrnp9VyP_LwQrsQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0897)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8189))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829841009~hmac=46784139c6249f5cb8a76fae0041cab98c5787c1d2c234e73d4cb88aa7e6eea3",
+      "localImage": "assets/news/d7131354efb6b1.jpg",
       "score": 13
+    },
+    {
+      "id": "94b5325c3c083f",
+      "category": "Norge",
+      "published": "26.12. 15:21",
+      "publishedISO": "2026-12-26T15:21:27+01:00",
+      "title": "Fant hestehov på årets mørkeste dag: – Det her er jo helt feil",
+      "summary": "Audun Rikardsen fant flere titalls hestehov i grøftekanten i Skulsfjord i Tromsø kommune. Vintersolverv. – Jeg hadde aldri i verden trodd at jeg på vår mørkeste dag skulle se at det spiret hestehov utafor huset mitt, sier Rikardsen. På julaften stod de fremdeles i blomst. – Det første som slo meg, var at det her er jo helt feil.",
+      "keyPoints": [
+        "Vintersolverv. – Jeg hadde aldri i verden trodd at jeg på vår mørkeste dag skulle se at det spiret hestehov utafor huset mitt, sier Rikardsen.",
+        "Audun Rikardsen fant flere titalls hestehov i grøftekanten i Skulsfjord i Tromsø kommune.",
+        "På julaften stod de fremdeles i blomst. – Det første som slo meg, var at det her er jo helt feil.",
+        "Våteste desemberdøgn på 91 år: – Veien går delvis i oppløsning Hver vår er Rikardsen på utkikk etter årets første hestehov."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/fant-hestehov-pa-arets-morkeste-dag-det-her-er-jo-helt-feil-1536933",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/GMVaEQ9RxKr-AjTpXRtqlw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0915)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.817))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829831356~hmac=27ad1718859b7c5786d67052d91020af24ee0e6ef4b3b7c379c19277c53134d6",
+      "localImage": "assets/news/94b5325c3c083f.webp",
+      "score": 13
+    },
+    {
+      "id": "babad365458a70",
+      "category": "Norge",
+      "published": "26.12. 12:47",
+      "publishedISO": "2026-12-26T12:47:30+01:00",
+      "title": "Brøytebil av veien – politiet advarer",
+      "summary": "Politiet har mottatt flere telefoner om biler som har sklidd av veien. Politiet har mottatt flere telefoner om biler som har sklidd av veien. Foto: Politiet Tidligere 2. juledag kjørte en bil av veien på stedet i krysset Dagalivegen og Sør Skurdalen i Hol.",
+      "keyPoints": [
+        "Foto: Politiet Tidligere 2. juledag kjørte en bil av veien på stedet i krysset Dagalivegen og Sør Skurdalen i Hol.",
+        "Politiet har mottatt flere telefoner om biler som har sklidd av veien.",
+        "Foto: PRIVAT/TIPS En brøytebil har sklidd av veien og ligger på siden ned i grøfta på Valdresvegen i Gol i Buskerud.",
+        "Da politiet kom frem til stedet fant de en leiebil som lå på siden 100 meter fra veien."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/broytebil-av-veien-politiet-advarer-1536973",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/_wteUR6fiEpNs-X1RdAu6A?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.2189)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.5622))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829827656~hmac=0c408b1714e6308928714980b6b5f14ae27783d855aeda9f8dacb1643ad592a4",
+      "localImage": "assets/news/babad365458a70.jpg",
+      "score": 12
+    },
+    {
+      "id": "bc441a41da853c",
+      "category": "Norge",
+      "published": "26.12. 12:39",
+      "publishedISO": "2026-12-26T12:39:10+01:00",
+      "title": "Innrømmer sykdomstrøbbel tross drømmestart: – Jeg har vært sliten",
+      "summary": "Jeg har vært sliten og småsyk ganske lenge, og i dag var den beste dagsformen på lenge, sier Carlsen til NRK. Han hadde likevel få problemer med å vinne sitt første parti. – Den generelle sjakkformen har vært dårlig, så det er fortsatt litt usikkerhet når jeg spiller. Det var akkurat dette jeg trengte i det første partiet.",
+      "keyPoints": [
+        "Jeg har vært sliten og småsyk ganske lenge, og i dag var den beste dagsformen på lenge, sier Carlsen til NRK.",
+        "Han hadde likevel få problemer med å vinne sitt første parti. – Den generelle sjakkformen har vært dårlig, så det er fortsatt litt usikkerhet når jeg spiller.",
+        "Det var akkurat dette jeg trengte i det første partiet.",
+        "Det var jevnt hele veien, og sjakkstjernene sa seg fornøyde med remis. – Jeg følte aldri at jeg hadde problemer."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/sport/innrommer-sykdomstrobbel-tross-drommestart_-_-jeg-har-vaert-sliten-1.18098398",
+      "source": "nrk.no",
+      "image": "https://gfx.nrk.no/2liEs-2rt6LOvzv6auzRvAT_baUGgfyKHKaoAdW0Wgcg.jpg",
+      "localImage": "assets/news/bc441a41da853c.jpg",
+      "score": 12
     },
     {
       "id": "02cf892e23af9b",
@@ -167,9 +188,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/kvinneleg-matbod-greip-inn-og-stoppa-mogleg-partnarvald-1536963",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/Jqp3Fx2hV6BBQz2ZkLcIOA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829820456~hmac=aded849fdcc30c5aa143e4686d4de480bbea422563e047599d97e47f76bfcfb3",
+      "image": "https://bilder.nrk.no/Jqp3Fx2hV6BBQz2ZkLcIOA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829841026~hmac=86d5df29dc42d3249e576ce69691151317aab94e25f1ab58579b613ce5651e8c",
       "localImage": "assets/news/02cf892e23af9b.jpg",
-      "score": 13
+      "score": 12
     },
     {
       "id": "1c48ea36bab3f6",
@@ -188,29 +209,8 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/y0BdyXLMwZ7keatqIDxRUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829820603~hmac=0ab0bbd0498b4b1c0913b87150a8d99955e0b795a4e16c5ea7495145b89247cf",
+      "image": "https://bilder.nrk.no/y0BdyXLMwZ7keatqIDxRUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829827767~hmac=8170fa4729d62a48f5adfa7c1123f58338e42f76052c718147cb03e234068d26",
       "localImage": "assets/news/1c48ea36bab3f6.webp",
-      "score": 13
-    },
-    {
-      "id": "59615f5fe27f29",
-      "category": "Norge",
-      "published": "26.12. 07:43",
-      "publishedISO": "2026-12-26T07:43:08+01:00",
-      "title": "Roman (11) kan bli tidenes yngste: – Eit gudbenåda talent",
-      "summary": "No kan Roman (11) bli tidenes yngste til å bryte draumegrense. 11 år gamle Roman Sjogdzjiev har eit halvår på seg til å bli tidenes yngste stormeister i sjakk. Roman Sjogdzjiev har fram til 28. juni 2027 på å slå Mishra sin rekord. – Han må vere eit gudbenåda talent.",
-      "keyPoints": [
-        "11 år gamle Roman Sjogdzjiev har eit halvår på seg til å bli tidenes yngste stormeister i sjakk.",
-        "No kan Roman (11) bli tidenes yngste til å bryte draumegrense.",
-        "Roman Sjogdzjiev har fram til 28. juni 2027 på å slå Mishra sin rekord. – Han må vere eit gudbenåda talent.",
-        "Foto: Lennart Ootes / FIDE – Det er ingen tvil om at han kjem til å bli tidenes yngste stormeister, seier NRKs sjakkekspert Kristoffer Gressli."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/roman-11-kan-bli-tidenes-yngste-eit-gudbenada-talent-1535968",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/E1iI6Td7zJUvIqXH3nNEQA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.2622)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.4756))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829814906~hmac=06c5cc0401d685db78db288be6090f49b82cb4643d579590af2c230170085185",
-      "localImage": "assets/news/59615f5fe27f29.jpg",
       "score": 12
     }
   ]
