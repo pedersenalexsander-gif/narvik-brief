@@ -1,49 +1,28 @@
 {
-  "updatedAt": "25.12.2026 kl. 21:13",
-  "updatedISO": "2026-12-25T21:13:53.150239+01:00",
+  "updatedAt": "26.12.2026 kl. 01:03",
+  "updatedISO": "2026-12-26T01:03:01.478760+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "25227c76b33e0f",
-      "category": "Nord-Norge",
-      "published": "25.12. 14:01",
-      "publishedISO": "2026-12-25T14:01:56+01:00",
-      "title": "Stusselig romjulsvær over hele landet",
-      "summary": "Men det finnes et lite håp om både minusgrader og snødryss før vi går inn i 2027. Sammen med sønnene Simon (6) og Soma (4) leker hun i snøhaugen på Torvet i Kristiansand. Mild og fuktig luft dominerer over store deler av landet, med mye nedbør på vei. – Det er nesten lettere å si at de er mest uheldige på Vestlandet, og så er det ingen som er heldige ellers, sier Berger.",
-      "keyPoints": [
-        "Mild og fuktig luft dominerer over store deler av landet, med mye nedbør på vei. – Det er nesten lettere å si at de er mest uheldige på Vestlandet, og så er det ingen som er heldige ellers, sier Berger.",
-        "Sammen med sønnene Simon (6) og Soma (4) leker hun i snøhaugen på Torvet i Kristiansand.",
-        "Men det finnes et lite håp om både minusgrader og snødryss før vi går inn i 2027.",
-        "Skal du ha sjanse til å se snø, må du et stykke inn i landet og opp i høyden."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/stusselig-romjulsvar-over-hele-landet-1536935",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/egrupDD2ZmscaSPpOkFpmQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1251)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829751516~hmac=a1a0d1de67e53393f185950c16539a5de243745bc302950d6c92da5c2373227a",
-      "localImage": "assets/news/25227c76b33e0f.jpg",
-      "score": 12
-    },
-    {
-      "id": "1c48ea36bab3f6",
+      "id": "f0dc19e1f8c5c1",
       "category": "Norge",
-      "published": "24.12. 17:37",
-      "publishedISO": "2026-12-24T17:37:41+01:00",
-      "title": "Vil ha forlenga julefred i blodig krig",
-      "summary": "Julehøgtida i Ukraina blei torsdag innleia med ei 48 timar lang våpenkvile. No ber Ukraina og fleire sentrale europeiske allierte ber om at denne julevåpenkvila med Russland vert utvida. Våpenkvila, som tok til onsdag kveld klokka 23.00 lokal tid, ser i stor grad ut til å ha halde etter ein periode med tunge russiske bombardement.",
+      "published": "25.12. 23:27",
+      "publishedISO": "2026-12-25T23:27:04+01:00",
+      "title": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
+      "summary": "Kort tid etter at julevåpenhvile mellom Russland og Ukraina tok slutt fredag kveld, ble det meldt om nye angrep mot Kyiv. Tre timer før julevåpenhvilen gikk ut fredag kveld, gikk julesangere gjennom et nabolag uten strøm i hovedstaden Kyiv i Ukraina. En time etter at julevåpenhvilen mellom Russland og Ukraina tok slutt, ble det meldt om eksplosjoner i hovestaden Kyiv.",
       "keyPoints": [
-        "Julehøgtida i Ukraina blei torsdag innleia med ei 48 timar lang våpenkvile.",
-        "Våpenkvila, som tok til onsdag kveld klokka 23.00 lokal tid, ser i stor grad ut til å ha halde etter ein periode med tunge russiske bombardement.",
-        "No ber Ukraina og fleire sentrale europeiske allierte ber om at denne julevåpenkvila med Russland vert utvida.",
-        "Ukrainas president Volodymyr Zelenskyj seier han har føreslått å gjere tre separate todagars-våpenkviler om til éin samanhengande pause i kampane."
+        "Tre timer før julevåpenhvilen gikk ut fredag kveld, gikk julesangere gjennom et nabolag uten strøm i hovedstaden Kyiv i Ukraina.",
+        "Kort tid etter at julevåpenhvile mellom Russland og Ukraina tok slutt fredag kveld, ble det meldt om nye angrep mot Kyiv.",
+        "En time etter at julevåpenhvilen mellom Russland og Ukraina tok slutt, ble det meldt om eksplosjoner i hovestaden Kyiv.",
+        "Foto: Thomas Peter / Reuters / NTB – Hovedstaden er under ballistisk angrep, opphold dere i tilfluktsrom, skriver Kyivs ordfører Vitalij Klitsjko på meldingstjenesten Telegram."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913",
+      "url": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/y0BdyXLMwZ7keatqIDxRUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829738643~hmac=fe5dedffde1bba36a84663ecbc2d3321a11e8d5b2ff8a236641e57fa0078e3d1",
-      "localImage": "assets/news/1c48ea36bab3f6.webp",
-      "score": 16
+      "image": "https://bilder.nrk.no/cYurxTvT5CeSxYbGMhkKPQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8433))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829777281~hmac=43d44f56444bc0387d84f05d328b69a156588a8125cb5da1c96355fe951da6e7",
+      "localImage": "assets/news/f0dc19e1f8c5c1.jpg",
+      "score": 17
     },
     {
       "id": "10918889ffb11b",
@@ -67,6 +46,27 @@
       "score": 13
     },
     {
+      "id": "649bec547257d3",
+      "category": "USA",
+      "published": "25.12. 20:25",
+      "publishedISO": "2026-12-25T20:25:43+01:00",
+      "title": "Watch: Rare pygmy hippo born days before Christmas",
+      "summary": "Rare pygmy hippo born at Virginia zoo days before Christmas. Video, 00:00:39Rare pygmy hippo born at Virginia zoo days before Christmas Up Next. Video, 00:01:12Kremlin dismisses calls to extend 48-hour Ukraine truce 'Absolutely dumping': Australians revel in rare Christmas snowfall.",
+      "keyPoints": [
+        "Rare pygmy hippo born at Virginia zoo days before Christmas.",
+        "Video, 00:01:12Kremlin dismisses calls to extend 48-hour Ukraine truce 'Absolutely dumping': Australians revel in rare Christmas snowfall.",
+        "Video, 00:00:55'Absolutely dumping': Australians revel in rare Christmas snowfall 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire.",
+        "Video, 00:00:47From premature baby to social media star - Famed hippo Fiona dies Where's Santa?"
+      ],
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/649bec547257d3.jpg",
+      "score": 13
+    },
+    {
       "id": "455e0d7cb78b83",
       "category": "Økonomi",
       "published": "25.12. 12:11",
@@ -85,7 +85,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/5adb23a6-688a-3eb6-af43-ea655812e876?fit=crop&h=675&upscale=true&w=1200&s=7b1013b95abf71cbbf803ab01b05edef2291c8fe",
       "localImage": "assets/news/455e0d7cb78b83.jpg",
-      "score": 16
+      "score": 15
     },
     {
       "id": "7e3f748e9b88e2",
@@ -127,28 +127,28 @@
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
       "localImage": "assets/news/f74877876b75db.jpg",
-      "score": 15
+      "score": 14
     },
     {
-      "id": "c021885ef849b2",
-      "category": "AI",
-      "published": "24.12. 17:40",
-      "publishedISO": "2026-12-24T17:40:54+01:00",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta må umiddelbart slutte å selge sine smarte briller i Nederland, har en domstol slått fast. I en uttalelse la Meta til: \"Brillene våre ble bygget med personverntiltak som går langt utover hva enhver smarttelefon tilbyr og overholder gjeldende regelverk, inkludert GDPR.\" GDPR er personvernloven som styrer hvordan selskaper kan bruke folks data i EU. Metas smarte briller, laget med Ray-Ban og Oakley-merkene, har blitt annonsert av slike som Kris og Kendall Jenner, Chris Pratt og Chris Hemsworth.",
+      "id": "1c48ea36bab3f6",
+      "category": "Norge",
+      "published": "24.12. 17:37",
+      "publishedISO": "2026-12-24T17:37:41+01:00",
+      "title": "Vil ha forlenga julefred i blodig krig",
+      "summary": "Julehøgtida i Ukraina blei torsdag innleia med ei 48 timar lang våpenkvile. No ber Ukraina og fleire sentrale europeiske allierte ber om at denne julevåpenkvila med Russland vert utvida. Våpenkvila, som tok til onsdag kveld klokka 23.00 lokal tid, ser i stor grad ut til å ha halde etter ein periode med tunge russiske bombardement.",
       "keyPoints": [
-        "Meta må umiddelbart slutte å selge sine smarte briller i Nederland, har en domstol slått fast.",
-        "Metas smarte briller, laget med Ray-Ban og Oakley-merkene, har blitt annonsert av slike som Kris og Kendall Jenner, Chris Pratt og Chris Hemsworth.",
-        "I en uttalelse la Meta til: \"Brillene våre ble bygget med personverntiltak som går langt utover hva enhver smarttelefon tilbyr og overholder gjeldende regelverk, inkludert GDPR.\" GDPR er personvernloven som styrer hvordan selskaper kan bruke folks data i EU.",
-        "Snap og Google ga også ut sine egne smarte briller i år, mens det ryktes at Apple jobber med et produkt som skal lanseres i 2027."
+        "Julehøgtida i Ukraina blei torsdag innleia med ei 48 timar lang våpenkvile.",
+        "Våpenkvila, som tok til onsdag kveld klokka 23.00 lokal tid, ser i stor grad ut til å ha halde etter ein periode med tunge russiske bombardement.",
+        "No ber Ukraina og fleire sentrale europeiske allierte ber om at denne julevåpenkvila med Russland vert utvida.",
+        "Ukrainas president Volodymyr Zelenskyj seier han har føreslått å gjere tre separate todagars-våpenkviler om til éin samanhengande pause i kampane."
       ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/c021885ef849b2.jpg",
-      "score": 12
+      "url": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/y0BdyXLMwZ7keatqIDxRUA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829769328~hmac=ece1ebfd6dfcb1320364ff8efc697cc347b5a9e9a4bd528b3effeb1a5293c2a1",
+      "localImage": "assets/news/1c48ea36bab3f6.webp",
+      "score": 15
     },
     {
       "id": "8eef96224fe195",
@@ -167,9 +167,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/da-thailands-eksstatsminister-skulle-knuse-united-1536452",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/7Na127hXk8_fO6afbNS1ug?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0795)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8404))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829738637~hmac=7ae521ee1036c4f365672bb361706f7822c3a394c87d6dd33d84d9828d86371c",
+      "image": "https://bilder.nrk.no/7Na127hXk8_fO6afbNS1ug?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0795)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8404))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829751518~hmac=8882fe80e7520246ba78b71a17667c873004fb9c53cd2dc83dc09e71b5cc7c63",
       "localImage": "assets/news/8eef96224fe195.webp",
-      "score": 15
+      "score": 14
     },
     {
       "id": "daa4019d6d3570",
@@ -188,7 +188,7 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/trump-varslar-svar-om-serbia-eksplosjonen-1536925",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/otlJvnd07AIXNgAM48S-aw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0786)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8431))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829738636~hmac=7cecc5ecf733204d8eda35f5fcf87be8689f1491e4495130ad879696e0975aea",
+      "image": "https://bilder.nrk.no/otlJvnd07AIXNgAM48S-aw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0786)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8431))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829769327~hmac=6d85e16fefc6b47371c32ab31a6bea2a5a1d2d013494915256846a29dbc14209",
       "localImage": "assets/news/daa4019d6d3570.webp",
       "score": 14
     },
@@ -198,7 +198,7 @@
       "published": "25.12. 20:50",
       "publishedISO": "2026-12-25T20:50:32+01:00",
       "title": "Sjekk! Det er 25 år mellom desse bileta",
-      "summary": "DEN GAMLE OG NYE: Daniel Radcliffe (til venstre) som Harry Potter i 2001. Foto: HBO / NTB Skotske Dominic McLaughlin (12) spelar rolla som Harry Potter i den nye TV-serien basert på bøkene. Dermed blir han den første til å tolke rolla sidan Daniel Radcliffe blei verdskjend med filmane frå 2001 til 2011.",
+      "summary": "DEN GAMLE OG NYE: Daniel Radcliffe (til venstre) som Harry Potter i 2001. Til høgre er Dominic McLaughlin som Harry Potter i 2026. Foto: HBO / NTB Skotske Dominic McLaughlin (12) spelar rolla som Harry Potter i den nye TV-serien basert på bøkene.",
       "keyPoints": [
         "Foto: HBO / NTB Skotske Dominic McLaughlin (12) spelar rolla som Harry Potter i den nye TV-serien basert på bøkene.",
         "DEN GAMLE OG NYE: Daniel Radcliffe (til venstre) som Harry Potter i 2001.",
@@ -209,7 +209,7 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/sjekk-det-er-25-ar-mellom-desse-bileta-1536943",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/6cIyF9tblxKp_bsScykagQ?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829764252~hmac=880e834d1a08501de8c275fecb58ef77737247d8b9cf32638ae718f43095fe8f",
+      "image": "https://bilder.nrk.no/6cIyF9tblxKp_bsScykagQ?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829766209~hmac=510b0d15bccdf880e34efe7b655e5103a1404a621efe9ab9966dd5756e0cff4b",
       "localImage": "assets/news/203e9eefd3abec.jpg",
       "score": 13
     }
