@@ -1,28 +1,28 @@
 {
-  "updatedAt": "27.12.2026 kl. 15:27",
-  "updatedISO": "2026-12-27T15:27:02.628740+01:00",
+  "updatedAt": "27.12.2026 kl. 20:02",
+  "updatedISO": "2026-12-27T20:02:32.746538+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "db2f4638d4628c",
+      "id": "7c083f84ea3727",
       "category": "Nord-Norge",
-      "published": "27.12. 11:48",
-      "publishedISO": "2026-12-27T11:48:10+01:00",
-      "title": "Betydelig snøskredfare: – Skred kan løsne av seg selv",
-      "summary": "Foto: Privat – Skred kan bli store nok til å begrave og ta livet av deg (str 2), lyder det i varselet fra varsom.no. I noen bratte heng vil snøskred kunne utløses av seg selv. Samles det mye snø kan flakskredene løsne som naturlige skred. – Dersom fokksnøen legger seg over områder med svake lag av kantkorn kan flakene være ustabile lenger, står det i varselet.",
+      "published": "27.12. 17:32",
+      "publishedISO": "2026-12-27T17:32:53+01:00",
+      "title": "Uvær deler landet i to",
+      "summary": "Foto: Statens Vegvesen Det neste døgnet er det ventet et ufyselig vær flere steder i Nordland. Også omkjøringsmuligheten, fylkesvei 17, er stengt på grunn av innstilt ferge mellom Jektvik og Kilboghamn. Fra søndag ettermiddag er det ventet sørvestlig liten og periodevis stiv kuling i sør, etter hvert også i nord.",
       "keyPoints": [
-        "Samles det mye snø kan flakskredene løsne som naturlige skred. – Dersom fokksnøen legger seg over områder med svake lag av kantkorn kan flakene være ustabile lenger, står det i varselet.",
-        "Foto: Privat – Skred kan bli store nok til å begrave og ta livet av deg (str 2), lyder det i varselet fra varsom.no.",
-        "I noen bratte heng vil snøskred kunne utløses av seg selv.",
-        "Varslingstjenesten Varsom understreker at rådene på nettsidene må tolkes selv."
+        "Også omkjøringsmuligheten, fylkesvei 17, er stengt på grunn av innstilt ferge mellom Jektvik og Kilboghamn.",
+        "Fra søndag ettermiddag er det ventet sørvestlig liten og periodevis stiv kuling i sør, etter hvert også i nord.",
+        "Foto: Statens Vegvesen Det neste døgnet er det ventet et ufyselig vær flere steder i Nordland.",
+        "Søndag ettermiddag er E6 over Saltfjellet stengt, melder Statens vegvesen."
       ],
       "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/betydelig-snoskredfare-skred-kan-losne-av-seg-selv-1537007",
+      "url": "https://www.nrk.no/artikkel/uvar-deler-landet-i-to-1537030",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/5n7jz262lWuAbnw1YPE3mw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829910486~hmac=a4dd39063151f1907296d55238c25766ad911338a9f5afe1f607969da7ef0dee",
-      "localImage": "assets/news/db2f4638d4628c.jpg",
-      "score": 13
+      "image": "https://bilder.nrk.no/uBOVv3ezSRc9zyH5ePH2gQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829932894~hmac=e30d8040e13f42da2d665b21e70584f423360fc470af46e57a57f859fcbe58a3",
+      "localImage": "assets/news/7c083f84ea3727.jpg",
+      "score": 17
     },
     {
       "id": "c12b016761e7f5",
@@ -43,7 +43,7 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/JbkYo_2L0xVxFTOjM6W8JQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.078)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8435))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829912206~hmac=9e4b37a17cc1bba690cfc16b5664310438d720bc71b060b169cb866c8b8b191e",
       "localImage": "assets/news/c12b016761e7f5.jpg",
-      "score": 17
+      "score": 16
     },
     {
       "id": "5d8caa0ac595d9",
@@ -64,28 +64,28 @@
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
       "localImage": "assets/news/5d8caa0ac595d9.jpg",
-      "score": 13
+      "score": 12
     },
     {
-      "id": "3c01980fccc457",
+      "id": "6b33835ffdeb1a",
       "category": "Økonomi",
-      "published": "26.12. 21:28",
-      "publishedISO": "2026-12-26T21:28:00+01:00",
-      "title": "Kina varsler mottiltak mot USAs brikkelov",
-      "summary": "Den skulle redusere usikkerheten om toll og leveranser av sjeldne jordarter fra Kina til USA. Kina står for rundt 90 prosent av verdens kapasitet til å raffinere sjeldne jordarter, ifølge BBC. Selskapets mest avanserte maskiner er allerede forbudt eksportert til Kina.",
+      "published": "27.12. 18:02",
+      "publishedISO": "2026-12-27T18:02:53+01:00",
+      "title": "Åpner for Airbnb-forbud: – Svært skeptisk",
+      "summary": "Kommune­politiker Lars Andreas Dahl (H) mener folk bør få bestemme selv hvordan de bruker egen eiendom. Det legger opp til at kommuner med høyt press skal kunne forby korttids­utleie. – Jeg er svært skeptisk til dette, sier Høyre-politiker Lars Andreas Dahl. Han sitter i kommunestyret i turist­kommunen Vågan i Lofoten og leier selv ut en sekundærbolig på Airbnb i nabokommunen Flakstad. – Eiendomsretten bør stå sterkt, og folk bør i utgangspunktet selv kunne bestemme hvordan de disponerer sin egen eiendom.",
       "keyPoints": [
-        "Kina står for rundt 90 prosent av verdens kapasitet til å raffinere sjeldne jordarter, ifølge BBC.",
-        "Den skulle redusere usikkerheten om toll og leveranser av sjeldne jordarter fra Kina til USA.",
-        "Selskapets mest avanserte maskiner er allerede forbudt eksportert til Kina.",
-        "Torsdag sa USAs president at han vil undertegne lovpakken."
+        "Det legger opp til at kommuner med høyt press skal kunne forby korttids­utleie. – Jeg er svært skeptisk til dette, sier Høyre-politiker Lars Andreas Dahl.",
+        "Han sitter i kommunestyret i turist­kommunen Vågan i Lofoten og leier selv ut en sekundærbolig på Airbnb i nabokommunen Flakstad. – Eiendomsretten bør stå sterkt, og folk bør i utgangspunktet selv kunne bestemme hvordan de disponerer sin egen eiendom.",
+        "Kommune­politiker Lars Andreas Dahl (H) mener folk bør få bestemme selv hvordan de bruker egen eiendom.",
+        "Han mener det ikke er noen automatikk i at boliger blir tilgjengelige for salg eller det vanlige leiemarkedet dersom korttids­utleie begrenses: – Mange vil nok heller velge å la boligen stå mørk og tom i periodene de ikke bruker den selv, sier han."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov",
+      "url": "https://e24.no/naeringsliv/i/dJmPkB/aapner-for-airbnb-forbud-svaert-skeptisk",
       "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/0e0178b3-a90f-3419-95a2-97ae9b1658e4?fit=crop&h=675&upscale=true&w=1200&s=08a2cbd751a4a10104ab1e605017d640bb2c7981",
-      "localImage": "assets/news/3c01980fccc457.jpg",
-      "score": 18
+      "image": "https://akamai.vgc.no/v2/images/31a8f1fe-7758-3c34-8aba-e9f4e87b357e?fit=crop&h=675&upscale=true&w=1200&s=d07a757e031fdebad9d49c87621f366b1465c127",
+      "localImage": "assets/news/6b33835ffdeb1a.jpg",
+      "score": 17
     },
     {
       "id": "c86cd2c605357b",
@@ -109,6 +109,27 @@
       "score": 17
     },
     {
+      "id": "3c01980fccc457",
+      "category": "Økonomi",
+      "published": "26.12. 21:28",
+      "publishedISO": "2026-12-26T21:28:00+01:00",
+      "title": "Kina varsler mottiltak mot USAs brikkelov",
+      "summary": "Den skulle redusere usikkerheten om toll og leveranser av sjeldne jordarter fra Kina til USA. Kina står for rundt 90 prosent av verdens kapasitet til å raffinere sjeldne jordarter, ifølge BBC. Selskapets mest avanserte maskiner er allerede forbudt eksportert til Kina.",
+      "keyPoints": [
+        "Kina står for rundt 90 prosent av verdens kapasitet til å raffinere sjeldne jordarter, ifølge BBC.",
+        "Den skulle redusere usikkerheten om toll og leveranser av sjeldne jordarter fra Kina til USA.",
+        "Selskapets mest avanserte maskiner er allerede forbudt eksportert til Kina.",
+        "Torsdag sa USAs president at han vil undertegne lovpakken."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/0e0178b3-a90f-3419-95a2-97ae9b1658e4?fit=crop&h=675&upscale=true&w=1200&s=08a2cbd751a4a10104ab1e605017d640bb2c7981",
+      "localImage": "assets/news/3c01980fccc457.jpg",
+      "score": 17
+    },
+    {
       "id": "16611d4ac6eb66",
       "category": "Norge",
       "published": "27.12. 00:31",
@@ -125,92 +146,71 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/Dmd2xymBS3uKXGa1JKx1_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0788)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8421))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829892078~hmac=715fb75c152d0e05dbd620b7b54cc389bed59b2f6d236b2fffe3c68c2657534f",
+      "image": "https://bilder.nrk.no/Dmd2xymBS3uKXGa1JKx1_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0788)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8421))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829927081~hmac=30e7bfef23990b2dbd20008d321b90374cef732110ec1bd307401f46a26a5bc8",
       "localImage": "assets/news/16611d4ac6eb66.jpg",
-      "score": 15
+      "score": 14
     },
     {
-      "id": "7751c5840cd4b8",
-      "category": "Økonomi",
-      "published": "27.12. 15:00",
-      "publishedISO": "2026-12-27T15:00:47+01:00",
-      "title": "LNER: Do not travel warning as 'extremely busy' services expected",
-      "summary": "LNER-tjenester forventes å være \"eksepsjonelt travle\" på søndag. Jernbanepassasjerer har blitt bedt om ikke å reise i Nord-England på søndag med \"alvorlige forstyrrelser\" forventet. National Rail og London North Eastern Railway (LNER) har utstedt råd som advarer om \"ekstremt travle\" tjenester i regionen og ruter til Skottland. Noen tjenester møtte allerede forsinkelser ved lunsjtid søndag, med LNERs nettsted med 26 tjenester med enten mindre forsinkelser eller endringer og 15 nordlige tjenester mellom Manchester Piccadilly og Crewe.",
-      "keyPoints": [
-        "LNER-tjenester forventes å være \"eksepsjonelt travle\" på søndag. Jernbanepassasjerer har blitt bedt om ikke å reise i Nord-England på søndag med \"alvorlige forstyrrelser\" forventet.",
-        "National Rail og London North Eastern Railway (LNER) har utstedt råd som advarer om \"ekstremt travle\" tjenester i regionen og ruter til Skottland.",
-        "Noen tjenester møtte allerede forsinkelser ved lunsjtid søndag, med LNERs nettsted med 26 tjenester med enten mindre forsinkelser eller endringer og 15 nordlige tjenester mellom Manchester Piccadilly og Crewe.",
-        "CrossCountry og Northern tjenester forventes å møte problemer også på grunn av tilgjengeligheten av togmannskaper, med billetter som kan brukes til forskjellige tider."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-      "localImage": "assets/news/7751c5840cd4b8.jpg",
-      "score": 13
-    },
-    {
-      "id": "b580f4b0bfab6e",
+      "id": "982ce7c17b21ca",
       "category": "Norge",
-      "published": "27.12. 14:19",
-      "publishedISO": "2026-12-27T14:19:27+01:00",
-      "title": "Carlsen ristet på hodet: – Det er litt overraskende",
-      "summary": "Magnus Carlsen henger på teten, men han er ikke helt fornøyd med seg selv. Jeg rotet det til i starten, og når han tar løperen min så står jeg dårlig med én gang, sier Carlsen til NRK. – Jeg prøvde å vinne, men det var ingen sjanse, sier han videre. Det har vært grei skuring for serberen, og det er litt overraskende, mente Bae.",
+      "published": "27.12. 19:38",
+      "publishedISO": "2026-12-27T19:38:34+01:00",
+      "title": "Ny studie: Kvar femte bilførar i alvorlege ulykker er ruspåverka",
+      "summary": "Bilførarar som hamnar i alvorlege ulykker har ofte mykje alkohol eller sløvande medisinar i blodet. Foto: Javier Ernesto Auris Chavez / NRK Hovudfunn: Ein stor norsk studie viser at éin av fem bilførarar i alvorlege trafikkulykker har mykje alkohol, sløvande medisinar eller narkotika i blodet ved innlegging. Trafikkulykker utgjer om lag halvparten av alle alvorlege ulykker i Noreg.",
       "keyPoints": [
-        "Jeg rotet det til i starten, og når han tar løperen min så står jeg dårlig med én gang, sier Carlsen til NRK. – Jeg prøvde å vinne, men det var ingen sjanse, sier han videre.",
-        "Det har vært grei skuring for serberen, og det er litt overraskende, mente Bae.",
-        "Magnus Carlsen henger på teten, men han er ikke helt fornøyd med seg selv.",
-        "Etter å ha spilt uavgjort, var Sarana fornøyd med egen innsats. – Jeg var nok litt heldig i åpningen, og han blandet nok litt."
+        "Foto: Javier Ernesto Auris Chavez / NRK Hovudfunn: Ein stor norsk studie viser at éin av fem bilførarar i alvorlege trafikkulykker har mykje alkohol, sløvande medisinar eller narkotika i blodet ved innlegging.",
+        "Bilførarar som hamnar i alvorlege ulykker har ofte mykje alkohol eller sløvande medisinar i blodet.",
+        "Trafikkulykker utgjer om lag halvparten av alle alvorlege ulykker i Noreg.",
+        "Foto: Javier Ernesto Auris Chavez / NRK Alkohol er det vanlegaste rusmiddelet og blei påvist hos kvar tiande skadde førar."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/sport/carlsen-ristet-pa-hodet_-_-det-er-litt-overraskende-1.18098521",
+      "url": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479",
       "source": "nrk.no",
-      "image": "https://gfx.nrk.no/cj3nhKCe_ayKDv2p095zYQmn9WMIS2vFt7faXdLtb56A.jpg",
-      "localImage": "assets/news/b580f4b0bfab6e.jpg",
+      "image": "https://bilder.nrk.no/xVnOrdHsZU5kvSFcK8DP2Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829933488~hmac=0537e4056185620d61bc99e8b1f18af96ba90a13220b495eb801bf3927c12a7e",
+      "localImage": "assets/news/982ce7c17b21ca.jpg",
       "score": 13
     },
     {
-      "id": "858e306579acd3",
-      "category": "Økonomi",
-      "published": "27.12. 13:44",
-      "publishedISO": "2026-12-27T13:44:53+01:00",
-      "title": "DNB-datter rammet av datainnbrudd",
-      "summary": "Storbankens datterselskap DNB Finans har avdekket et datainnbrudd, der enkelte kunders personopplysninger kan ha kommet på avveie. Uvedkommende kan ha fått tilgang til informasjon om i underkant av 10.000 kunder, skriver DNB Finans i en pressemelding. E24 har spurt DNB Finans om hvilken ekstern tjeneste som er rammet, om opplysningene er kopiert og når datainnbruddet startet.",
-      "keyPoints": [
-        "Storbankens datterselskap DNB Finans har avdekket et datainnbrudd, der enkelte kunders personopplysninger kan ha kommet på avveie.",
-        "E24 har spurt DNB Finans om hvilken ekstern tjeneste som er rammet, om opplysningene er kopiert og når datainnbruddet startet.",
-        "Uvedkommende kan ha fått tilgang til informasjon om i underkant av 10.000 kunder, skriver DNB Finans i en pressemelding.",
-        "Alle berørte vil få informasjon på e-post søndag, opplyser banken til E24. – Vi tar hendelsen svært alvorlig og beklager at kundeopplysninger kan ha kommet på avveie."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/795cf458-9c44-3518-827e-24728836435e?fit=crop&h=675&upscale=true&w=1200&s=006a9fd0657d86d41d3aeb615984d5994c6dc8eb",
-      "localImage": "assets/news/858e306579acd3.jpg",
-      "score": 13
-    },
-    {
-      "id": "0a1e7e5fb0555a",
+      "id": "31354a6d95f127",
       "category": "Norge",
-      "published": "27.12. 11:44",
-      "publishedISO": "2026-12-27T11:44:26+01:00",
-      "title": "«Forræder»-profilen sier nei til «alt»: – Vil gjerne provosere",
-      "summary": "Johan-Sebastian Christiansen (28) markerte seg sterkt i «Forræder». SIER NEI: Johan-Sebastian Christiansen markerte seg i «Forræder». Direkte på NRK1. – Jeg er jo ikke en stor profil, men etter det opplegget jeg kjørte i «Forræder», så er jeg ikke overrasket over at det kanskje er flere som liker å ha med en som «kjører på litt». – Så det har kommet forskjellige henvendelser, men jeg har takket nei til alt.",
+      "published": "27.12. 19:23",
+      "publishedISO": "2026-12-27T19:23:22+01:00",
+      "title": "United-opptur etter rask dobbel – endelig over streken",
+      "summary": "ENDELIG: Kan Manchester United juble over seier og kjenne trygg grunn under føttene. Foto: Phil Noble / Reuters / NTB Det meste har gått mot Manchester United denne sesongen, men mot Nottingham Forest tredje juledag skulle det endelig bli stang inn. Med tre poeng mot Forest er det kun en Crystal Palace-seier mot Arsenal søndag kveld som kan sende United under streken igjen.",
       "keyPoints": [
-        "Direkte på NRK1. – Jeg er jo ikke en stor profil, men etter det opplegget jeg kjørte i «Forræder», så er jeg ikke overrasket over at det kanskje er flere som liker å ha med en som «kjører på litt». – Så det har kommet forskjellige henvendelser, men jeg har takket nei til alt.",
-        "SIER NEI: Johan-Sebastian Christiansen markerte seg i «Forræder».",
-        "Foto: Ole Kristian Strøm / NRK Christiansen var med i sesong 6 (høsten 2026) av «Forræder».",
-        "Foto: Espen Solli/ TV 2 Foto: TV 2 Til våren blir Christiansen å se i «Forræder – hevnen er søt» med blant andre NRKs sjakkprofiler Torstein Bae og Heidi Røneid."
+        "Foto: Phil Noble / Reuters / NTB Det meste har gått mot Manchester United denne sesongen, men mot Nottingham Forest tredje juledag skulle det endelig bli stang inn.",
+        "ENDELIG: Kan Manchester United juble over seier og kjenne trygg grunn under føttene.",
+        "Med tre poeng mot Forest er det kun en Crystal Palace-seier mot Arsenal søndag kveld som kan sende United under streken igjen.",
+        "To mål, tre poeng og en 17.-plass lå igjen under juletreet for Manchester United."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/forrader-profilen-sier-nei-til-alt-vil-gjerne-provosere-1536965",
+      "url": "https://www.nrk.no/artikkel/united-opptur-etter-rask-dobbel-endelig-over-streken-1537028",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/JKUuT_72O88BpavEw6Fj3Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829910476~hmac=2b65577343ac538a7fd474cfa61e648d1a5c6bd69dcc26aeec2bc4a24d5f2b7b",
-      "localImage": "assets/news/0a1e7e5fb0555a.webp",
+      "image": "https://bilder.nrk.no/QCXQsXoLw0zaifF1EmDwJQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0801)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8398))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829932679~hmac=9dac71506b9e2378b5a9e43d27c7a806e238bc7409016dbc7016bb0018f4249f",
+      "localImage": "assets/news/31354a6d95f127.jpg",
+      "score": 13
+    },
+    {
+      "id": "5d75a9c53ea4ee",
+      "category": "Norge",
+      "published": "27.12. 16:21",
+      "publishedISO": "2026-12-27T16:21:32+01:00",
+      "title": "Røykutvikling på ferje på Ibestad",
+      "summary": "Foto: Kart Sørrollnes Det er røykutvikling på ei ferje som no er tatt til Sørrollnes i Ibestad. Ibestad kommune er varsla og førebur seg no på ei mogleg evakuering av bebygging. Klokka 16:55 opplyser politiet at røykdykkarar frå brannvesenet tar seg inn i rommet med røykutvikling.",
+      "keyPoints": [
+        "Foto: Kart Sørrollnes Det er røykutvikling på ei ferje som no er tatt til Sørrollnes i Ibestad.",
+        "Klokka 16:55 opplyser politiet at røykdykkarar frå brannvesenet tar seg inn i rommet med røykutvikling.",
+        "Ibestad kommune er varsla og førebur seg no på ei mogleg evakuering av bebygging.",
+        "Like etter 16:30 opplyser politiet at ferja er evakuert for passasjerar."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/roykutvikling-pa-ferje-pa-ibestad-1537026",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/zOoq5bJLFYlv5I_scYKbIg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1492)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.7029))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829927077~hmac=e0c7e8f96eac47fd5507a9c09487b7af163d40192903180ad9a0f754cf280e3f",
+      "localImage": "assets/news/5d75a9c53ea4ee.jpg",
       "score": 13
     }
   ]
