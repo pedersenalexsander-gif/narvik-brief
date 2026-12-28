@@ -1,6 +1,6 @@
 {
-  "updatedAt": "27.12.2026 kl. 23:54",
-  "updatedISO": "2026-12-27T23:54:45.922010+01:00",
+  "updatedAt": "28.12.2026 kl. 03:43",
+  "updatedISO": "2026-12-28T03:43:08.801262+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -20,51 +20,30 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/uvar-delte-landet-i-to-1537030",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/uBOVv3ezSRc9zyH5ePH2gQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829940737~hmac=3574773d2ac0538a8ff0b5f4a5d0449a807fed25778f0828e7a77d662e56c6f4",
+      "image": "https://bilder.nrk.no/uBOVv3ezSRc9zyH5ePH2gQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829948311~hmac=e49b88d56a61e2f50a736c235b9c47e65817dfbe3e6bf1a1ede894722dd7aad4",
       "localImage": "assets/news/692696ef3799ff.jpg",
-      "score": 16
+      "score": 15
     },
     {
-      "id": "88476127bd6420",
+      "id": "0f4a76819f6fea",
       "category": "Norge",
-      "published": "27.12. 21:04",
-      "publishedISO": "2026-12-27T21:04:48+01:00",
-      "title": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
-      "summary": "Foto: Alexander Jansen / Drammen Live24 AS I dag har Norge rundt 200 brannvesen og like mange sjefer, i Finland har de kun 21 regionale brannvesen. Ny rapport om brannvesenet: Ikkje godt nok førebudd på kriser I noen få dager til leder Jan Helge Kaiser Vestfold interkommunale brannvesen IKS, som består av kommunene Holmestrand, Horten, Tønsberg og Færder. Det vil gjøre brannvesenet mer fleksibelt i større ulykker eller kriser, mener brannsjef Jan Helge Kaiser. – Det vi gjør nå, den går rett inn i løsningen som DSB anbefaler at justisdepartementet må styre inn mot.",
+      "published": "28.12. 01:12",
+      "publishedISO": "2026-12-28T01:12:29+01:00",
+      "title": "Trump snur og vil ikke signere brikkelov mot Kina",
+      "summary": "USAs president Donald Trump vil likevel ikke signere eksportloven for avanserte databrikker til Kina, men lar vedtaket gå gjennom. Foto: JOE RAEDLE / AFP / NTB USAs president Donald Trump vil likevel ikke signere et lovforslag som strammer inn eksporten av avanserte databrikker til Kina. Men han stanser det heller ikke, som begge kamrene i Kongressen vedtok 21. desember. – Jeg kommer ikke til å signere Export Controls Modernization Act of 2026 fordi den ikke er nødvendig og gjør alvorlig skade på forholdet vårt til Kina, skriver Trump på Truth Social søndag kveld.",
       "keyPoints": [
-        "Det vil gjøre brannvesenet mer fleksibelt i større ulykker eller kriser, mener brannsjef Jan Helge Kaiser. – Det vi gjør nå, den går rett inn i løsningen som DSB anbefaler at justisdepartementet må styre inn mot.",
-        "Ny rapport om brannvesenet: Ikkje godt nok førebudd på kriser I noen få dager til leder Jan Helge Kaiser Vestfold interkommunale brannvesen IKS, som består av kommunene Holmestrand, Horten, Tønsberg og Færder.",
-        "Foto: Alexander Jansen / Drammen Live24 AS I dag har Norge rundt 200 brannvesen og like mange sjefer, i Finland har de kun 21 regionale brannvesen.",
-        "Fullmaktsregel for fred, krise og krig: Gi staten tydelig lovhjemmel til å styre oppgavene og ressursene til brannvesenet under store kriser."
+        "Men han stanser det heller ikke, som begge kamrene i Kongressen vedtok 21. desember. – Jeg kommer ikke til å signere Export Controls Modernization Act of 2026 fordi den ikke er nødvendig og gjør alvorlig skade på forholdet vårt til Kina, skriver Trump på Truth Social søndag kveld.",
+        "USAs president Donald Trump vil likevel ikke signere eksportloven for avanserte databrikker til Kina, men lar vedtaket gå gjennom.",
+        "Foto: JOE RAEDLE / AFP / NTB USAs president Donald Trump vil likevel ikke signere et lovforslag som strammer inn eksporten av avanserte databrikker til Kina.",
+        "USAs president Donald Trump tror lovforslaget mot strengere ekportrestriksjoner mot avanserte databrikker til Kina vil være uheldig for USA."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816",
+      "url": "https://www.nrk.no/artikkel/trump-snur-og-vil-ikke-signere-brikkelov-mot-kina-1537035",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/YcsSt09NXgNC-OGJLJORoQ?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829937898~hmac=e83b991e2bdd39c5f3b6a4e822221dd379d5554b7d0e9e59d5180fba038dcc11",
-      "localImage": "assets/news/88476127bd6420.jpg",
-      "score": 17
-    },
-    {
-      "id": "26fd6cc6abb1ab",
-      "category": "USA",
-      "published": "27.12. 22:44",
-      "publishedISO": "2026-12-27T22:44:15+01:00",
-      "title": "Trump says he plans to ban US cash transfers to Somalia",
-      "summary": "USAs president Donald Trump har sagt at hans administrasjon snart vil forby pengeoverføringer fra USA til Somalia. Oversjøiske pengeoverføringer, inkludert fra USA, utgjør rundt 2 milliarder dollar (1,56 milliarder pund) i året eller omtrent 25 % av Somalias bruttonasjonalprodukt, ifølge en rapport fra det amerikanske utenriksdepartementet fra 2025. Den samme rapporten fra utenriksdepartementet bemerket at selv om det har vært bekymringer de siste årene over terrorfinansiering og hvitvasking av penger knyttet til pengeoverføringer i Somalia, har regjeringen innført nye overholdelsestiltak og endret sin anti-hvitvasking av penger og motfinansiering av terrorisme.",
-      "keyPoints": [
-        "USAs president Donald Trump har sagt at hans administrasjon snart vil forby pengeoverføringer fra USA til Somalia.",
-        "Oversjøiske pengeoverføringer, inkludert fra USA, utgjør rundt 2 milliarder dollar (1,56 milliarder pund) i året eller omtrent 25 % av Somalias bruttonasjonalprodukt, ifølge en rapport fra det amerikanske utenriksdepartementet fra 2025.",
-        "Den samme rapporten fra utenriksdepartementet bemerket at selv om det har vært bekymringer de siste årene over terrorfinansiering og hvitvasking av penger knyttet til pengeoverføringer i Somalia, har regjeringen innført nye overholdelsestiltak og endret sin anti-hvitvasking av penger og motfinansiering av terrorisme.",
-        "Trump sa på sosiale medier søndag at han snart vil signere en ordre som forhindrer pengeoverføringer, og hevder at pengene \"rutinemessig havner i hendene på kriminelle, terrorister og radikale jihadister\"."
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4af9/live/8e4235a0-0236-11f2-ba97-611a076c63cf.jpg",
-      "localImage": "assets/news/26fd6cc6abb1ab.jpg",
-      "score": 17
+      "image": "https://bilder.nrk.no/FqrRuzYZkgpLNz8yQAMNPA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0692)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8616))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829956229~hmac=e0596300d7bd1b9f20fcd51abfbb20488b6e9a5dbeef419734072674b1471a5a",
+      "localImage": "assets/news/0f4a76819f6fea.webp",
+      "score": 21
     },
     {
       "id": "6b33835ffdeb1a",
@@ -106,7 +85,28 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/cbf5a4d2-d6fc-3350-8a4d-e80164e9630d?fit=crop&h=675&upscale=true&w=1200&s=255212773a0b217dcab66693c9f5fdbd081639e6",
       "localImage": "assets/news/c86cd2c605357b.jpg",
-      "score": 16
+      "score": 15
+    },
+    {
+      "id": "c12b016761e7f5",
+      "category": "Norge",
+      "published": "27.12. 13:07",
+      "publishedISO": "2026-12-27T13:07:18+01:00",
+      "title": "Israel har angrepet Libanon to ganger det siste døgnet",
+      "summary": "Uttalelsen kommer etter at Israel har angrepet Libanon to ganger det siste døgnet. Israel og Hizbollah inngikk i sommer en våpenhvile etter at Hizbollah trakk Libanon inn i konflikten i Midtøsten. Angrepene mot Libanon er de første etter regjeringsskiftet i Israel, da Benjamin Netanyahu måtte gi fra seg makten til Gadi Eisenkot.",
+      "keyPoints": [
+        "Uttalelsen kommer etter at Israel har angrepet Libanon to ganger det siste døgnet.",
+        "Israel og Hizbollah inngikk i sommer en våpenhvile etter at Hizbollah trakk Libanon inn i konflikten i Midtøsten.",
+        "Angrepene mot Libanon er de første etter regjeringsskiftet i Israel, da Benjamin Netanyahu måtte gi fra seg makten til Gadi Eisenkot.",
+        "Tiden for å vente på at fienden angriper først er over, skriver Israels forsvarsminister Avigdor Lieberman på X søndag. – Vi vil operere på alle fronter for å forhindre at fiendene våre bygger opp sin styrke og kommer tilbake for å true Israel, sier han."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/israel-har-angrepet-libanon-to-ganger-det-siste-dognet-1537008",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/JbkYo_2L0xVxFTOjM6W8JQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.078)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8435))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829948281~hmac=9b52bd4a99bf11aa406412f88f70f25ab08d1cd756d201c4dab50ef85d74441a",
+      "localImage": "assets/news/c12b016761e7f5.jpg",
+      "score": 15
     },
     {
       "id": "3c01980fccc457",
@@ -127,27 +127,6 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/0e0178b3-a90f-3419-95a2-97ae9b1658e4?fit=crop&h=675&upscale=true&w=1200&s=08a2cbd751a4a10104ab1e605017d640bb2c7981",
       "localImage": "assets/news/3c01980fccc457.jpg",
-      "score": 16
-    },
-    {
-      "id": "c12b016761e7f5",
-      "category": "Norge",
-      "published": "27.12. 13:07",
-      "publishedISO": "2026-12-27T13:07:18+01:00",
-      "title": "Israel har angrepet Libanon to ganger det siste døgnet",
-      "summary": "Uttalelsen kommer etter at Israel har angrepet Libanon to ganger det siste døgnet. Israel og Hizbollah inngikk i sommer en våpenhvile etter at Hizbollah trakk Libanon inn i konflikten i Midtøsten. Angrepene mot Libanon er de første etter regjeringsskiftet i Israel, da Benjamin Netanyahu måtte gi fra seg makten til Gadi Eisenkot.",
-      "keyPoints": [
-        "Uttalelsen kommer etter at Israel har angrepet Libanon to ganger det siste døgnet.",
-        "Israel og Hizbollah inngikk i sommer en våpenhvile etter at Hizbollah trakk Libanon inn i konflikten i Midtøsten.",
-        "Angrepene mot Libanon er de første etter regjeringsskiftet i Israel, da Benjamin Netanyahu måtte gi fra seg makten til Gadi Eisenkot.",
-        "Tiden for å vente på at fienden angriper først er over, skriver Israels forsvarsminister Avigdor Lieberman på X søndag. – Vi vil operere på alle fronter for å forhindre at fiendene våre bygger opp sin styrke og kommer tilbake for å true Israel, sier han."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/israel-har-angrepet-libanon-to-ganger-det-siste-dognet-1537008",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/JbkYo_2L0xVxFTOjM6W8JQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.078)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8435))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829927083~hmac=67f9c48031f89648596a05743faf800a56a4e0b4d105f7757ecad70d19f2c795",
-      "localImage": "assets/news/c12b016761e7f5.jpg",
       "score": 15
     },
     {
@@ -156,20 +135,20 @@
       "published": "27.12. 22:04",
       "publishedISO": "2026-12-27T22:04:24+01:00",
       "title": "Støtten til vindkraft går ned",
-      "summary": "Støtten til vindkraftproduksjon på land har gått ned fra 65 prosent i 2018 til 34 prosent i 2026. Støtten til vindkraftproduksjon til havs har gått ned fra 72 prosent i 2018 til 41 prosent i 2026. Energiminister Terje Aasland (Ap) sier han er veldig opptatt av at vindkraftutbygging må gjøres sammen med kommunene, og ikke mot kommunenes vilje. – Vi må få opp et grunnlag for bedre utbygging av vindkraft i tiden framover, og få kommunene med på det, sier han.",
+      "summary": "Støtten til vindkraftproduksjon på land har gått ned fra 65 prosent i 2018 til 34 prosent i 2026. Støtten til vindkraft til havs har generelt vært høyere enn støtten til vindkraft på land, men har gått ned over tid. Støtten gikk ned fra 72 prosent i 2018 til 41 prosent i 2026.",
       "keyPoints": [
+        "Støtten til vindkraft til havs har generelt vært høyere enn støtten til vindkraft på land, men har gått ned over tid.",
         "Støtten til vindkraftproduksjon på land har gått ned fra 65 prosent i 2018 til 34 prosent i 2026.",
-        "Energiminister Terje Aasland (Ap) sier han er veldig opptatt av at vindkraftutbygging må gjøres sammen med kommunene, og ikke mot kommunenes vilje. – Vi må få opp et grunnlag for bedre utbygging av vindkraft i tiden framover, og få kommunene med på det, sier han.",
-        "Foto: Kjetil Samuelsen / NRK 14 år senere er det fortsatt mange som er skeptiske. – Naturen her på Lista er så unik at det nesten ikke er noen argumenter som kan få meg til å tenke at det er lurt å bygge vindturbiner, sier Berit Willumsen.",
-        "Aasen påpeker at det er store forskjeller i holdninger til fornybar energiproduksjon når man sammenlikner velgergrupper. – Støtten er betydelig lavere i velgergruppene til Frp, Senterpartiet og Rødt, sier hun."
+        "CiCEROs klimaundersøkelse 2026 viser at befolkningens støtte til vindkraftutbygging har gått ned. – Den viser en nedgang i støtte til vindkraftutbygging både på land og til havs fra 2018 og til i dag, sier forsker ved CICERO Marianne Aasen.",
+        "Energiminister Terje Aasland (Ap) sier han er veldig opptatt av at vindkraftutbygging må gjøres sammen med kommunene, og ikke mot kommunenes vilje. – Vi må få opp et grunnlag for bedre utbygging av vindkraft i tiden framover, og få kommunene med på det, sier han."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/aMGO4mmkLQBMAYdO-kRvaw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.4623)%2C(func%3DoriginalHeight*0.2733)%2C(func%3DoriginalWidth*0.4219)%2C(func%3DoriginalHeight*0.3166))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829942609~hmac=981684f5a4caa095020fee80ddef67eb32a52c40ac9db233d97a4a183df82617",
+      "image": "https://bilder.nrk.no/aMGO4mmkLQBMAYdO-kRvaw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.4623)%2C(func%3DoriginalHeight*0.2733)%2C(func%3DoriginalWidth*0.4219)%2C(func%3DoriginalHeight*0.3166))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829956234~hmac=359855595e87972c4c328e867735a38148e4cd4dc1160aa8878fe6151338f700",
       "localImage": "assets/news/e13e2a85244c6a.jpg",
-      "score": 13
+      "score": 12
     },
     {
       "id": "0fdb9027b84089",
@@ -188,30 +167,51 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/XqTt4OkxBAjVoB-gKwZ04g?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829939863~hmac=51e8add5c3b0b3fc90d8ac85d71e108f9502c176c37d65f7b2c233e8a250df47",
+      "image": "https://bilder.nrk.no/XqTt4OkxBAjVoB-gKwZ04g?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829956229~hmac=8766a0a9ef0ab89a11b87960d2c95cc442bad56296a3f4f2f60ce70a0a2a5a8c",
       "localImage": "assets/news/0fdb9027b84089.jpg",
-      "score": 13
+      "score": 12
     },
     {
-      "id": "7751c5840cd4b8",
-      "category": "Økonomi",
-      "published": "27.12. 20:16",
-      "publishedISO": "2026-12-27T20:16:26+01:00",
-      "title": "LNER: Do not travel warning as 'extremely busy' services expected",
-      "summary": "LNER-tjenester forventes å være \"eksepsjonelt travle\" på søndag. Jernbanepassasjerer har blitt bedt om ikke å reise i Nord-England på søndag med \"alvorlige forstyrrelser\" forventet. National Rail og London North Eastern Railway (LNER) har utstedt råd som advarer om \"ekstremt travle\" tjenester i regionen og ruter til Skottland. Noen tjenester møtte allerede forsinkelser ved lunsjtid søndag, med LNERs nettsted med 26 tjenester med enten mindre forsinkelser eller endringer og 15 nordlige tjenester mellom Manchester Piccadilly og Crewe.",
+      "id": "982ce7c17b21ca",
+      "category": "Norge",
+      "published": "27.12. 19:38",
+      "publishedISO": "2026-12-27T19:38:34+01:00",
+      "title": "Ny studie: Kvar femte bilførar i alvorlege ulykker er ruspåverka",
+      "summary": "Bilførarar som hamnar i alvorlege ulykker har ofte mykje alkohol eller sløvande medisinar i blodet. Foto: Javier Ernesto Auris Chavez / NRK Hovudfunn: Ein stor norsk studie viser at éin av fem bilførarar i alvorlege trafikkulykker har mykje alkohol, sløvande medisinar eller narkotika i blodet ved innlegging. Trafikkulykker utgjer om lag halvparten av alle alvorlege ulykker i Noreg.",
       "keyPoints": [
-        "LNER-tjenester forventes å være \"eksepsjonelt travle\" på søndag. Jernbanepassasjerer har blitt bedt om ikke å reise i Nord-England på søndag med \"alvorlige forstyrrelser\" forventet.",
-        "National Rail og London North Eastern Railway (LNER) har utstedt råd som advarer om \"ekstremt travle\" tjenester i regionen og ruter til Skottland.",
-        "Noen tjenester møtte allerede forsinkelser ved lunsjtid søndag, med LNERs nettsted med 26 tjenester med enten mindre forsinkelser eller endringer og 15 nordlige tjenester mellom Manchester Piccadilly og Crewe.",
-        "Joel James, som var på et LNER-tog fra Newcastle til York, som kun var på stående rom, sa til BBC: «Det var ekstremt travelt."
+        "Foto: Javier Ernesto Auris Chavez / NRK Hovudfunn: Ein stor norsk studie viser at éin av fem bilførarar i alvorlege trafikkulykker har mykje alkohol, sløvande medisinar eller narkotika i blodet ved innlegging.",
+        "Bilførarar som hamnar i alvorlege ulykker har ofte mykje alkohol eller sløvande medisinar i blodet.",
+        "Trafikkulykker utgjer om lag halvparten av alle alvorlege ulykker i Noreg.",
+        "Foto: Javier Ernesto Auris Chavez / NRK Alkohol er det vanlegaste rusmiddelet og blei påvist hos kvar tiande skadde førar."
       ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-      "localImage": "assets/news/7751c5840cd4b8.jpg",
-      "score": 13
+      "url": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/xVnOrdHsZU5kvSFcK8DP2Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829948270~hmac=3fd02f71bddf776f6965c174f374754c8621c844c7d7afe9b1485d024d6797ca",
+      "localImage": "assets/news/982ce7c17b21ca.jpg",
+      "score": 12
+    },
+    {
+      "id": "16611d4ac6eb66",
+      "category": "Norge",
+      "published": "27.12. 00:31",
+      "publishedISO": "2026-12-27T00:31:05+01:00",
+      "title": "Demonstrasjonar mot Israels nye regjering",
+      "summary": "Protestane mot Israels nye regjering heldt fram i Tel Aviv laurdag kveld etter oppmoding frå Nethanyahu. VASSKANONAR: Ein demonstrant står i mot vasskanonen frå politiet under protestar mot Irsaels nye regjering i Tel Aviv laurdag kveld 26. desember 2026 Foto: JACK GUEZ / JACK GUEZ / AFP / NTB Fleire tusen demonstrantar sperra fleire gater i Israels nest største by. Foto: Shir Torem / Shir Torem / Reuters / NTB Eide: – Nå er den mest ekstreme regjeringa i Israels historie gått av Laurdag føremiddag oppmoda israels tidlegare statsminister Benjamin Netanyahu til protestar mot den nye regjeringa i landet.",
+      "keyPoints": [
+        "VASSKANONAR: Ein demonstrant står i mot vasskanonen frå politiet under protestar mot Irsaels nye regjering i Tel Aviv laurdag kveld 26. desember 2026 Foto: JACK GUEZ / JACK GUEZ / AFP / NTB Fleire tusen demonstrantar sperra fleire gater i Israels nest største by.",
+        "Protestane mot Israels nye regjering heldt fram i Tel Aviv laurdag kveld etter oppmoding frå Nethanyahu.",
+        "Foto: Shir Torem / Shir Torem / Reuters / NTB Eide: – Nå er den mest ekstreme regjeringa i Israels historie gått av Laurdag føremiddag oppmoda israels tidlegare statsminister Benjamin Netanyahu til protestar mot den nye regjeringa i landet.",
+        "Demonstrantar og politi i gatene i Tel Aviv laurdag kveld Foto: Ilan Rosenberg / Reuters / NTB Han la i videoen til at protestane vil halde fram «til den nye regjeringa fell», men oppmoda til fredelege demonstrasjonar. – Ikkje løft handa mot politiet."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/Dmd2xymBS3uKXGa1JKx1_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0788)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8421))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829948402~hmac=cab87ddd2858a57462875eee06f102e513602b19b0a659edfcc9d2bd79c1e1d3",
+      "localImage": "assets/news/16611d4ac6eb66.jpg",
+      "score": 12
     }
   ]
 }
