@@ -1,6 +1,6 @@
 {
-  "updatedAt": "28.12.2026 kl. 11:27",
-  "updatedISO": "2026-12-28T11:27:30.510202+01:00",
+  "updatedAt": "28.12.2026 kl. 22:01",
+  "updatedISO": "2026-12-28T22:01:59.090174+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -20,9 +20,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/uvar-delte-landet-i-to-1537030",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/uBOVv3ezSRc9zyH5ePH2gQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829987961~hmac=2540d35d4a19e94f86201e2ceaf29359f716bfaf246ed5ad68a3f836e9c6ef0b",
+      "image": "https://bilder.nrk.no/uBOVv3ezSRc9zyH5ePH2gQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830015559~hmac=a12c05664ebc89449bac0b2ebba398d0f21528b7f2c92536b4f9ea527c3f1b40",
       "localImage": "assets/news/692696ef3799ff.jpg",
-      "score": 14
+      "score": 12
     },
     {
       "id": "30d0d0934be34a",
@@ -41,177 +41,177 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/trump-vil-ikke-signere-brikkelov-mot-kina-1537035",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/FqrRuzYZkgpLNz8yQAMNPA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0692)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8616))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829978604~hmac=6041187f42357ae43bd55e2f4a8af77db087743ef3eb7149d11344710e7501ba",
+      "image": "https://bilder.nrk.no/FqrRuzYZkgpLNz8yQAMNPA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0692)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8616))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830015494~hmac=098d9aab4292415527094a29535d6a54be94bcc2d79ee1602ed4975e51a241dc",
       "localImage": "assets/news/30d0d0934be34a.webp",
-      "score": 19
-    },
-    {
-      "id": "19496465dcd461",
-      "category": "Verden",
-      "published": "28.12. 00:05",
-      "publishedISO": "2026-12-28T00:05:52+01:00",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary": "Ukrainas president Volodymyr Zelensky sa at landet har utført sitt første angrep inne i Russland med kun innenlandsbygde cruise- og ballistiske missiler. Søndag skrev han i et innlegg på sosiale medier: «For første gang traff ukrainske krigere et mål på russisk territorium utelukkende ved bruk av Ukrainas egne missiler og ballistiske evner». Han sa at Ukraina hadde nådd målet om å sette hjemmelagde ballistiske missiler i operativ bruk før slutten av året. Medlemmer av den statlige nødtjenesten sprayer vann fra en slange til en bygning som ble skadet i et droneangrep i Kiev 27. desember Zelensky sa søndag at Russland hadde skutt opp mer enn 1750 angrepsdroner og nesten 1000 guidede luftbomber i løpet av den siste uken, som inkluderte den 48 timer lange våpenhvilen som tok slutt på juledag.",
-      "keyPoints": [
-        "Ukrainas president Volodymyr Zelensky sa at landet har utført sitt første angrep inne i Russland med kun innenlandsbygde cruise- og ballistiske missiler.",
-        "Søndag skrev han i et innlegg på sosiale medier: «For første gang traff ukrainske krigere et mål på russisk territorium utelukkende ved bruk av Ukrainas egne missiler og ballistiske evner». Han sa at Ukraina hadde nådd målet om å sette hjemmelagde ballistiske missiler i operativ bruk før slutten av året.",
-        "Medlemmer av den statlige nødtjenesten sprayer vann fra en slange til en bygning som ble skadet i et droneangrep i Kiev 27. desember Zelensky sa søndag at Russland hadde skutt opp mer enn 1750 angrepsdroner og nesten 1000 guidede luftbomber i løpet av den siste uken, som inkluderte den 48 timer lange våpenhvilen som tok slutt på juledag.",
-        "Angrepet inkluderte FP-5 og Neptune kryssermissiler, samt Sapsan og nyutviklede FP-7 ballistiske missiler."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
-      "localImage": "assets/news/19496465dcd461.jpg",
-      "score": 15
-    },
-    {
-      "id": "26fd6cc6abb1ab",
-      "category": "USA",
-      "published": "27.12. 22:44",
-      "publishedISO": "2026-12-27T22:44:15+01:00",
-      "title": "Trump says he plans to ban US cash transfers to Somalia",
-      "summary": "USAs president Donald Trump har sagt at hans administrasjon snart vil forby pengeoverføringer fra USA til Somalia. Oversjøiske pengeoverføringer, inkludert fra USA, utgjør rundt 2 milliarder dollar (1,56 milliarder pund) i året eller omtrent 25 % av Somalias bruttonasjonalprodukt, ifølge en rapport fra det amerikanske utenriksdepartementet fra 2025. Den samme rapporten fra utenriksdepartementet bemerket at selv om det har vært bekymringer de siste årene over terrorfinansiering og hvitvasking av penger knyttet til pengeoverføringer i Somalia, har regjeringen innført nye overholdelsestiltak og endret sin anti-hvitvasking av penger og motfinansiering av terrorisme.",
-      "keyPoints": [
-        "USAs president Donald Trump har sagt at hans administrasjon snart vil forby pengeoverføringer fra USA til Somalia.",
-        "Oversjøiske pengeoverføringer, inkludert fra USA, utgjør rundt 2 milliarder dollar (1,56 milliarder pund) i året eller omtrent 25 % av Somalias bruttonasjonalprodukt, ifølge en rapport fra det amerikanske utenriksdepartementet fra 2025.",
-        "Den samme rapporten fra utenriksdepartementet bemerket at selv om det har vært bekymringer de siste årene over terrorfinansiering og hvitvasking av penger knyttet til pengeoverføringer i Somalia, har regjeringen innført nye overholdelsestiltak og endret sin anti-hvitvasking av penger og motfinansiering av terrorisme.",
-        "Trump sa på sosiale medier søndag at han snart vil signere en ordre som forhindrer pengeoverføringer, og hevder at pengene \"rutinemessig havner i hendene på kriminelle, terrorister og radikale jihadister\"."
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg",
-      "localImage": "assets/news/26fd6cc6abb1ab.jpg",
-      "score": 15
-    },
-    {
-      "id": "6b33835ffdeb1a",
-      "category": "Økonomi",
-      "published": "27.12. 18:02",
-      "publishedISO": "2026-12-27T18:02:53+01:00",
-      "title": "Åpner for Airbnb-forbud: – Svært skeptisk",
-      "summary": "Kommune­politiker Lars Andreas Dahl (H) mener folk bør få bestemme selv hvordan de bruker egen eiendom. Det legger opp til at kommuner med høyt press skal kunne forby korttids­utleie. – Jeg er svært skeptisk til dette, sier Høyre-politiker Lars Andreas Dahl. Han sitter i kommunestyret i turist­kommunen Vågan i Lofoten og leier selv ut en sekundærbolig på Airbnb i nabokommunen Flakstad. – Eiendomsretten bør stå sterkt, og folk bør i utgangspunktet selv kunne bestemme hvordan de disponerer sin egen eiendom.",
-      "keyPoints": [
-        "Det legger opp til at kommuner med høyt press skal kunne forby korttids­utleie. – Jeg er svært skeptisk til dette, sier Høyre-politiker Lars Andreas Dahl.",
-        "Han sitter i kommunestyret i turist­kommunen Vågan i Lofoten og leier selv ut en sekundærbolig på Airbnb i nabokommunen Flakstad. – Eiendomsretten bør stå sterkt, og folk bør i utgangspunktet selv kunne bestemme hvordan de disponerer sin egen eiendom.",
-        "Kommune­politiker Lars Andreas Dahl (H) mener folk bør få bestemme selv hvordan de bruker egen eiendom.",
-        "Han mener det ikke er noen automatikk i at boliger blir tilgjengelige for salg eller det vanlige leiemarkedet dersom korttids­utleie begrenses: – Mange vil nok heller velge å la boligen stå mørk og tom i periodene de ikke bruker den selv, sier han."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/dJmPkB/aapner-for-airbnb-forbud-svaert-skeptisk",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/31a8f1fe-7758-3c34-8aba-e9f4e87b357e?fit=crop&h=675&upscale=true&w=1200&s=d07a757e031fdebad9d49c87621f366b1465c127",
-      "localImage": "assets/news/6b33835ffdeb1a.jpg",
-      "score": 14
-    },
-    {
-      "id": "3c01980fccc457",
-      "category": "Økonomi",
-      "published": "26.12. 21:28",
-      "publishedISO": "2026-12-26T21:28:00+01:00",
-      "title": "Kina varsler mottiltak mot USAs brikkelov",
-      "summary": "Den skulle redusere usikkerheten om toll og leveranser av sjeldne jordarter fra Kina til USA. Kina står for rundt 90 prosent av verdens kapasitet til å raffinere sjeldne jordarter, ifølge BBC. Selskapets mest avanserte maskiner er allerede forbudt eksportert til Kina.",
-      "keyPoints": [
-        "Kina står for rundt 90 prosent av verdens kapasitet til å raffinere sjeldne jordarter, ifølge BBC.",
-        "Den skulle redusere usikkerheten om toll og leveranser av sjeldne jordarter fra Kina til USA.",
-        "Selskapets mest avanserte maskiner er allerede forbudt eksportert til Kina.",
-        "Torsdag sa USAs president at han vil undertegne lovpakken."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/0e0178b3-a90f-3419-95a2-97ae9b1658e4?fit=crop&h=675&upscale=true&w=1200&s=08a2cbd751a4a10104ab1e605017d640bb2c7981",
-      "localImage": "assets/news/3c01980fccc457.jpg",
-      "score": 14
-    },
-    {
-      "id": "2a249485a5ede6",
-      "category": "AI",
-      "published": "28.12. 04:37",
-      "publishedISO": "2026-12-28T04:37:58+01:00",
-      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
-      "summary": "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale. Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion. Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
-      "keyPoints": [
-        "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale.",
-        "Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion.",
-        "Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
-        "Politiet i Singapore sa at Megaspeed er det syvende selskapet som blir siktet i landet som en del av etterforskningen som involverer Nvidia-brikker."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-      "localImage": "assets/news/2a249485a5ede6.jpg",
-      "score": 24
-    },
-    {
-      "id": "dbf85f7d4f4a50",
-      "category": "AI",
-      "published": "28.12. 01:20",
-      "publishedISO": "2026-12-28T01:20:31+01:00",
-      "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
-      "summary": "Landets overbelastede domstoler har mer enn 50 millioner verserende saker som kan ta menneskelige dommere anslagsvis 300 år å jobbe gjennom i nåværende tempo. Innen tre år etter lanseringen har én av fire indiske domstoler begynt å bruke forskjellige versjoner av Adalat AIs løsninger. – Når det gjelder skala, er vi nå i 12 stater, som dekker nesten 6500 rettssaler, som er mer enn 25 % av Indias rettsvesen, sa Saxena til BBC. Domstoler som bruker verktøyet har også sett en økning på 33 % i antall saker som behandles – og 90 % av dommerne som Adalat AI undersøkte sa at tiden deres ble bedre brukt som et resultat av intervensjonene, la han til.",
-      "keyPoints": [
-        "Landets overbelastede domstoler har mer enn 50 millioner verserende saker som kan ta menneskelige dommere anslagsvis 300 år å jobbe gjennom i nåværende tempo.",
-        "Innen tre år etter lanseringen har én av fire indiske domstoler begynt å bruke forskjellige versjoner av Adalat AIs løsninger. – Når det gjelder skala, er vi nå i 12 stater, som dekker nesten 6500 rettssaler, som er mer enn 25 % av Indias rettsvesen, sa Saxena til BBC.",
-        "Domstoler som bruker verktøyet har også sett en økning på 33 % i antall saker som behandles – og 90 % av dommerne som Adalat AI undersøkte sa at tiden deres ble bedre brukt som et resultat av intervensjonene, la han til.",
-        "I 2023, støttet av University of Oxford og Massachusetts Institute of Technology (MIT), grunnla Utkarsh Saxena, en advokat, og Arghya Bhattacharya, en dataforsker, Adalat AI (Adalat betyr domstol på hindi) for å håndtere saksetterslep i indiske domstoler."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-      "localImage": "assets/news/dbf85f7d4f4a50.jpg",
-      "score": 15
-    },
-    {
-      "id": "b53983fb452f79",
-      "category": "Norge",
-      "published": "28.12. 08:11",
-      "publishedISO": "2026-12-28T08:11:41+01:00",
-      "title": "USA har angrepet Cuba",
-      "summary": "Hvis Cuba foretar noen offensive trekk mot USA, vil et langt kraftigere og mer alvorlig angrep bli rettet mot dem. HAR ANGREPET: Donald Trump skriver i en uttalelse på Truth Social at USA har angrepet Cuba. USA advarer Cuba mot å svare militært på angrepet, noe Bye tror er nær umulig.",
-      "keyPoints": [
-        "HAR ANGREPET: Donald Trump skriver i en uttalelse på Truth Social at USA har angrepet Cuba.",
-        "USA advarer Cuba mot å svare militært på angrepet, noe Bye tror er nær umulig.",
-        "Hvis Cuba foretar noen offensive trekk mot USA, vil et langt kraftigere og mer alvorlig angrep bli rettet mot dem.",
-        "USA er klar, villig og i stand til å hjelpe Cuba med å bli fritt, lykkelig og fremgangsrikt."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/usa-har-angrepet-cuba-1537042",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/31HXMLgDCgVBMWmISb2RMw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8436))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829989096~hmac=e4caad9b2981ac1e4434cafbbe53bc9748acffa3a4f93a4659ae8371e55962f1",
-      "localImage": "assets/news/b53983fb452f79.jpg",
       "score": 17
     },
     {
-      "id": "88476127bd6420",
-      "category": "Norge",
-      "published": "27.12. 21:04",
-      "publishedISO": "2026-12-27T21:04:48+01:00",
-      "title": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
-      "summary": "Foto: Alexander Jansen / Drammen Live24 AS I dag har Norge rundt 200 brannvesen og like mange sjefer, i Finland har de kun 21 regionale brannvesen. Ny rapport om brannvesenet: Ikkje godt nok førebudd på kriser I noen få dager til leder Jan Helge Kaiser Vestfold interkommunale brannvesen IKS, som består av kommunene Holmestrand, Horten, Tønsberg og Færder. Det vil gjøre brannvesenet mer fleksibelt i større ulykker eller kriser, mener brannsjef Jan Helge Kaiser. – Det vi gjør nå, den går rett inn i løsningen som DSB anbefaler at justisdepartementet må styre inn mot.",
+      "id": "2f63c12c88e174",
+      "category": "Økonomi",
+      "published": "28.12. 15:31",
+      "publishedISO": "2026-12-28T15:31:14+01:00",
+      "title": "Wall Street faller etter USAs angrep på Cuba",
+      "summary": "Slik går det med de toneangivende indeksene rundt klokken 20.30: Det er bred nedgang på USA-børsene, etter at USA natt til mandag gjennomførte et militært angrep mot Cuba. USAs president Donald Trump bekrefter på Truth Social at amerikanske styrker har gjennomført et presisjonsangrep mot Cuba. Han truer med kraftigere angrep hvis Cuba slår tilbake, men sier til Politico at USA er villig til dialog. – Vi ønsker frihet.",
       "keyPoints": [
-        "Det vil gjøre brannvesenet mer fleksibelt i større ulykker eller kriser, mener brannsjef Jan Helge Kaiser. – Det vi gjør nå, den går rett inn i løsningen som DSB anbefaler at justisdepartementet må styre inn mot.",
-        "Ny rapport om brannvesenet: Ikkje godt nok førebudd på kriser I noen få dager til leder Jan Helge Kaiser Vestfold interkommunale brannvesen IKS, som består av kommunene Holmestrand, Horten, Tønsberg og Færder.",
-        "Foto: Alexander Jansen / Drammen Live24 AS I dag har Norge rundt 200 brannvesen og like mange sjefer, i Finland har de kun 21 regionale brannvesen.",
-        "Fullmaktsregel for fred, krise og krig: Gi staten tydelig lovhjemmel til å styre oppgavene og ressursene til brannvesenet under store kriser."
+        "Slik går det med de toneangivende indeksene rundt klokken 20.30: Det er bred nedgang på USA-børsene, etter at USA natt til mandag gjennomførte et militært angrep mot Cuba.",
+        "USAs president Donald Trump bekrefter på Truth Social at amerikanske styrker har gjennomført et presisjonsangrep mot Cuba.",
+        "Han truer med kraftigere angrep hvis Cuba slår tilbake, men sier til Politico at USA er villig til dialog. – Vi ønsker frihet.",
+        "Målet skal ha vært et militæranlegg og et marineverft i havnen i Havanna, der cubanske myndigheter angivelig har produsert, satt sammen og testet angrepsdroner. – Angrepet vårt mot Cuba var fullstendig vellykket, og alle offensive våpen, som det var mange av, er eliminert og ødelagt, skriver Trump."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/r8W6o3/wall-street-faller-etter-usas-angrep-paa-cuba",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/ab72150e-cd83-31d9-9ed2-924ccf43ed77?fit=crop&h=675&upscale=true&w=1200&s=c0fa2f37206d408add4bbd6f277d13efb05c53da",
+      "localImage": "assets/news/2f63c12c88e174.jpg",
+      "score": 23
+    },
+    {
+      "id": "e1c95b052edd9f",
+      "category": "Økonomi",
+      "published": "28.12. 12:40",
+      "publishedISO": "2026-12-28T12:40:17+01:00",
+      "title": "– Renten er den største bremsen",
+      "summary": "Fram til starten av desember i år var det omsatt 9.963 fritidsboliger i Norge, rundt 1 prosent flere enn på samme tid i fjor, ifølge tall fra Prognosesenteret. – Bruktmarkedet for fritidsboliger har stabilisert seg i år, men aktiviteten er fortsatt lavere enn før pandemien, sier seniorøkonom Øyvind Rønning Masst i Prognosesenteret til E24. Hittil i år har salget økt med 12–13 prosent på Sjusjøen og Geilo, mens Trysil har falt med 26 prosent og Skeikampen med 13 prosent. – Har det vært forskjell på temperaturen i de ulike prissegmentene Grupper av boliger som ligger i ulike prisklasser.? – Ja, det er forskjeller. Andelen som tror hytteprisene vil falle det neste året, har økt fra 10 til 18 prosent på ett år, ifølge Prognosesenteret. – Fremover er renten den største bremsen.",
+      "keyPoints": [
+        "Andelen som tror hytteprisene vil falle det neste året, har økt fra 10 til 18 prosent på ett år, ifølge Prognosesenteret. – Fremover er renten den største bremsen.",
+        "Fram til starten av desember i år var det omsatt 9.963 fritidsboliger i Norge, rundt 1 prosent flere enn på samme tid i fjor, ifølge tall fra Prognosesenteret. – Bruktmarkedet for fritidsboliger har stabilisert seg i år, men aktiviteten er fortsatt lavere enn før pandemien, sier seniorøkonom Øyvind Rønning Masst i Prognosesenteret til E24.",
+        "Hittil i år har salget økt med 12–13 prosent på Sjusjøen og Geilo, mens Trysil har falt med 26 prosent og Skeikampen med 13 prosent. – Har det vært forskjell på temperaturen i de ulike prissegmentene Grupper av boliger som ligger i ulike prisklasser.? – Ja, det er forskjeller.",
+        "Nylig ble en fjelleilighet i alpinanlegget i Hemsedal lagt ut for 58 millioner kroner. – Vi har vært veldig nære på å lande den i en periode, uten å annonsere den."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/naeringsliv/i/9BEX4E/renten-er-den-stoerste-bremsen",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/d9aef7eb-4354-3ff0-9158-5a59d017bde6?fit=crop&h=675&upscale=true&w=1200&s=b7d3379379eab998e492ce3c4c36b067f0567db4",
+      "localImage": "assets/news/e1c95b052edd9f.png",
+      "score": 19
+    },
+    {
+      "id": "8eba63a2556abc",
+      "category": "Økonomi",
+      "published": "28.12. 21:15",
+      "publishedISO": "2026-12-28T21:15:05+01:00",
+      "title": "Harry Potter knuser rekord",
+      "summary": "Første juledag var det premiere på HBOs enorme TV-satsing om Harry Potter i 110 land og territorier. Foto: Photographed by Aidan Monaghan / ,Photographed by Aidan Monaghan / HBO Det gjør Harry Potter til en «risikabel satsing», skrev Bloomberg dager før premieren. Siden utgivelsen av JK Rowlings første bok Sorcerer’s Stone i 1997, har Harry Potter universet vokst til et globalt milliardimperium.",
+      "keyPoints": [
+        "Første juledag var det premiere på HBOs enorme TV-satsing om Harry Potter i 110 land og territorier.",
+        "Foto: Photographed by Aidan Monaghan / ,Photographed by Aidan Monaghan / HBO Det gjør Harry Potter til en «risikabel satsing», skrev Bloomberg dager før premieren.",
+        "Siden utgivelsen av JK Rowlings første bok Sorcerer’s Stone i 1997, har Harry Potter universet vokst til et globalt milliardimperium.",
+        "Harry Potter er for tiden den mest populære TV-serien på HBO Max på verdensbasis, ifølge analyseselskapet FlixPatrol, som sammenstiller strømmetjenestens topplister fra ulike land."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/wd8GKA/harry-potter-knuser-rekord",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/2b5de4a8-f3c2-3361-bbde-8e3194138bba?fit=crop&h=675&upscale=true&w=1200&s=df78d3ea527e074f76a4b6e383a22d44e4992478",
+      "localImage": "assets/news/8eba63a2556abc.jpg",
+      "score": 17
+    },
+    {
+      "id": "f1e6c0d1ef4f3a",
+      "category": "Norge",
+      "published": "28.12. 15:26",
+      "publishedISO": "2026-12-28T15:26:21+01:00",
+      "title": "Trump etter angrepet på Cuba: USA er klare til å gå til angrep igjen",
+      "summary": "ADVARER: Donald Trump sier USA vil slå hardt ned på motangrep fra Cuba. Den amerikanske presidenten holdt rett før klokken 16 en pressekonferanse etter at USA i går angrep Cuba. – De offensive våpnene som ble lagret i havnen Havanna ble totalt og fullstendig ødelagt, hevder han. USAs president Donald Trump opplyste mandag morgen norsk tid at USA hadde angrepet et drone- og missilanlegg på Cuba. – Utviklingen av moderne krigføring har skapt en ny og dødelig trussel som vi ikke kunne tolerere.",
+      "keyPoints": [
+        "Den amerikanske presidenten holdt rett før klokken 16 en pressekonferanse etter at USA i går angrep Cuba. – De offensive våpnene som ble lagret i havnen Havanna ble totalt og fullstendig ødelagt, hevder han.",
+        "USAs president Donald Trump opplyste mandag morgen norsk tid at USA hadde angrepet et drone- og missilanlegg på Cuba. – Utviklingen av moderne krigføring har skapt en ny og dødelig trussel som vi ikke kunne tolerere.",
+        "ADVARER: Donald Trump sier USA vil slå hardt ned på motangrep fra Cuba.",
+        "USA har ikke angrepet Cuba militært siden den mislykkede USA-støttede invasjonen i Grisebukta i 1961."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816",
+      "url": "https://www.nrk.no/artikkel/trump-etter-angrepet-pa-cuba-usa-er-klare-til-a-ga-til-angrep-igjen-1537084",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/YcsSt09NXgNC-OGJLJORoQ?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829978608~hmac=d50f09bc262cbe660b783829dbc9bcaa6336a2a9da1dbfb736db05d99c6da1ed",
-      "localImage": "assets/news/88476127bd6420.jpg",
-      "score": 15
+      "image": "https://bilder.nrk.no/sajCMsfVxyOZcnH5Ng-Ypg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830022151~hmac=feb5379e99ef791a22669ca85a8386ccf54abf0f560ec14b1c82d4364af6cbdb",
+      "localImage": "assets/news/f1e6c0d1ef4f3a.jpg",
+      "score": 16
+    },
+    {
+      "id": "0b6410b9d8ba47",
+      "category": "Norge",
+      "published": "28.12. 14:34",
+      "publishedISO": "2026-12-28T14:34:22+01:00",
+      "title": "Dette vet vi om Cubas våpen",
+      "summary": "USAs forsvarsminister Pete Hegseth skriver på X at F-35-fly sto for angrepet. – Vi vet at Cuba i hemmelighet har anskaffet, montert, lagret og testet disse angrepsdronene, skriver han. USA mener Cubas droner kan true amerikanske krigsskip, skipsfart og militære installasjoner i regionen. Han mener det er sannsynlig at Cuba har skaffet seg droner. – Men at det skulle være en reell trussel mot det amerikanske fastlandet, det virker lite troverdig, sier han. – Vi vet at det representerer absolutt null militær trussel mot USA, sier han om Cubas droner og missiler.",
+      "keyPoints": [
+        "Han mener det er sannsynlig at Cuba har skaffet seg droner. – Men at det skulle være en reell trussel mot det amerikanske fastlandet, det virker lite troverdig, sier han. – Vi vet at det representerer absolutt null militær trussel mot USA, sier han om Cubas droner og missiler.",
+        "USAs forsvarsminister Pete Hegseth skriver på X at F-35-fly sto for angrepet. – Vi vet at Cuba i hemmelighet har anskaffet, montert, lagret og testet disse angrepsdronene, skriver han.",
+        "USA mener Cubas droner kan true amerikanske krigsskip, skipsfart og militære installasjoner i regionen.",
+        "Cubas utenriksdepartement kaller angrepet en uberettiget aggresjonshandling»og et åpenbart brudd på folkeretten og FN-pakten, skriver OnCuba News. – Fedreland eller død, vi skal seire! skriver viseutenriksminister Carlos Fernández de Cossío på X. – Vi krever respekt for Cubas suverenitet."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/dette-vet-vi-om-cubas-vapen-1537054",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/BygFrm_3coFTzfSMUpD45w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1161)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.7677))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830015469~hmac=47bfe887cb9962c606d2521ea64e65f178501abcd744e48e0d5f7f769fe72d4a",
+      "localImage": "assets/news/0b6410b9d8ba47.jpg",
+      "score": 16
+    },
+    {
+      "id": "0fac70f8c805a1",
+      "category": "Norge",
+      "published": "28.12. 21:23",
+      "publishedISO": "2026-12-28T21:23:08+01:00",
+      "title": "Demonstranter samles over hele verden etter angrepet på Cuba",
+      "summary": "Angrepet både hylles og fordømmes i flere store byer verden rundt. Foto: ANDREAS SOLARO / AFP / NTB Flere steder i verden har det vært store demonstrasjoner i USAs angrep på Cuba. Utenfor ambassaden i Roma vifter demonstranter med cubanske flagg og bilder av tidligere kommunistleder på Cuba, Fidel Castro. – Bomber i Havana kan ikke gravlegge Epstein-dokumentene, står det skrevet på en av plakatene.",
+      "keyPoints": [
+        "Foto: ANDREAS SOLARO / AFP / NTB Flere steder i verden har det vært store demonstrasjoner i USAs angrep på Cuba.",
+        "Angrepet både hylles og fordømmes i flere store byer verden rundt.",
+        "Utenfor ambassaden i Roma vifter demonstranter med cubanske flagg og bilder av tidligere kommunistleder på Cuba, Fidel Castro. – Bomber i Havana kan ikke gravlegge Epstein-dokumentene, står det skrevet på en av plakatene.",
+        "Foto: Hilda Lishaugen Nyfløt / NRK Samtidig frykter han nå at regimet på Cuba kommer til å stramme grepet og arrestere flere i opposisjonen. – Etter angrepet vil regimet trappe opp undertrykkelsen."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/demonstranter-samles-over-hele-verden-etter-angrepet-pa-cuba-1537100",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/oERQyC_Hfdp-u0zOhZGhqQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830027394~hmac=fb8491394ade247c97c2b13cb740198fcb541ee8278350aa6e30220276edfd32",
+      "localImage": "assets/news/0fac70f8c805a1.jpg",
+      "score": 13
+    },
+    {
+      "id": "1d63f9e2eebe85",
+      "category": "Økonomi",
+      "published": "28.12. 20:54",
+      "publishedISO": "2026-12-28T20:54:33+01:00",
+      "title": "Oslo-politiet: – Ønsker å etterforske flere bedragerier",
+      "summary": "Fungerende påtaleleder Per Thomas Omholt i Oslo politidistrikt sier oppklaringsprosenten deres på bedragerisaker så langt i årtil og med november er på 14 prosent, mens den generelle oppklaringsprosenten i Oslo er på 33,6 prosent. – Det er ikke noen tvil om at det politiet ønsker seg er mer ressurser og tilgjengelig personell til både etterforskning og påtale for å kunne etterforske flere bedragerisaker. Han tror økningen kommer at det har blitt mulig å anmelde bedragerier digitalt, men også at det er flere digitale bedragerier. Justisminister Astri Aas-Hansen sier til E24 at hun ønsker at flere bedragerisaker oppklares i Norge. – Økningen i antall saker som henlegges på grunn av manglende saksbehandlingskapasitet er en utvikling som må tas på alvor, sier hun.",
+      "keyPoints": [
+        "Fungerende påtaleleder Per Thomas Omholt i Oslo politidistrikt sier oppklaringsprosenten deres på bedragerisaker så langt i årtil og med november er på 14 prosent, mens den generelle oppklaringsprosenten i Oslo er på 33,6 prosent. – Det er ikke noen tvil om at det politiet ønsker seg er mer ressurser og tilgjengelig personell til både etterforskning og påtale for å kunne etterforske flere bedragerisaker.",
+        "Justisminister Astri Aas-Hansen sier til E24 at hun ønsker at flere bedragerisaker oppklares i Norge. – Økningen i antall saker som henlegges på grunn av manglende saksbehandlingskapasitet er en utvikling som må tas på alvor, sier hun.",
+        "Han tror økningen kommer at det har blitt mulig å anmelde bedragerier digitalt, men også at det er flere digitale bedragerier.",
+        "Omholt sier oppdaterte tall fra distriktet, til og med november, viser at det så langt i år er anmeldt rundt 7.000 bedragerierAlle typer bedragerier - også mindre bedragerier , som er en økning på 28 prosent fra samme periode de to årene før."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/naeringsliv/i/dJmpXj/oslo-politiet-oensker-aa-etterforske-flere-bedragerier",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/efadb454-9901-3d14-822a-d1d22962940f?fit=crop&h=675&upscale=true&w=1200&s=8f4e802f053f6a85b3c9cea9cb77313376b8c971",
+      "localImage": "assets/news/1d63f9e2eebe85.jpg",
+      "score": 13
+    },
+    {
+      "id": "005a3431485854",
+      "category": "Norge",
+      "published": "28.12. 20:44",
+      "publishedISO": "2026-12-28T20:44:11+01:00",
+      "title": "KI gjør feil i legejournaler: – En god venn med dårlige sider",
+      "summary": "KI-verktøy lagde alvorlige feil i nær 12 prosent av journalene etter samtaler mellom lege og pasient. Foto: Per-Kåre Sandbakk / NRK – Det er som en god venn som også har noen dårlige sider som man bør være klar over. Generelt gjaldt dette viktige opplysninger som medisiner, doser, vekt, aktuelt sted på kroppen og oppfølgingstidspunkt. – Mennesker gjør feil, teknologi gjør feil.",
+      "keyPoints": [
+        "Foto: Per-Kåre Sandbakk / NRK – Det er som en god venn som også har noen dårlige sider som man bør være klar over.",
+        "KI-verktøy lagde alvorlige feil i nær 12 prosent av journalene etter samtaler mellom lege og pasient.",
+        "Generelt gjaldt dette viktige opplysninger som medisiner, doser, vekt, aktuelt sted på kroppen og oppfølgingstidspunkt. – Mennesker gjør feil, teknologi gjør feil.",
+        "Det er funnet alvorlige feil etter at Sørlandet sykehus testet ut KI i journalføringen på poliklinikker for kreft, psykiatri, øre-nese-hals og ortopedi."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/ki-gjor-feil-i-legejournaler-en-god-venn-med-darlige-sider-1536825",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/F2Mj3AJHBVlmPri7u081cA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0003)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9995))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830023055~hmac=dc6435db774abda3a52cee811ecd7958f25ed7882bb0b90934d804e122d3423d",
+      "localImage": "assets/news/005a3431485854.webp",
+      "score": 13
     }
   ]
 }
