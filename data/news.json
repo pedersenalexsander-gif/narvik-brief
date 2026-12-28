@@ -1,6 +1,6 @@
 {
-  "updatedAt": "28.12.2026 kl. 03:43",
-  "updatedISO": "2026-12-28T03:43:08.801262+01:00",
+  "updatedAt": "28.12.2026 kl. 11:27",
+  "updatedISO": "2026-12-28T11:27:30.510202+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -20,30 +20,72 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/uvar-delte-landet-i-to-1537030",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/uBOVv3ezSRc9zyH5ePH2gQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829948311~hmac=e49b88d56a61e2f50a736c235b9c47e65817dfbe3e6bf1a1ede894722dd7aad4",
+      "image": "https://bilder.nrk.no/uBOVv3ezSRc9zyH5ePH2gQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829987961~hmac=2540d35d4a19e94f86201e2ceaf29359f716bfaf246ed5ad68a3f836e9c6ef0b",
       "localImage": "assets/news/692696ef3799ff.jpg",
-      "score": 15
+      "score": 14
     },
     {
-      "id": "0f4a76819f6fea",
+      "id": "30d0d0934be34a",
       "category": "Norge",
       "published": "28.12. 01:12",
       "publishedISO": "2026-12-28T01:12:29+01:00",
-      "title": "Trump snur og vil ikke signere brikkelov mot Kina",
-      "summary": "USAs president Donald Trump vil likevel ikke signere eksportloven for avanserte databrikker til Kina, men lar vedtaket gå gjennom. Foto: JOE RAEDLE / AFP / NTB USAs president Donald Trump vil likevel ikke signere et lovforslag som strammer inn eksporten av avanserte databrikker til Kina. Men han stanser det heller ikke, som begge kamrene i Kongressen vedtok 21. desember. – Jeg kommer ikke til å signere Export Controls Modernization Act of 2026 fordi den ikke er nødvendig og gjør alvorlig skade på forholdet vårt til Kina, skriver Trump på Truth Social søndag kveld.",
+      "title": "Trump vil ikke signere brikkelov mot Kina",
+      "summary": "SIGNERER IKKE: Den amerikanske presidenten Donald Trump tror lovforslaget om strengere eksportrestriksjoner på databrikker til Kina vil være uheldig for USA. Foto: JOE RAEDLE / AFP / NTB USAs president Donald Trump vil likevel ikke signere et lovforslag som strammer inn eksporten av avanserte databrikker til Kina. Loven vil dermed tre i kraft 1. januar, uten presidentens signatur. – Jeg kommer ikke til å signere «Export Controls Modernization Act of 2026» fordi den ikke er nødvendig og gjør alvorlig skade på forholdet vårt til Kina, skriver Trump på Truth Social søndag kveld.",
       "keyPoints": [
-        "Men han stanser det heller ikke, som begge kamrene i Kongressen vedtok 21. desember. – Jeg kommer ikke til å signere Export Controls Modernization Act of 2026 fordi den ikke er nødvendig og gjør alvorlig skade på forholdet vårt til Kina, skriver Trump på Truth Social søndag kveld.",
-        "USAs president Donald Trump vil likevel ikke signere eksportloven for avanserte databrikker til Kina, men lar vedtaket gå gjennom.",
+        "Loven vil dermed tre i kraft 1. januar, uten presidentens signatur. – Jeg kommer ikke til å signere «Export Controls Modernization Act of 2026» fordi den ikke er nødvendig og gjør alvorlig skade på forholdet vårt til Kina, skriver Trump på Truth Social søndag kveld.",
         "Foto: JOE RAEDLE / AFP / NTB USAs president Donald Trump vil likevel ikke signere et lovforslag som strammer inn eksporten av avanserte databrikker til Kina.",
-        "USAs president Donald Trump tror lovforslaget mot strengere ekportrestriksjoner mot avanserte databrikker til Kina vil være uheldig for USA."
+        "SIGNERER IKKE: Den amerikanske presidenten Donald Trump tror lovforslaget om strengere eksportrestriksjoner på databrikker til Kina vil være uheldig for USA.",
+        "Trump advarer om at et økonomisk brudd med Kina, som kan komme som følge av denne loven, kan ramme USA hardt."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/trump-snur-og-vil-ikke-signere-brikkelov-mot-kina-1537035",
+      "url": "https://www.nrk.no/artikkel/trump-vil-ikke-signere-brikkelov-mot-kina-1537035",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/FqrRuzYZkgpLNz8yQAMNPA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0692)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8616))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829956229~hmac=e0596300d7bd1b9f20fcd51abfbb20488b6e9a5dbeef419734072674b1471a5a",
-      "localImage": "assets/news/0f4a76819f6fea.webp",
-      "score": 21
+      "image": "https://bilder.nrk.no/FqrRuzYZkgpLNz8yQAMNPA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0692)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8616))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829978604~hmac=6041187f42357ae43bd55e2f4a8af77db087743ef3eb7149d11344710e7501ba",
+      "localImage": "assets/news/30d0d0934be34a.webp",
+      "score": 19
+    },
+    {
+      "id": "19496465dcd461",
+      "category": "Verden",
+      "published": "28.12. 00:05",
+      "publishedISO": "2026-12-28T00:05:52+01:00",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "summary": "Ukrainas president Volodymyr Zelensky sa at landet har utført sitt første angrep inne i Russland med kun innenlandsbygde cruise- og ballistiske missiler. Søndag skrev han i et innlegg på sosiale medier: «For første gang traff ukrainske krigere et mål på russisk territorium utelukkende ved bruk av Ukrainas egne missiler og ballistiske evner». Han sa at Ukraina hadde nådd målet om å sette hjemmelagde ballistiske missiler i operativ bruk før slutten av året. Medlemmer av den statlige nødtjenesten sprayer vann fra en slange til en bygning som ble skadet i et droneangrep i Kiev 27. desember Zelensky sa søndag at Russland hadde skutt opp mer enn 1750 angrepsdroner og nesten 1000 guidede luftbomber i løpet av den siste uken, som inkluderte den 48 timer lange våpenhvilen som tok slutt på juledag.",
+      "keyPoints": [
+        "Ukrainas president Volodymyr Zelensky sa at landet har utført sitt første angrep inne i Russland med kun innenlandsbygde cruise- og ballistiske missiler.",
+        "Søndag skrev han i et innlegg på sosiale medier: «For første gang traff ukrainske krigere et mål på russisk territorium utelukkende ved bruk av Ukrainas egne missiler og ballistiske evner». Han sa at Ukraina hadde nådd målet om å sette hjemmelagde ballistiske missiler i operativ bruk før slutten av året.",
+        "Medlemmer av den statlige nødtjenesten sprayer vann fra en slange til en bygning som ble skadet i et droneangrep i Kiev 27. desember Zelensky sa søndag at Russland hadde skutt opp mer enn 1750 angrepsdroner og nesten 1000 guidede luftbomber i løpet av den siste uken, som inkluderte den 48 timer lange våpenhvilen som tok slutt på juledag.",
+        "Angrepet inkluderte FP-5 og Neptune kryssermissiler, samt Sapsan og nyutviklede FP-7 ballistiske missiler."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+      "localImage": "assets/news/19496465dcd461.jpg",
+      "score": 15
+    },
+    {
+      "id": "26fd6cc6abb1ab",
+      "category": "USA",
+      "published": "27.12. 22:44",
+      "publishedISO": "2026-12-27T22:44:15+01:00",
+      "title": "Trump says he plans to ban US cash transfers to Somalia",
+      "summary": "USAs president Donald Trump har sagt at hans administrasjon snart vil forby pengeoverføringer fra USA til Somalia. Oversjøiske pengeoverføringer, inkludert fra USA, utgjør rundt 2 milliarder dollar (1,56 milliarder pund) i året eller omtrent 25 % av Somalias bruttonasjonalprodukt, ifølge en rapport fra det amerikanske utenriksdepartementet fra 2025. Den samme rapporten fra utenriksdepartementet bemerket at selv om det har vært bekymringer de siste årene over terrorfinansiering og hvitvasking av penger knyttet til pengeoverføringer i Somalia, har regjeringen innført nye overholdelsestiltak og endret sin anti-hvitvasking av penger og motfinansiering av terrorisme.",
+      "keyPoints": [
+        "USAs president Donald Trump har sagt at hans administrasjon snart vil forby pengeoverføringer fra USA til Somalia.",
+        "Oversjøiske pengeoverføringer, inkludert fra USA, utgjør rundt 2 milliarder dollar (1,56 milliarder pund) i året eller omtrent 25 % av Somalias bruttonasjonalprodukt, ifølge en rapport fra det amerikanske utenriksdepartementet fra 2025.",
+        "Den samme rapporten fra utenriksdepartementet bemerket at selv om det har vært bekymringer de siste årene over terrorfinansiering og hvitvasking av penger knyttet til pengeoverføringer i Somalia, har regjeringen innført nye overholdelsestiltak og endret sin anti-hvitvasking av penger og motfinansiering av terrorisme.",
+        "Trump sa på sosiale medier søndag at han snart vil signere en ordre som forhindrer pengeoverføringer, og hevder at pengene \"rutinemessig havner i hendene på kriminelle, terrorister og radikale jihadister\"."
+      ],
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg",
+      "localImage": "assets/news/26fd6cc6abb1ab.jpg",
+      "score": 15
     },
     {
       "id": "6b33835ffdeb1a",
@@ -64,49 +106,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/31a8f1fe-7758-3c34-8aba-e9f4e87b357e?fit=crop&h=675&upscale=true&w=1200&s=d07a757e031fdebad9d49c87621f366b1465c127",
       "localImage": "assets/news/6b33835ffdeb1a.jpg",
-      "score": 16
-    },
-    {
-      "id": "c86cd2c605357b",
-      "category": "Økonomi",
-      "published": "27.12. 15:11",
-      "publishedISO": "2026-12-27T15:11:09+01:00",
-      "title": "Alle spådde børsoppgang: Slik traff Wall Street",
-      "summary": "Wall Streets strateger traff godt med børsprognosene for 2026. Da Bloomberg undersøkte forventningene til 21 Wall Street-strateger i slutten av desember i fjor, var det ikke én eneste som spådde børsnedgang i 2026. Joachim Bernhardsen, sjefstrateg i Nordea, var selv blant optimistene ved inngangen til året. – Vi spådde også en solid oppgang på Wall Street, men oppgangen har kommet på en litt annen måte enn det vi ventet.",
-      "keyPoints": [
-        "Joachim Bernhardsen, sjefstrateg i Nordea, var selv blant optimistene ved inngangen til året. – Vi spådde også en solid oppgang på Wall Street, men oppgangen har kommet på en litt annen måte enn det vi ventet.",
-        "Da Bloomberg undersøkte forventningene til 21 Wall Street-strateger i slutten av desember i fjor, var det ikke én eneste som spådde børsnedgang i 2026.",
-        "Wall Streets strateger traff godt med børsprognosene for 2026.",
-        "Gobalt ligger inntjeningsveksten an til å bli rundt 35 prosent i 2026, mens den for selskapene i S&P 500-indeksen ligger an til å bli rundt 30 prosent, ifølge strategen. – De færreste, meg selv inkludert, hadde sett for seg en inntjeningsvekst på 35 prosent."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/3B6KeM/alle-spaadde-boersoppgang-slik-traff-wall-street",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/cbf5a4d2-d6fc-3350-8a4d-e80164e9630d?fit=crop&h=675&upscale=true&w=1200&s=255212773a0b217dcab66693c9f5fdbd081639e6",
-      "localImage": "assets/news/c86cd2c605357b.jpg",
-      "score": 15
-    },
-    {
-      "id": "c12b016761e7f5",
-      "category": "Norge",
-      "published": "27.12. 13:07",
-      "publishedISO": "2026-12-27T13:07:18+01:00",
-      "title": "Israel har angrepet Libanon to ganger det siste døgnet",
-      "summary": "Uttalelsen kommer etter at Israel har angrepet Libanon to ganger det siste døgnet. Israel og Hizbollah inngikk i sommer en våpenhvile etter at Hizbollah trakk Libanon inn i konflikten i Midtøsten. Angrepene mot Libanon er de første etter regjeringsskiftet i Israel, da Benjamin Netanyahu måtte gi fra seg makten til Gadi Eisenkot.",
-      "keyPoints": [
-        "Uttalelsen kommer etter at Israel har angrepet Libanon to ganger det siste døgnet.",
-        "Israel og Hizbollah inngikk i sommer en våpenhvile etter at Hizbollah trakk Libanon inn i konflikten i Midtøsten.",
-        "Angrepene mot Libanon er de første etter regjeringsskiftet i Israel, da Benjamin Netanyahu måtte gi fra seg makten til Gadi Eisenkot.",
-        "Tiden for å vente på at fienden angriper først er over, skriver Israels forsvarsminister Avigdor Lieberman på X søndag. – Vi vil operere på alle fronter for å forhindre at fiendene våre bygger opp sin styrke og kommer tilbake for å true Israel, sier han."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/israel-har-angrepet-libanon-to-ganger-det-siste-dognet-1537008",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/JbkYo_2L0xVxFTOjM6W8JQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.078)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8435))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829948281~hmac=9b52bd4a99bf11aa406412f88f70f25ab08d1cd756d201c4dab50ef85d74441a",
-      "localImage": "assets/news/c12b016761e7f5.jpg",
-      "score": 15
+      "score": 14
     },
     {
       "id": "3c01980fccc457",
@@ -127,91 +127,91 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/0e0178b3-a90f-3419-95a2-97ae9b1658e4?fit=crop&h=675&upscale=true&w=1200&s=08a2cbd751a4a10104ab1e605017d640bb2c7981",
       "localImage": "assets/news/3c01980fccc457.jpg",
+      "score": 14
+    },
+    {
+      "id": "2a249485a5ede6",
+      "category": "AI",
+      "published": "28.12. 04:37",
+      "publishedISO": "2026-12-28T04:37:58+01:00",
+      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+      "summary": "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale. Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion. Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
+      "keyPoints": [
+        "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale.",
+        "Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion.",
+        "Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
+        "Politiet i Singapore sa at Megaspeed er det syvende selskapet som blir siktet i landet som en del av etterforskningen som involverer Nvidia-brikker."
+      ],
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "localImage": "assets/news/2a249485a5ede6.jpg",
+      "score": 24
+    },
+    {
+      "id": "dbf85f7d4f4a50",
+      "category": "AI",
+      "published": "28.12. 01:20",
+      "publishedISO": "2026-12-28T01:20:31+01:00",
+      "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "Landets overbelastede domstoler har mer enn 50 millioner verserende saker som kan ta menneskelige dommere anslagsvis 300 år å jobbe gjennom i nåværende tempo. Innen tre år etter lanseringen har én av fire indiske domstoler begynt å bruke forskjellige versjoner av Adalat AIs løsninger. – Når det gjelder skala, er vi nå i 12 stater, som dekker nesten 6500 rettssaler, som er mer enn 25 % av Indias rettsvesen, sa Saxena til BBC. Domstoler som bruker verktøyet har også sett en økning på 33 % i antall saker som behandles – og 90 % av dommerne som Adalat AI undersøkte sa at tiden deres ble bedre brukt som et resultat av intervensjonene, la han til.",
+      "keyPoints": [
+        "Landets overbelastede domstoler har mer enn 50 millioner verserende saker som kan ta menneskelige dommere anslagsvis 300 år å jobbe gjennom i nåværende tempo.",
+        "Innen tre år etter lanseringen har én av fire indiske domstoler begynt å bruke forskjellige versjoner av Adalat AIs løsninger. – Når det gjelder skala, er vi nå i 12 stater, som dekker nesten 6500 rettssaler, som er mer enn 25 % av Indias rettsvesen, sa Saxena til BBC.",
+        "Domstoler som bruker verktøyet har også sett en økning på 33 % i antall saker som behandles – og 90 % av dommerne som Adalat AI undersøkte sa at tiden deres ble bedre brukt som et resultat av intervensjonene, la han til.",
+        "I 2023, støttet av University of Oxford og Massachusetts Institute of Technology (MIT), grunnla Utkarsh Saxena, en advokat, og Arghya Bhattacharya, en dataforsker, Adalat AI (Adalat betyr domstol på hindi) for å håndtere saksetterslep i indiske domstoler."
+      ],
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+      "localImage": "assets/news/dbf85f7d4f4a50.jpg",
       "score": 15
     },
     {
-      "id": "e13e2a85244c6a",
+      "id": "b53983fb452f79",
       "category": "Norge",
-      "published": "27.12. 22:04",
-      "publishedISO": "2026-12-27T22:04:24+01:00",
-      "title": "Støtten til vindkraft går ned",
-      "summary": "Støtten til vindkraftproduksjon på land har gått ned fra 65 prosent i 2018 til 34 prosent i 2026. Støtten til vindkraft til havs har generelt vært høyere enn støtten til vindkraft på land, men har gått ned over tid. Støtten gikk ned fra 72 prosent i 2018 til 41 prosent i 2026.",
+      "published": "28.12. 08:11",
+      "publishedISO": "2026-12-28T08:11:41+01:00",
+      "title": "USA har angrepet Cuba",
+      "summary": "Hvis Cuba foretar noen offensive trekk mot USA, vil et langt kraftigere og mer alvorlig angrep bli rettet mot dem. HAR ANGREPET: Donald Trump skriver i en uttalelse på Truth Social at USA har angrepet Cuba. USA advarer Cuba mot å svare militært på angrepet, noe Bye tror er nær umulig.",
       "keyPoints": [
-        "Støtten til vindkraft til havs har generelt vært høyere enn støtten til vindkraft på land, men har gått ned over tid.",
-        "Støtten til vindkraftproduksjon på land har gått ned fra 65 prosent i 2018 til 34 prosent i 2026.",
-        "CiCEROs klimaundersøkelse 2026 viser at befolkningens støtte til vindkraftutbygging har gått ned. – Den viser en nedgang i støtte til vindkraftutbygging både på land og til havs fra 2018 og til i dag, sier forsker ved CICERO Marianne Aasen.",
-        "Energiminister Terje Aasland (Ap) sier han er veldig opptatt av at vindkraftutbygging må gjøres sammen med kommunene, og ikke mot kommunenes vilje. – Vi må få opp et grunnlag for bedre utbygging av vindkraft i tiden framover, og få kommunene med på det, sier han."
+        "HAR ANGREPET: Donald Trump skriver i en uttalelse på Truth Social at USA har angrepet Cuba.",
+        "USA advarer Cuba mot å svare militært på angrepet, noe Bye tror er nær umulig.",
+        "Hvis Cuba foretar noen offensive trekk mot USA, vil et langt kraftigere og mer alvorlig angrep bli rettet mot dem.",
+        "USA er klar, villig og i stand til å hjelpe Cuba med å bli fritt, lykkelig og fremgangsrikt."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
+      "url": "https://www.nrk.no/artikkel/usa-har-angrepet-cuba-1537042",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/aMGO4mmkLQBMAYdO-kRvaw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.4623)%2C(func%3DoriginalHeight*0.2733)%2C(func%3DoriginalWidth*0.4219)%2C(func%3DoriginalHeight*0.3166))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829956234~hmac=359855595e87972c4c328e867735a38148e4cd4dc1160aa8878fe6151338f700",
-      "localImage": "assets/news/e13e2a85244c6a.jpg",
-      "score": 12
+      "image": "https://bilder.nrk.no/31HXMLgDCgVBMWmISb2RMw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8436))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829989096~hmac=e4caad9b2981ac1e4434cafbbe53bc9748acffa3a4f93a4659ae8371e55962f1",
+      "localImage": "assets/news/b53983fb452f79.jpg",
+      "score": 17
     },
     {
-      "id": "0fdb9027b84089",
+      "id": "88476127bd6420",
       "category": "Norge",
-      "published": "27.12. 21:37",
-      "publishedISO": "2026-12-27T21:37:23+01:00",
-      "title": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
-      "summary": "Foto: Sondre Dalaker «Vi kan tilby ein gratis bustad», stod det i stillingsutlysingane i tettstadane Vik og Måløy i Vestland. I haust var det berre sju søkjarar til politibetjentstillingar i politiditriktet Sogn og Fjordane. Dette er første gong politiet har prøvd å tilby gratis bustad for å få fleire søkjarar.",
+      "published": "27.12. 21:04",
+      "publishedISO": "2026-12-27T21:04:48+01:00",
+      "title": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
+      "summary": "Foto: Alexander Jansen / Drammen Live24 AS I dag har Norge rundt 200 brannvesen og like mange sjefer, i Finland har de kun 21 regionale brannvesen. Ny rapport om brannvesenet: Ikkje godt nok førebudd på kriser I noen få dager til leder Jan Helge Kaiser Vestfold interkommunale brannvesen IKS, som består av kommunene Holmestrand, Horten, Tønsberg og Færder. Det vil gjøre brannvesenet mer fleksibelt i større ulykker eller kriser, mener brannsjef Jan Helge Kaiser. – Det vi gjør nå, den går rett inn i løsningen som DSB anbefaler at justisdepartementet må styre inn mot.",
       "keyPoints": [
-        "Foto: Sondre Dalaker «Vi kan tilby ein gratis bustad», stod det i stillingsutlysingane i tettstadane Vik og Måløy i Vestland.",
-        "Dette er første gong politiet har prøvd å tilby gratis bustad for å få fleire søkjarar.",
-        "I haust var det berre sju søkjarar til politibetjentstillingar i politiditriktet Sogn og Fjordane.",
-        "Foto: Sigurd Steinum / NRK Justisministeren, Astri Aas-Hansen, vedgår at politiet har stått i ein vanskeleg ressurssituasjon over tid. – Derfor er vi ærlig om at 2027 blir eit svært krevjande år, der vi må vere førebudde på at stillingar blir ståande ledige, seier justisministeren i ein kommentar til NRK."
+        "Det vil gjøre brannvesenet mer fleksibelt i større ulykker eller kriser, mener brannsjef Jan Helge Kaiser. – Det vi gjør nå, den går rett inn i løsningen som DSB anbefaler at justisdepartementet må styre inn mot.",
+        "Ny rapport om brannvesenet: Ikkje godt nok førebudd på kriser I noen få dager til leder Jan Helge Kaiser Vestfold interkommunale brannvesen IKS, som består av kommunene Holmestrand, Horten, Tønsberg og Færder.",
+        "Foto: Alexander Jansen / Drammen Live24 AS I dag har Norge rundt 200 brannvesen og like mange sjefer, i Finland har de kun 21 regionale brannvesen.",
+        "Fullmaktsregel for fred, krise og krig: Gi staten tydelig lovhjemmel til å styre oppgavene og ressursene til brannvesenet under store kriser."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463",
+      "url": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/XqTt4OkxBAjVoB-gKwZ04g?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829956229~hmac=8766a0a9ef0ab89a11b87960d2c95cc442bad56296a3f4f2f60ce70a0a2a5a8c",
-      "localImage": "assets/news/0fdb9027b84089.jpg",
-      "score": 12
-    },
-    {
-      "id": "982ce7c17b21ca",
-      "category": "Norge",
-      "published": "27.12. 19:38",
-      "publishedISO": "2026-12-27T19:38:34+01:00",
-      "title": "Ny studie: Kvar femte bilførar i alvorlege ulykker er ruspåverka",
-      "summary": "Bilførarar som hamnar i alvorlege ulykker har ofte mykje alkohol eller sløvande medisinar i blodet. Foto: Javier Ernesto Auris Chavez / NRK Hovudfunn: Ein stor norsk studie viser at éin av fem bilførarar i alvorlege trafikkulykker har mykje alkohol, sløvande medisinar eller narkotika i blodet ved innlegging. Trafikkulykker utgjer om lag halvparten av alle alvorlege ulykker i Noreg.",
-      "keyPoints": [
-        "Foto: Javier Ernesto Auris Chavez / NRK Hovudfunn: Ein stor norsk studie viser at éin av fem bilførarar i alvorlege trafikkulykker har mykje alkohol, sløvande medisinar eller narkotika i blodet ved innlegging.",
-        "Bilførarar som hamnar i alvorlege ulykker har ofte mykje alkohol eller sløvande medisinar i blodet.",
-        "Trafikkulykker utgjer om lag halvparten av alle alvorlege ulykker i Noreg.",
-        "Foto: Javier Ernesto Auris Chavez / NRK Alkohol er det vanlegaste rusmiddelet og blei påvist hos kvar tiande skadde førar."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/xVnOrdHsZU5kvSFcK8DP2Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829948270~hmac=3fd02f71bddf776f6965c174f374754c8621c844c7d7afe9b1485d024d6797ca",
-      "localImage": "assets/news/982ce7c17b21ca.jpg",
-      "score": 12
-    },
-    {
-      "id": "16611d4ac6eb66",
-      "category": "Norge",
-      "published": "27.12. 00:31",
-      "publishedISO": "2026-12-27T00:31:05+01:00",
-      "title": "Demonstrasjonar mot Israels nye regjering",
-      "summary": "Protestane mot Israels nye regjering heldt fram i Tel Aviv laurdag kveld etter oppmoding frå Nethanyahu. VASSKANONAR: Ein demonstrant står i mot vasskanonen frå politiet under protestar mot Irsaels nye regjering i Tel Aviv laurdag kveld 26. desember 2026 Foto: JACK GUEZ / JACK GUEZ / AFP / NTB Fleire tusen demonstrantar sperra fleire gater i Israels nest største by. Foto: Shir Torem / Shir Torem / Reuters / NTB Eide: – Nå er den mest ekstreme regjeringa i Israels historie gått av Laurdag føremiddag oppmoda israels tidlegare statsminister Benjamin Netanyahu til protestar mot den nye regjeringa i landet.",
-      "keyPoints": [
-        "VASSKANONAR: Ein demonstrant står i mot vasskanonen frå politiet under protestar mot Irsaels nye regjering i Tel Aviv laurdag kveld 26. desember 2026 Foto: JACK GUEZ / JACK GUEZ / AFP / NTB Fleire tusen demonstrantar sperra fleire gater i Israels nest største by.",
-        "Protestane mot Israels nye regjering heldt fram i Tel Aviv laurdag kveld etter oppmoding frå Nethanyahu.",
-        "Foto: Shir Torem / Shir Torem / Reuters / NTB Eide: – Nå er den mest ekstreme regjeringa i Israels historie gått av Laurdag føremiddag oppmoda israels tidlegare statsminister Benjamin Netanyahu til protestar mot den nye regjeringa i landet.",
-        "Demonstrantar og politi i gatene i Tel Aviv laurdag kveld Foto: Ilan Rosenberg / Reuters / NTB Han la i videoen til at protestane vil halde fram «til den nye regjeringa fell», men oppmoda til fredelege demonstrasjonar. – Ikkje løft handa mot politiet."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/Dmd2xymBS3uKXGa1JKx1_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0788)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8421))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829948402~hmac=cab87ddd2858a57462875eee06f102e513602b19b0a659edfcc9d2bd79c1e1d3",
-      "localImage": "assets/news/16611d4ac6eb66.jpg",
-      "score": 12
+      "image": "https://bilder.nrk.no/YcsSt09NXgNC-OGJLJORoQ?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829978608~hmac=d50f09bc262cbe660b783829dbc9bcaa6336a2a9da1dbfb736db05d99c6da1ed",
+      "localImage": "assets/news/88476127bd6420.jpg",
+      "score": 15
     }
   ]
 }
