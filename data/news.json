@@ -1,29 +1,8 @@
 {
-  "updatedAt": "28.12.2026 kl. 22:01",
-  "updatedISO": "2026-12-28T22:01:59.090174+01:00",
+  "updatedAt": "29.12.2026 kl. 04:37",
+  "updatedISO": "2026-12-29T04:37:29.586117+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
-    {
-      "id": "692696ef3799ff",
-      "category": "Nord-Norge",
-      "published": "27.12. 17:32",
-      "publishedISO": "2026-12-27T17:32:53+01:00",
-      "title": "Uvær delte landet i to",
-      "summary": "Søndag ettermiddag var E6 over Saltfjellet stengt i flere timer på grunn av kraftig vind og dårlig sikt. Veien ble gjenåpnet like etter klokka 21.30, ifølge Statens vegvesen Også omkjøringsmuligheten, fylkesvei 17, var stengt på grunn av innstilt ferge mellom Jektvik og Kilboghamn. Fra søndag ettermiddag er det ventet sørvestlig liten og periodevis stiv kuling i sør, etter hvert også i nord.",
-      "keyPoints": [
-        "Veien ble gjenåpnet like etter klokka 21.30, ifølge Statens vegvesen Også omkjøringsmuligheten, fylkesvei 17, var stengt på grunn av innstilt ferge mellom Jektvik og Kilboghamn.",
-        "Søndag ettermiddag var E6 over Saltfjellet stengt i flere timer på grunn av kraftig vind og dårlig sikt.",
-        "Fra søndag ettermiddag er det ventet sørvestlig liten og periodevis stiv kuling i sør, etter hvert også i nord.",
-        "Foto: Statens Vegvesen Det neste døgnet er det ventet et ufyselig vær flere steder i Nordland."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/uvar-delte-landet-i-to-1537030",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/uBOVv3ezSRc9zyH5ePH2gQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830015559~hmac=a12c05664ebc89449bac0b2ebba398d0f21528b7f2c92536b4f9ea527c3f1b40",
-      "localImage": "assets/news/692696ef3799ff.jpg",
-      "score": 12
-    },
     {
       "id": "30d0d0934be34a",
       "category": "Norge",
@@ -41,19 +20,61 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/trump-vil-ikke-signere-brikkelov-mot-kina-1537035",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/FqrRuzYZkgpLNz8yQAMNPA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0692)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8616))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830015494~hmac=098d9aab4292415527094a29535d6a54be94bcc2d79ee1602ed4975e51a241dc",
+      "image": "https://bilder.nrk.no/FqrRuzYZkgpLNz8yQAMNPA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0692)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8616))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830048777~hmac=37a9137f905465a8596d09bf8fc74803bd59ad41c76fce2f1bd1d30c7b492cbb",
       "localImage": "assets/news/30d0d0934be34a.webp",
+      "score": 16
+    },
+    {
+      "id": "9674ed0788967b",
+      "category": "Verden",
+      "published": "28.12. 13:07",
+      "publishedISO": "2026-12-28T13:07:00+01:00",
+      "title": "Cuba strike: Havana witnesses on drones and explosions",
+      "summary": "To personer i Havana har beskrevet å høre og se droner etter at USAs president Donald Trump sa at USA hadde utført et «presisjonsangrep» på en cubansk militærbase. Den cubanske regjeringen har sagt at angrepet er i strid med internasjonal lov – og legger til at det var «fullstendig uberettiget». «Alle våknet»: Vitner i Havana sier de så droner og kjente eksplosjoner. Video, 00:00:44'Alle våknet': Vitner i Havana sier de så droner og følte eksplosjoner Up Next.",
+      "keyPoints": [
+        "Video, 00:00:44'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions Up Next.",
+        "To personer i Havana har beskrevet å høre og se droner etter at USAs president Donald Trump sa at USA hadde utført et «presisjonsangrep» på en cubansk militærbase.",
+        "Meanwhile, a woman described seeing drones diving downwards before hearing explosions.",
+        "Video, 00:01:00Cubanske dronebilder delt av amerikanske 'underwhelming' - analytiker Hvorfor har USA satt i gang et angrep på Cuba?"
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
+      "localImage": "assets/news/9674ed0788967b.jpg",
+      "score": 14
+    },
+    {
+      "id": "4034fd543b0899",
+      "category": "USA",
+      "published": "29.12. 03:51",
+      "publishedISO": "2026-12-29T03:51:30+01:00",
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "summary": "Da president Donald Trump satte i gang et angrep mot Cuba over natten, har han nok en gang gamblet om at han kan påtvinge sin vilje gjennom militær makt. Men hva Trump ønsker på Cuba er uklart, og hans begrunnelse for angrepet kan være enda vanskeligere å selge til en forsiktig amerikansk offentlighet enn hans krig med Iran. Cubas president Miguel Diaz-Canel og USAs president Donald Trump Det er uklart om Trump tror den første streiken vil være nok til å styrte det cubanske regimet, eller om han ville være villig til å opprettholde en langsiktig militær operasjon mot landet.",
+      "keyPoints": [
+        "Cubas president Miguel Diaz-Canel og USAs president Donald Trump Det er uklart om Trump tror den første streiken vil være nok til å styrte det cubanske regimet, eller om han ville være villig til å opprettholde en langsiktig militær operasjon mot landet.",
+        "Da president Donald Trump satte i gang et angrep mot Cuba over natten, har han nok en gang gamblet om at han kan påtvinge sin vilje gjennom militær makt.",
+        "Men hva Trump ønsker på Cuba er uklart, og hans begrunnelse for angrepet kan være enda vanskeligere å selge til en forsiktig amerikansk offentlighet enn hans krig med Iran.",
+        "Det Trump sa mandag var at streiken mot Cuba var nødvendig fordi øynasjonen utgjorde en nasjonal sikkerhetstrussel mot USA."
+      ],
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/4034fd543b0899.jpg",
       "score": 17
     },
     {
-      "id": "2f63c12c88e174",
+      "id": "3db29b48e69660",
       "category": "Økonomi",
       "published": "28.12. 15:31",
       "publishedISO": "2026-12-28T15:31:14+01:00",
-      "title": "Wall Street faller etter USAs angrep på Cuba",
-      "summary": "Slik går det med de toneangivende indeksene rundt klokken 20.30: Det er bred nedgang på USA-børsene, etter at USA natt til mandag gjennomførte et militært angrep mot Cuba. USAs president Donald Trump bekrefter på Truth Social at amerikanske styrker har gjennomført et presisjonsangrep mot Cuba. Han truer med kraftigere angrep hvis Cuba slår tilbake, men sier til Politico at USA er villig til dialog. – Vi ønsker frihet.",
+      "title": "Nedgang Wall Street på etter USAs angrep på Cuba",
+      "summary": "Slik gikk det med de toneangivende indeksene: Det er bred nedgang på USA-børsene, etter at USA natt til mandag gjennomførte et militært angrep mot Cuba. USAs president Donald Trump bekrefter på Truth Social at amerikanske styrker har gjennomført et presisjonsangrep mot Cuba. Han truer med kraftigere angrep hvis Cuba slår tilbake, men sier til Politico at USA er villig til dialog. – Vi ønsker frihet.",
       "keyPoints": [
-        "Slik går det med de toneangivende indeksene rundt klokken 20.30: Det er bred nedgang på USA-børsene, etter at USA natt til mandag gjennomførte et militært angrep mot Cuba.",
+        "Slik gikk det med de toneangivende indeksene: Det er bred nedgang på USA-børsene, etter at USA natt til mandag gjennomførte et militært angrep mot Cuba.",
         "USAs president Donald Trump bekrefter på Truth Social at amerikanske styrker har gjennomført et presisjonsangrep mot Cuba.",
         "Han truer med kraftigere angrep hvis Cuba slår tilbake, men sier til Politico at USA er villig til dialog. – Vi ønsker frihet.",
         "Målet skal ha vært et militæranlegg og et marineverft i havnen i Havanna, der cubanske myndigheter angivelig har produsert, satt sammen og testet angrepsdroner. – Angrepet vårt mot Cuba var fullstendig vellykket, og alle offensive våpen, som det var mange av, er eliminert og ødelagt, skriver Trump."
@@ -63,8 +84,8 @@
       "url": "https://e24.no/boers-og-finans/i/r8W6o3/wall-street-faller-etter-usas-angrep-paa-cuba",
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/ab72150e-cd83-31d9-9ed2-924ccf43ed77?fit=crop&h=675&upscale=true&w=1200&s=c0fa2f37206d408add4bbd6f277d13efb05c53da",
-      "localImage": "assets/news/2f63c12c88e174.jpg",
-      "score": 23
+      "localImage": "assets/news/3db29b48e69660.jpg",
+      "score": 22
     },
     {
       "id": "e1c95b052edd9f",
@@ -85,7 +106,49 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/d9aef7eb-4354-3ff0-9158-5a59d017bde6?fit=crop&h=675&upscale=true&w=1200&s=b7d3379379eab998e492ce3c4c36b067f0567db4",
       "localImage": "assets/news/e1c95b052edd9f.png",
-      "score": 19
+      "score": 17
+    },
+    {
+      "id": "2a249485a5ede6",
+      "category": "AI",
+      "published": "28.12. 04:37",
+      "publishedISO": "2026-12-28T04:37:58+01:00",
+      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+      "summary": "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale. Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion. Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
+      "keyPoints": [
+        "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale.",
+        "Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion.",
+        "Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
+        "Politiet i Singapore sa at Megaspeed er det syvende selskapet som blir siktet i landet som en del av etterforskningen som involverer Nvidia-brikker."
+      ],
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "localImage": "assets/news/2a249485a5ede6.jpg",
+      "score": 21
+    },
+    {
+      "id": "1cff1b0166ff2a",
+      "category": "AI",
+      "published": "29.12. 02:44",
+      "publishedISO": "2026-12-29T02:44:59+01:00",
+      "title": "VR-briller, Xboxs Project Helix og 116-tommers TV-er – fem dingser å se etter i 2027",
+      "summary": "Her er bare fem gadgets som skal lanseres i 2027, sammen med noen store forventede kunngjøringer, og hvorfor de kan være den neste store tingen. Xboxs administrerende direktør Asha Sharma avslørte til BBC på Gamescom 2026 at Xboxs Project Helix ville være en \"familie av enheter\" Microsoft utvikler sin neste generasjons Xbox, kodenavnet Project Helix, som er designet for å spille både konsoll- og PC-spill. I et august-intervju med BBC, ekstern, beskrev Xbox-sjef Asha Sharma Project Helix som en \"familie av enheter\", og legger vekt på ryktene om at en Xbox-håndholdt også kan være i arbeid.",
+      "keyPoints": [
+        "Xboxs administrerende direktør Asha Sharma avslørte til BBC på Gamescom 2026 at Xboxs Project Helix ville være en \"familie av enheter\" Microsoft utvikler sin neste generasjons Xbox, kodenavnet Project Helix, som er designet for å spille både konsoll- og PC-spill.",
+        "Her er bare fem gadgets som skal lanseres i 2027, sammen med noen store forventede kunngjøringer, og hvorfor de kan være den neste store tingen.",
+        "I et august-intervju med BBC, ekstern, beskrev Xbox-sjef Asha Sharma Project Helix som en \"familie av enheter\", og legger vekt på ryktene om at en Xbox-håndholdt også kan være i arbeid.",
+        "Andrew Bosworth, leder for Reality Labs hos Meta, bruker firmaets kommende VR-briller Fra smarte briller til spillkonsoller, 2027 ser ut til å bli nok et bumper-år for gadget-fans."
+      ],
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/566d/live/72dc7640-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+      "localImage": "assets/news/1cff1b0166ff2a.jpg",
+      "score": 17
     },
     {
       "id": "8eba63a2556abc",
@@ -106,7 +169,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/2b5de4a8-f3c2-3361-bbde-8e3194138bba?fit=crop&h=675&upscale=true&w=1200&s=df78d3ea527e074f76a4b6e383a22d44e4992478",
       "localImage": "assets/news/8eba63a2556abc.jpg",
-      "score": 17
+      "score": 16
     },
     {
       "id": "f1e6c0d1ef4f3a",
@@ -125,9 +188,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/trump-etter-angrepet-pa-cuba-usa-er-klare-til-a-ga-til-angrep-igjen-1537084",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/sajCMsfVxyOZcnH5Ng-Ypg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830022151~hmac=feb5379e99ef791a22669ca85a8386ccf54abf0f560ec14b1c82d4364af6cbdb",
+      "image": "https://bilder.nrk.no/sajCMsfVxyOZcnH5Ng-Ypg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830048759~hmac=5f08b020542afaaf995fb39c5206c298a00332e6a53b81aceb1f8b9ed4cf341b",
       "localImage": "assets/news/f1e6c0d1ef4f3a.jpg",
-      "score": 16
+      "score": 15
     },
     {
       "id": "0b6410b9d8ba47",
@@ -146,72 +209,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/dette-vet-vi-om-cubas-vapen-1537054",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/BygFrm_3coFTzfSMUpD45w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1161)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.7677))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830015469~hmac=47bfe887cb9962c606d2521ea64e65f178501abcd744e48e0d5f7f769fe72d4a",
+      "image": "https://bilder.nrk.no/BygFrm_3coFTzfSMUpD45w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1161)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.7677))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830048775~hmac=c4f26b2b2b01d78ad0ea39ca3a0f2bcd4f36dc51adc088f54bcea61d5b6e91cb",
       "localImage": "assets/news/0b6410b9d8ba47.jpg",
-      "score": 16
-    },
-    {
-      "id": "0fac70f8c805a1",
-      "category": "Norge",
-      "published": "28.12. 21:23",
-      "publishedISO": "2026-12-28T21:23:08+01:00",
-      "title": "Demonstranter samles over hele verden etter angrepet på Cuba",
-      "summary": "Angrepet både hylles og fordømmes i flere store byer verden rundt. Foto: ANDREAS SOLARO / AFP / NTB Flere steder i verden har det vært store demonstrasjoner i USAs angrep på Cuba. Utenfor ambassaden i Roma vifter demonstranter med cubanske flagg og bilder av tidligere kommunistleder på Cuba, Fidel Castro. – Bomber i Havana kan ikke gravlegge Epstein-dokumentene, står det skrevet på en av plakatene.",
-      "keyPoints": [
-        "Foto: ANDREAS SOLARO / AFP / NTB Flere steder i verden har det vært store demonstrasjoner i USAs angrep på Cuba.",
-        "Angrepet både hylles og fordømmes i flere store byer verden rundt.",
-        "Utenfor ambassaden i Roma vifter demonstranter med cubanske flagg og bilder av tidligere kommunistleder på Cuba, Fidel Castro. – Bomber i Havana kan ikke gravlegge Epstein-dokumentene, står det skrevet på en av plakatene.",
-        "Foto: Hilda Lishaugen Nyfløt / NRK Samtidig frykter han nå at regimet på Cuba kommer til å stramme grepet og arrestere flere i opposisjonen. – Etter angrepet vil regimet trappe opp undertrykkelsen."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/demonstranter-samles-over-hele-verden-etter-angrepet-pa-cuba-1537100",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/oERQyC_Hfdp-u0zOhZGhqQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830027394~hmac=fb8491394ade247c97c2b13cb740198fcb541ee8278350aa6e30220276edfd32",
-      "localImage": "assets/news/0fac70f8c805a1.jpg",
-      "score": 13
-    },
-    {
-      "id": "1d63f9e2eebe85",
-      "category": "Økonomi",
-      "published": "28.12. 20:54",
-      "publishedISO": "2026-12-28T20:54:33+01:00",
-      "title": "Oslo-politiet: – Ønsker å etterforske flere bedragerier",
-      "summary": "Fungerende påtaleleder Per Thomas Omholt i Oslo politidistrikt sier oppklaringsprosenten deres på bedragerisaker så langt i årtil og med november er på 14 prosent, mens den generelle oppklaringsprosenten i Oslo er på 33,6 prosent. – Det er ikke noen tvil om at det politiet ønsker seg er mer ressurser og tilgjengelig personell til både etterforskning og påtale for å kunne etterforske flere bedragerisaker. Han tror økningen kommer at det har blitt mulig å anmelde bedragerier digitalt, men også at det er flere digitale bedragerier. Justisminister Astri Aas-Hansen sier til E24 at hun ønsker at flere bedragerisaker oppklares i Norge. – Økningen i antall saker som henlegges på grunn av manglende saksbehandlingskapasitet er en utvikling som må tas på alvor, sier hun.",
-      "keyPoints": [
-        "Fungerende påtaleleder Per Thomas Omholt i Oslo politidistrikt sier oppklaringsprosenten deres på bedragerisaker så langt i årtil og med november er på 14 prosent, mens den generelle oppklaringsprosenten i Oslo er på 33,6 prosent. – Det er ikke noen tvil om at det politiet ønsker seg er mer ressurser og tilgjengelig personell til både etterforskning og påtale for å kunne etterforske flere bedragerisaker.",
-        "Justisminister Astri Aas-Hansen sier til E24 at hun ønsker at flere bedragerisaker oppklares i Norge. – Økningen i antall saker som henlegges på grunn av manglende saksbehandlingskapasitet er en utvikling som må tas på alvor, sier hun.",
-        "Han tror økningen kommer at det har blitt mulig å anmelde bedragerier digitalt, men også at det er flere digitale bedragerier.",
-        "Omholt sier oppdaterte tall fra distriktet, til og med november, viser at det så langt i år er anmeldt rundt 7.000 bedragerierAlle typer bedragerier - også mindre bedragerier , som er en økning på 28 prosent fra samme periode de to årene før."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/dJmpXj/oslo-politiet-oensker-aa-etterforske-flere-bedragerier",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/efadb454-9901-3d14-822a-d1d22962940f?fit=crop&h=675&upscale=true&w=1200&s=8f4e802f053f6a85b3c9cea9cb77313376b8c971",
-      "localImage": "assets/news/1d63f9e2eebe85.jpg",
-      "score": 13
-    },
-    {
-      "id": "005a3431485854",
-      "category": "Norge",
-      "published": "28.12. 20:44",
-      "publishedISO": "2026-12-28T20:44:11+01:00",
-      "title": "KI gjør feil i legejournaler: – En god venn med dårlige sider",
-      "summary": "KI-verktøy lagde alvorlige feil i nær 12 prosent av journalene etter samtaler mellom lege og pasient. Foto: Per-Kåre Sandbakk / NRK – Det er som en god venn som også har noen dårlige sider som man bør være klar over. Generelt gjaldt dette viktige opplysninger som medisiner, doser, vekt, aktuelt sted på kroppen og oppfølgingstidspunkt. – Mennesker gjør feil, teknologi gjør feil.",
-      "keyPoints": [
-        "Foto: Per-Kåre Sandbakk / NRK – Det er som en god venn som også har noen dårlige sider som man bør være klar over.",
-        "KI-verktøy lagde alvorlige feil i nær 12 prosent av journalene etter samtaler mellom lege og pasient.",
-        "Generelt gjaldt dette viktige opplysninger som medisiner, doser, vekt, aktuelt sted på kroppen og oppfølgingstidspunkt. – Mennesker gjør feil, teknologi gjør feil.",
-        "Det er funnet alvorlige feil etter at Sørlandet sykehus testet ut KI i journalføringen på poliklinikker for kreft, psykiatri, øre-nese-hals og ortopedi."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/ki-gjor-feil-i-legejournaler-en-god-venn-med-darlige-sider-1536825",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/F2Mj3AJHBVlmPri7u081cA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0003)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9995))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830023055~hmac=dc6435db774abda3a52cee811ecd7958f25ed7882bb0b90934d804e122d3423d",
-      "localImage": "assets/news/005a3431485854.webp",
-      "score": 13
+      "score": 15
     }
   ]
 }
