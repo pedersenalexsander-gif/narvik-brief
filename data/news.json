@@ -1,28 +1,28 @@
 {
-  "updatedAt": "30.12.2026 kl. 08:23",
-  "updatedISO": "2026-12-30T08:23:50.654707+01:00",
+  "updatedAt": "30.12.2026 kl. 16:29",
+  "updatedISO": "2026-12-30T16:29:23.624367+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "0104c072829d4e",
+      "id": "82a7e85ee95f6a",
       "category": "Nord-Norge",
-      "published": "29.12. 18:56",
-      "publishedISO": "2026-12-29T18:56:21+01:00",
-      "title": "Åtvarar om regelkaos: – Staten skvisar kommunane",
-      "summary": "Dei to Ap-toppane hadde merka seg det tydelege bodskapet frå kommunane i landet: Omfanget av lovfesta normer, øyremerkte tilskot, nye rettar og statlege pålegg struper handlingsrommet til kommunane. Men trass i dette, opplever kommunane at det motsette har skjedd. – Vi kan ikkje halde fram sånn, seier styreleiar Gunn Marit Helgesen i kommuneorganisasjonen KS til NRK. – Når vi veit at éin av tre kommunar går med negativt driftsresultat, og vi manglar folk, så er ikkje dette berekraftig over tid, seier ho. Meiner kommunane druknar i regelkaos: – Må gå i oss sjølve På Sortland i Vesterålen har dottera til Lise Finden, Leonora, lenge gledd seg til å få sin eigen heim.",
+      "published": "30.12. 14:45",
+      "publishedISO": "2026-12-30T14:45:37+01:00",
+      "title": "Mann gikk berserk på Nav-kontor: – Han var veldig sint",
+      "summary": "Ifølge politiet har en mann knust en dør på Nav i Narvik etter å ha vært svært utagerende. Fremme på stedet kom politiet i kontakt med en mann som var svært verbalt utagerende. Politiet snakker med dem og undersøker hva som var bakgrunnen for hendelsen. – Han var veldig sint da vi kom til stedet, men hvorfor han var så sint vet vi ikke. – Nei, det er ikke så ofte, men det skjer jo fra tid til annen at det er noen som ikke er helt fornøyd med forholdene.",
       "keyPoints": [
-        "Meiner kommunane druknar i regelkaos: – Må gå i oss sjølve På Sortland i Vesterålen har dottera til Lise Finden, Leonora, lenge gledd seg til å få sin eigen heim.",
-        "Men trass i dette, opplever kommunane at det motsette har skjedd. – Vi kan ikkje halde fram sånn, seier styreleiar Gunn Marit Helgesen i kommuneorganisasjonen KS til NRK. – Når vi veit at éin av tre kommunar går med negativt driftsresultat, og vi manglar folk, så er ikkje dette berekraftig over tid, seier ho.",
-        "Dei to Ap-toppane hadde merka seg det tydelege bodskapet frå kommunane i landet: Omfanget av lovfesta normer, øyremerkte tilskot, nye rettar og statlege pålegg struper handlingsrommet til kommunane.",
-        "Ap-toppane Lene Vågslid og Tuva Moflag varsla kamp mot for stor statleg detaljstyring av kommunane for to år sidan."
+        "Politiet snakker med dem og undersøker hva som var bakgrunnen for hendelsen. – Han var veldig sint da vi kom til stedet, men hvorfor han var så sint vet vi ikke. – Nei, det er ikke så ofte, men det skjer jo fra tid til annen at det er noen som ikke er helt fornøyd med forholdene.",
+        "Ifølge politiet har en mann knust en dør på Nav i Narvik etter å ha vært svært utagerende.",
+        "Fremme på stedet kom politiet i kontakt med en mann som var svært verbalt utagerende.",
+        "Han ble påsatt håndjern og kjørt i arrest, sier operasjonsleder Thomas Jarnæs Coe til NRK."
       ],
       "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/atvarar-om-regelkaos-staten-skvisar-kommunane-1535427",
+      "url": "https://www.nrk.no/artikkel/mann-gikk-berserk-pa-nav-kontor-han-var-veldig-sint-1537257",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/UxM2ZlYWMwF3pWBY1dlZXw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830144881~hmac=c5e3c9cce28a385ede6da1a3263cc5efca8e894f0176096d176cce4bdbf1c08a",
-      "localImage": "assets/news/0104c072829d4e.jpg",
-      "score": 15
+      "image": "https://bilder.nrk.no/DPYTJ9AN581xlT9tP-SOeA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1209)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.7591))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830174735~hmac=0858b53efb2c77345e58f7855ec8e6f55a71826656dbfb41beffadb5cd48e0c2",
+      "localImage": "assets/news/82a7e85ee95f6a.jpg",
+      "score": 13
     },
     {
       "id": "fe5ccf62dbd9ec",
@@ -41,9 +41,156 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/ErCTkdrxQENgW4eeqPx6ow?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0749)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8501))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830150887~hmac=7a64e84b8f86ca54c2dd3ec37a4552dad05742b20c5f311121db5efb65efddb7",
+      "image": "https://bilder.nrk.no/ErCTkdrxQENgW4eeqPx6ow?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0749)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8501))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830174738~hmac=60114d851890135c347d6a590fab50a974bbd37cd1c3d774ce770eac0cc80ec4",
       "localImage": "assets/news/fe5ccf62dbd9ec.jpg",
-      "score": 17
+      "score": 15
+    },
+    {
+      "id": "737dfbb1742706",
+      "category": "Verden",
+      "published": "30.12. 08:34",
+      "publishedISO": "2026-12-30T08:34:28+01:00",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "summary": "Se: Trump sier at utenriksminister Marco Rubio har \"ekstremt gode samtaler\" med Cubas president Donald Trump har sagt at USA kommuniserer regelmessig med cubanske tjenestemenn, to dager etter amerikanske angrep på øya som har vakt voldsom internasjonal kritikk. Trump sa utenriksminister Marco Rubio hadde «ekstremt gode samtaler» med cubanske personer på «daglig basis, timebasis». Han sa at Rubio ville diskutere amerikanske vilkår, uten å gi ytterligere detaljer. \"Vi ønsker å se et fritt Cuba,\" sa Trump, og la til at det \"kommer til å skje - forhåpentligvis raskt\". «Hvis det ikke er raskt, spiller det ingen rolle.",
+      "keyPoints": [
+        "Se: Trump sier at utenriksminister Marco Rubio har \"ekstremt gode samtaler\" med Cubas president Donald Trump har sagt at USA kommuniserer regelmessig med cubanske tjenestemenn, to dager etter amerikanske angrep på øya som har vakt voldsom internasjonal kritikk.",
+        "Trump sa utenriksminister Marco Rubio hadde «ekstremt gode samtaler» med cubanske personer på «daglig basis, timebasis».",
+        "He said Rubio would discuss US terms, without giving further details. \"We want to see a free Cuba,\" Trump said, adding it is \"going to happen – hopefully quickly\". \"If it's not quickly, it doesn't matter.",
+        "Under et møte med latinamerikanske ledere som er en del av den USA-ledede Shield of the Americas-koalisjonen, sa Trump at Cuba bevæpnet og bevæpnet angrepsdroner, og sammenlignet dem med de som ble brukt av Ukraina."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/737dfbb1742706.jpg",
+      "score": 16
+    },
+    {
+      "id": "13b8b0d0ee1ad8",
+      "category": "USA",
+      "published": "30.12. 00:54",
+      "publishedISO": "2026-12-30T00:54:28+01:00",
+      "title": "Hvordan folk på Cuba har det etter amerikanske streiker",
+      "summary": "BBC har snakket med cubanere i hovedstaden Havana for å finne ut noen av deres syn på angrepet. \"Det må være forandring\" og \"De vil ødelegge oss\" - Hvordan folk på Cuba føler seg etter amerikanske streiker. Video, 00:01:00'There must be change' og 'They want to destroy us' - Hvordan folk på Cuba føler seg etter at USA slår Up Next. «Slutt å være en bølle»: Amerikanere protesterer over natten mot Cuba-streikene. Video, 00:01:07'Slutt å være en mobber': Amerikanere protesterer over natten mot Cuba-angrep Hvordan reagerer Kina på amerikanske angrep på Cuba?",
+      "keyPoints": [
+        "Video, 00:01:00'There must be change' og 'They want to destroy us' - Hvordan folk på Cuba føler seg etter at USA slår Up Next. «Slutt å være en bølle»: Amerikanere protesterer over natten mot Cuba-streikene.",
+        "BBC har snakket med cubanere i hovedstaden Havana for å finne ut noen av deres syn på angrepet. \"Det må være forandring\" og \"De vil ødelegge oss\" - Hvordan folk på Cuba føler seg etter amerikanske streiker.",
+        "Video, 00:01:25How is China reacting to US strikes on Cuba?",
+        "Video, 00:01:04Bomber og avbrutt bånd: Hva skjer etter USAs angrep på Cuba?"
+      ],
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2b30/live/abf89570-03d1-11f2-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/13b8b0d0ee1ad8.jpg",
+      "score": 14
+    },
+    {
+      "id": "6a47856b1d7068",
+      "category": "Økonomi",
+      "published": "30.12. 15:30",
+      "publishedISO": "2026-12-30T15:30:49+01:00",
+      "title": "Nølende start på Wall Street: Venter rentesignaler",
+      "summary": "Slik går det med de toneangivende indeksene rundt 16.00 norsk tid: Det er årets nest siste handelsdag på Wall Street. Håpet om et såkalt «julenisse-rally» har falmet etter nedgang både mandag og tirsdag. – Vi er i årets siste handelsuke, og så langt har både julenissen og børsoppgangen han noen ganger har med seg, uteblitt, sier sjefsanalytiker Tim Waterer i KCM Trade til Bloomberg. Wall Street preges av spenning rundt rentesignaler fra den amerikanske sentralbanken (Fed).",
+      "keyPoints": [
+        "Slik går det med de toneangivende indeksene rundt 16.00 norsk tid: Det er årets nest siste handelsdag på Wall Street.",
+        "Wall Street preges av spenning rundt rentesignaler fra den amerikanske sentralbanken (Fed).",
+        "Håpet om et såkalt «julenisse-rally» har falmet etter nedgang både mandag og tirsdag. – Vi er i årets siste handelsuke, og så langt har både julenissen og børsoppgangen han noen ganger har med seg, uteblitt, sier sjefsanalytiker Tim Waterer i KCM Trade til Bloomberg.",
+        "I desember ble renten satt opp til intervallet 4,0–4,25 prosent, som forventet av markedet. – Vi har fortsatt sterk inntjeningsvekst, både i USA og utenfor."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/pMpzEG/wall-street-aapner-opp-venter-rentesignaler",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/1e9f1e64-5497-3d27-b42e-b0ecfce98ce6?fit=crop&h=675&upscale=true&w=1200&s=68f9f71d3e6f1e18887689cfab32e92883a6947a",
+      "localImage": "assets/news/6a47856b1d7068.jpg",
+      "score": 20
+    },
+    {
+      "id": "1696ba37e6300f",
+      "category": "Økonomi",
+      "published": "30.12. 09:01",
+      "publishedISO": "2026-12-30T09:01:27+01:00",
+      "title": "Børsfesten bremser: – Overraskende store bevegelser",
+      "summary": "Julerallyet bremser opp i det børsen snur ned på det som er årets siste handelsdag onsdag. Porteføljeforvalter globale aksjer i Holberg-fondene. – Det er riktig observert, man ser egentlig overraskende store bevegelser, og det gir selvfølgelig muligheter for oss, sier Jeremiassen til E24. Bevegelser på 3–4 prosent er ikke nok til å gjøre store endringer, sier Jeremiassen.",
+      "keyPoints": [
+        "Porteføljeforvalter globale aksjer i Holberg-fondene. – Det er riktig observert, man ser egentlig overraskende store bevegelser, og det gir selvfølgelig muligheter for oss, sier Jeremiassen til E24.",
+        "Bevegelser på 3–4 prosent er ikke nok til å gjøre store endringer, sier Jeremiassen.",
+        "Julerallyet bremser opp i det børsen snur ned på det som er årets siste handelsdag onsdag.",
+        "Porteføljeforvalter Harald Jeremiassen i Holberg-fondene, som har ansvar for globale aksjer, påpeker at det er store svingninger i det året avsluttes, og der nyttår er milepæl for årsavkastningen."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/vkOLb5/boersfesten-fortsetter",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/95d7edc1-6538-3cb2-a3c5-4ae015d213cd?fit=crop&h=675&upscale=true&w=1200&s=037f6dd61bc14f649e3ef67d849a3a2f779a0394",
+      "localImage": "assets/news/1696ba37e6300f.jpg",
+      "score": 19
+    },
+    {
+      "id": "2a249485a5ede6",
+      "category": "AI",
+      "published": "28.12. 04:37",
+      "publishedISO": "2026-12-28T04:37:58+01:00",
+      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+      "summary": "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale. Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion. Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
+      "keyPoints": [
+        "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale.",
+        "Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion.",
+        "Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
+        "Politiet i Singapore sa at Megaspeed er det syvende selskapet som blir siktet i landet som en del av etterforskningen som involverer Nvidia-brikker."
+      ],
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "localImage": "assets/news/2a249485a5ede6.jpg",
+      "score": 14
+    },
+    {
+      "id": "98267cf173d4a4",
+      "category": "Økonomi",
+      "published": "30.12. 10:42",
+      "publishedISO": "2026-12-30T10:42:45+01:00",
+      "title": "Bilimportrush i Drammen: – Historisk",
+      "summary": "Drammen Havn, som tar imot de aller fleste biler i Norge, tok imot over 170.000 biler i år. – Det historisk høye volumet har satt et betydelig press på det samlede logistikksystemet, spesielt inn mot nyttår, sier Arne Fosen, havnedirektør i Drammen Havn, i en uttalelse. 171.000 biler ble tatt imot ved Drammen Havn i år, en oppgang på 16 prosent fra i fjor, viser havnens ferske årsoversikt. Drammen Havn viser til hva 171.000 importerte biler på et år utgjør: 19 biler hver time, hele døgnet, året rundt.",
+      "keyPoints": [
+        "Drammen Havn, som tar imot de aller fleste biler i Norge, tok imot over 170.000 biler i år. – Det historisk høye volumet har satt et betydelig press på det samlede logistikksystemet, spesielt inn mot nyttår, sier Arne Fosen, havnedirektør i Drammen Havn, i en uttalelse.",
+        "171.000 biler ble tatt imot ved Drammen Havn i år, en oppgang på 16 prosent fra i fjor, viser havnens ferske årsoversikt.",
+        "Drammen Havn viser til hva 171.000 importerte biler på et år utgjør: 19 biler hver time, hele døgnet, året rundt.",
+        "Oktober ble årets travleste måned, med 19269 biler, ifølge Drammen Havn."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/naeringsliv/i/4Ez2pG/bilimportrush-i-drammen-historisk",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/51f8991d-3c6b-31af-a966-36acf9a5e81f?fit=crop&h=675&upscale=true&w=1200&s=692e7c7a0d41ffae57b72ef9ed562a4b12ce0e19",
+      "localImage": "assets/news/98267cf173d4a4.jpg",
+      "score": 16
+    },
+    {
+      "id": "5ccbabc55277ce",
+      "category": "Norge",
+      "published": "30.12. 01:31",
+      "publishedISO": "2026-12-30T01:31:00+01:00",
+      "title": "Angrep mot Ukraina kort tid før våpenhvile",
+      "summary": "Angrepet startet rundt klokken 00.15 lokal tid, da fire ballistiske missiler traff hovedstaden, ifølge avisen. Ukrainas redningstjeneste har lagt ut dette bildet som skal vise skader på en bygning i Kyiv etter et russisk angrep natt til onsdag Foto: Ukrainsk redningstjeneste / Telegram Samtidig meldes det om ukrainske droneangrep mot Kursk-regionen i Russland. Foto: Efrem Lukatsky / AP / NTB 223 gruvearbeidere ble fanget under jorden uten strøm etter et russisk angrep mot byen Kryvyj Rih, Zelenskyjs hjemby.",
+      "keyPoints": [
+        "Angrepet startet rundt klokken 00.15 lokal tid, da fire ballistiske missiler traff hovedstaden, ifølge avisen.",
+        "Ukrainas redningstjeneste har lagt ut dette bildet som skal vise skader på en bygning i Kyiv etter et russisk angrep natt til onsdag Foto: Ukrainsk redningstjeneste / Telegram Samtidig meldes det om ukrainske droneangrep mot Kursk-regionen i Russland.",
+        "Foto: Efrem Lukatsky / AP / NTB 223 gruvearbeidere ble fanget under jorden uten strøm etter et russisk angrep mot byen Kryvyj Rih, Zelenskyjs hjemby.",
+        "Det statlige strømselskapet Ukrenergo opplyser onsdag at nattens angrep førte til nødutkoblinger av strømmen i Kyiv og ni andre regioner."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/angrep-mot-ukraina-kort-tid-for-vapenhvile-1537205",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/J3WfqPP8Y6BLG11NpmRS7g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8439))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830174740~hmac=afd75224f1325e17fabfe7bca666cec6b87e6edeba685a1c029b5500c79fbb8d",
+      "localImage": "assets/news/5ccbabc55277ce.jpg",
+      "score": 15
     },
     {
       "id": "2c1b322ddba51b",
@@ -64,154 +211,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/c00464b8-5ae3-3579-8f57-4a667cbc1451?fit=crop&h=675&upscale=true&w=1200&s=45b44f197c9065fc2bb342db032e95006af60d78",
       "localImage": "assets/news/2c1b322ddba51b.jpg",
-      "score": 16
-    },
-    {
-      "id": "3db29b48e69660",
-      "category": "Økonomi",
-      "published": "28.12. 15:31",
-      "publishedISO": "2026-12-28T15:31:14+01:00",
-      "title": "Nedgang Wall Street på etter USAs angrep på Cuba",
-      "summary": "Slik gikk det med de toneangivende indeksene: Det er bred nedgang på USA-børsene, etter at USA natt til mandag gjennomførte et militært angrep mot Cuba. USAs president Donald Trump bekrefter på Truth Social at amerikanske styrker har gjennomført et presisjonsangrep mot Cuba. Han truer med kraftigere angrep hvis Cuba slår tilbake, men sier til Politico at USA er villig til dialog. – Vi ønsker frihet.",
-      "keyPoints": [
-        "Slik gikk det med de toneangivende indeksene: Det er bred nedgang på USA-børsene, etter at USA natt til mandag gjennomførte et militært angrep mot Cuba.",
-        "USAs president Donald Trump bekrefter på Truth Social at amerikanske styrker har gjennomført et presisjonsangrep mot Cuba.",
-        "Han truer med kraftigere angrep hvis Cuba slår tilbake, men sier til Politico at USA er villig til dialog. – Vi ønsker frihet.",
-        "Målet skal ha vært et militæranlegg og et marineverft i havnen i Havanna, der cubanske myndigheter angivelig har produsert, satt sammen og testet angrepsdroner. – Angrepet vårt mot Cuba var fullstendig vellykket, og alle offensive våpen, som det var mange av, er eliminert og ødelagt, skriver Trump."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/r8W6o3/wall-street-faller-etter-usas-angrep-paa-cuba",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/ab72150e-cd83-31d9-9ed2-924ccf43ed77?fit=crop&h=675&upscale=true&w=1200&s=c0fa2f37206d408add4bbd6f277d13efb05c53da",
-      "localImage": "assets/news/3db29b48e69660.jpg",
-      "score": 16
-    },
-    {
-      "id": "5ccbabc55277ce",
-      "category": "Norge",
-      "published": "30.12. 01:31",
-      "publishedISO": "2026-12-30T01:31:00+01:00",
-      "title": "Angrep mot Ukraina kort tid før våpenhvile",
-      "summary": "Angrepet startet rundt klokken 00.15 lokal tid, ifølge avisen. Ukrainas redningstjeneste har lagt ut dette bildet som skal vise skader på en bygning i Kyiv etter et russisk angrep natt til onsdag Foto: Ukrainsk redningstjeneste / Telegram Volodymyr Zelenskyj uttalte i går at Russland planlegger et større angrep før en nyttårsvåpenhvile trer i kraft onsdag kveld. – Natten og morgendagen, frem til nyttårsvåpenhvilen, kan bli veldig vanskelig, skriver Zelenskyj. Den andre av tre planlagte våpenhviler trer i kraft klokken 22 norsk tid og varer i 48 timer.",
-      "keyPoints": [
-        "Ukrainas redningstjeneste har lagt ut dette bildet som skal vise skader på en bygning i Kyiv etter et russisk angrep natt til onsdag Foto: Ukrainsk redningstjeneste / Telegram Volodymyr Zelenskyj uttalte i går at Russland planlegger et større angrep før en nyttårsvåpenhvile trer i kraft onsdag kveld. – Natten og morgendagen, frem til nyttårsvåpenhvilen, kan bli veldig vanskelig, skriver Zelenskyj.",
-        "Angrepet startet rundt klokken 00.15 lokal tid, ifølge avisen.",
-        "Den andre av tre planlagte våpenhviler trer i kraft klokken 22 norsk tid og varer i 48 timer.",
-        "223 gruvearbeidere har blitt fanget under jorden uten strøm etter et russisk angrep mot byen Kryvyj Rih, Zelenskyjs hjemby."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/angrep-mot-ukraina-kort-tid-for-vapenhvile-1537205",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/J3WfqPP8Y6BLG11NpmRS7g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8439))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830150530~hmac=373f3f2dc3114310853a26eefd02550f07e32fe0bcb5672dadb58c0a4a579d5c",
-      "localImage": "assets/news/5ccbabc55277ce.jpg",
-      "score": 16
-    },
-    {
-      "id": "eb59d426da39cf",
-      "category": "Nord-Norge",
-      "published": "29.12. 15:54",
-      "publishedISO": "2026-12-29T15:54:50+01:00",
-      "title": "Luftforsvarets kampfly rykket ut mer enn dobbelt så mye i 2026",
-      "summary": "Norske kampfly har så langt i år rykket ut på 91 hurtigoppdrag, mot 41 i fjor. Forsvarets F-35-fly har rykket ut 91 ganger i 2025, noe som er mer enn en dobling fra i fjor. Forsvarets F-35-fly har så langt i år rykket ut på 91 QRA-oppdrag, der 112 fly ble identifisert.",
-      "keyPoints": [
-        "Forsvarets F-35-fly har rykket ut 91 ganger i 2025, noe som er mer enn en dobling fra i fjor.",
-        "Norske kampfly har så langt i år rykket ut på 91 hurtigoppdrag, mot 41 i fjor.",
-        "Forsvarets F-35-fly har så langt i år rykket ut på 91 QRA-oppdrag, der 112 fly ble identifisert.",
-        "Tirsdag delte Forsvaret at de hittil i år har rykket ut på 91 såkalte QRA-oppdrag."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/luftforsvarets-kampfly-rykket-ut-mer-enn-dobbelt-sa-mye-i-2026-1537184",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/6nyJs1gJZQaG3oLahULwTA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.844))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830142821~hmac=5b52db18a4cdfcf9cc70617b7617a6c9a732a4f02251e7f5525a7889eab36143",
-      "localImage": "assets/news/eb59d426da39cf.jpg",
-      "score": 14
-    },
-    {
-      "id": "555cd1520e4b22",
-      "category": "Norge",
-      "published": "30.12. 05:17",
-      "publishedISO": "2026-12-30T05:17:23+01:00",
-      "title": "Storm (17) pendlar med heile familien til Tyskland: – Ein ofrar jo mykje",
-      "summary": "Storm Gjerdrum (17) har tatt ein veg svært få nordmenn har vald før han. Heile oppveksten har Emil (19) og Storm vore drivande oppteken med racing. Foto: Privat Racing har alltid vore ein samlingsplattform for familien. – Det er jo mykje glede i det.",
-      "keyPoints": [
-        "Storm Gjerdrum (17) har tatt ein veg svært få nordmenn har vald før han.",
-        "Foto: Privat Racing har alltid vore ein samlingsplattform for familien. – Det er jo mykje glede i det.",
-        "Heile oppveksten har Emil (19) og Storm vore drivande oppteken med racing.",
-        "TOSPANN: Veslebror Storm og storebror Emil har følgd kvarandre tett gjennom heile livet."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/storm-17-pendlar-med-heile-familien-til-tyskland-ein-ofrar-jo-mykje-1534025",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/OdEHNotRHadY5IURGs0wgQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.2929)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.4142))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830141396~hmac=33d888b74af6ea96e402c144f30642e9eb41300455191aba333113808b42a919",
-      "localImage": "assets/news/555cd1520e4b22.webp",
-      "score": 13
-    },
-    {
-      "id": "bd1052909f2928",
-      "category": "Økonomi",
-      "published": "29.12. 12:28",
-      "publishedISO": "2026-12-29T12:28:22+01:00",
-      "title": "Oppsagt to dager før jul: – Krevende marked",
-      "summary": "To dager før julaften ble det åpnet konkurs i GH Gulv AS ved Sør-Rogaland tingrett, ifølge en kunngjøring i Brønnøysundregistrene. Bostyrer Flemming Karlsen opplyser at det var 14 ansatte ved konkursåpning, som alle ble oppsagt 22. desember. Advokat i Stavangeradvokatene – kontorfellesskap. – Styret har oppgitt likviditetsproblemer over tid, og et krevende marked som årsaker til konkursen, sier Karlsen til E24.",
-      "keyPoints": [
-        "Advokat i Stavangeradvokatene – kontorfellesskap. – Styret har oppgitt likviditetsproblemer over tid, og et krevende marked som årsaker til konkursen, sier Karlsen til E24.",
-        "Bostyrer Flemming Karlsen opplyser at det var 14 ansatte ved konkursåpning, som alle ble oppsagt 22. desember.",
-        "To dager før julaften ble det åpnet konkurs i GH Gulv AS ved Sør-Rogaland tingrett, ifølge en kunngjøring i Brønnøysundregistrene.",
-        "GH Gulv hadde driftsinntekter på over 24 millioner kroner i 2025, opp fra rundt 19 millioner kroner året før, og som var nær toppåret i 2022 da omsetningen var på 25,6 millioner kroner, ifølge proff.no."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/naeringsliv/i/8PBdxE/oppsagt-to-dager-foer-jul-krevende-marked",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/6f8b37f1-e4e9-3913-8237-2ea4b1d9237d?fit=crop&h=675&upscale=true&w=1200&s=94cf552a0cbbb05532f37fb43ca2cd0709f7e446",
-      "localImage": "assets/news/bd1052909f2928.jpg",
-      "score": 13
-    },
-    {
-      "id": "0107e715fcdddb",
-      "category": "Økonomi",
-      "published": "29.12. 08:11",
-      "publishedISO": "2026-12-29T08:11:09+01:00",
-      "title": "Dro inn hundretusener på Cuba-angrepet",
-      "summary": "Minst 61 nyopprettede kontoer la inn veddemål på en militær konflikt mellom USA og Cuba rett før det amerikanske angrepet, ifølge BetInt, skriver Wall Street Journal. Mens en annen av kontoene tjente rundt 10.000 dollar, dro de fleste inn flere hundre prosent på å sette penger på et amerikansk angrep, ifølge Wall Street Journal. Selv om Donald Trump har hintet til at et militært angrep på Cuba kan finne sted, var oddsen på Polymarket under 20 prosent før angrepet.",
-      "keyPoints": [
-        "Mens en annen av kontoene tjente rundt 10.000 dollar, dro de fleste inn flere hundre prosent på å sette penger på et amerikansk angrep, ifølge Wall Street Journal.",
-        "Minst 61 nyopprettede kontoer la inn veddemål på en militær konflikt mellom USA og Cuba rett før det amerikanske angrepet, ifølge BetInt, skriver Wall Street Journal.",
-        "Selv om Donald Trump har hintet til at et militært angrep på Cuba kan finne sted, var oddsen på Polymarket under 20 prosent før angrepet.",
-        "En av kontoene, med brukernavnet «nuttyosprey0105», satte 5.000 dollar på et amerikansk angrep rett etter at den ble opprettet forrige uke."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/internasjonal-oekonomi/i/wd8lO5/dro-inn-hundretusener-like-foer-cuba-angrepet",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/69dc8da1-955b-3452-9667-f60a26fb74c6?fit=crop&h=675&upscale=true&w=1200&s=fda8408776e5f0054921af219c994a9b718dc4f7",
-      "localImage": "assets/news/0107e715fcdddb.jpg",
-      "score": 13
-    },
-    {
-      "id": "048e925b435d75",
-      "category": "Norge",
-      "published": "29.12. 22:26",
-      "publishedISO": "2026-12-29T22:26:24+01:00",
-      "title": "Slik gjorde Magnus Carlsen sjakk til «big business»",
-      "summary": "ROMJULSSJAKK: Magnus Carlsen spiller som vanlig VM i hurtig- og lynsjakk i romjula. Foto: Rafal Oleksiewicz/FIDE Skandalene gjør Magnus Carlsen enda større, innrømmer hans mangeårige manager Espen Agdestein. Gjennom selskapet Magnuschess (der Magnus Carlsen eier 85 prosent og faren Henrik Carlsen eier 15 prosent) har det vært et samlet resultat de siste ti årene på rundt 275 millioner kroner.",
-      "keyPoints": [
-        "Foto: Rafal Oleksiewicz/FIDE Skandalene gjør Magnus Carlsen enda større, innrømmer hans mangeårige manager Espen Agdestein.",
-        "Gjennom selskapet Magnuschess (der Magnus Carlsen eier 85 prosent og faren Henrik Carlsen eier 15 prosent) har det vært et samlet resultat de siste ti årene på rundt 275 millioner kroner.",
-        "ROMJULSSJAKK: Magnus Carlsen spiller som vanlig VM i hurtig- og lynsjakk i romjula.",
-        "Foto: Ole Kristian Strøm / NRK – Hvor mye er merkevaren Magnus Carlsen verdt nå?"
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/slik-gjorde-magnus-carlsen-sjakk-til-big-business-1535902",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/szmpMt0UzotlP-TP-desrw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8436))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830147414~hmac=e5a55eca29f93405ced78e3c072111367df8c06fe5da63c0f2795788f23b551b",
-      "localImage": "assets/news/048e925b435d75.webp",
-      "score": 12
+      "score": 15
     }
   ]
 }
