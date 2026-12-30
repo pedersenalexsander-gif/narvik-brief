@@ -1,6 +1,6 @@
 {
-  "updatedAt": "30.12.2026 kl. 16:29",
-  "updatedISO": "2026-12-30T16:29:23.624367+01:00",
+  "updatedAt": "30.12.2026 kl. 22:38",
+  "updatedISO": "2026-12-30T22:38:03.666434+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,7 +22,7 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/DPYTJ9AN581xlT9tP-SOeA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1209)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.7591))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830174735~hmac=0858b53efb2c77345e58f7855ec8e6f55a71826656dbfb41beffadb5cd48e0c2",
       "localImage": "assets/news/82a7e85ee95f6a.jpg",
-      "score": 13
+      "score": 12
     },
     {
       "id": "fe5ccf62dbd9ec",
@@ -41,13 +41,34 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/ErCTkdrxQENgW4eeqPx6ow?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0749)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8501))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830174738~hmac=60114d851890135c347d6a590fab50a974bbd37cd1c3d774ce770eac0cc80ec4",
+      "image": "https://bilder.nrk.no/ErCTkdrxQENgW4eeqPx6ow?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0749)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8501))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830174736~hmac=97b904a3123be0f2ac44577fba453be29a833fc2528ca4bb73eb6c65733466de",
       "localImage": "assets/news/fe5ccf62dbd9ec.jpg",
-      "score": 15
+      "score": 14
+    },
+    {
+      "id": "a96256ad65c21e",
+      "category": "Verden",
+      "published": "30.12. 22:03",
+      "publishedISO": "2026-12-30T22:03:27+01:00",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "En våpenhvile mellom Moskva og Kiev har trådt i kraft og skal vare frem til kvelden 1. januar. En første 48 timers våpenhvile fant sted forrige uke 24. og 25. desember, og holdt stort sett uten store brudd. Russland og Ukraina gjennomfører dødelige angrep før nyttår våpenhvile Ukrainere i \"plaget by\" ser livet snudd av russiske angrep Hva vi vet om Ukrainas nye ballistiske missil",
+      "keyPoints": [
+        "En våpenhvile mellom Moskva og Kiev har trådt i kraft og skal vare frem til kvelden 1. januar.",
+        "Russland og Ukraina gjennomfører dødelige angrep før nyttår våpenhvile Ukrainere i \"plaget by\" ser livet snudd av russiske angrep Hva vi vet om Ukrainas nye ballistiske missil",
+        "En første 48 timers våpenhvile fant sted forrige uke 24. og 25. desember, og holdt stort sett uten store brudd.",
+        "Noen ukrainere begynner imidlertid å stille spørsmål ved fordelene disse våpenhvilene kan gi – 48 timer med relativ ro, som følge av dager med mer intense angrep. «Vi var i fred til jul», sa Myroslava Terychna, 18, men så snart våpenhvilen var over, «startet de bombingen igjen». – Jeg vet ikke hvordan jeg skal håpe på det beste."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "localImage": "assets/news/a96256ad65c21e.jpg",
+      "score": 17
     },
     {
       "id": "737dfbb1742706",
-      "category": "Verden",
+      "category": "USA",
       "published": "30.12. 08:34",
       "publishedISO": "2026-12-30T08:34:28+01:00",
       "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
@@ -58,97 +79,34 @@
         "He said Rubio would discuss US terms, without giving further details. \"We want to see a free Cuba,\" Trump said, adding it is \"going to happen – hopefully quickly\". \"If it's not quickly, it doesn't matter.",
         "Under et møte med latinamerikanske ledere som er en del av den USA-ledede Shield of the Americas-koalisjonen, sa Trump at Cuba bevæpnet og bevæpnet angrepsdroner, og sammenlignet dem med de som ble brukt av Ukraina."
       ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
       "summaryMethod": "local-extractive",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
       "localImage": "assets/news/737dfbb1742706.jpg",
-      "score": 16
+      "score": 15
     },
     {
-      "id": "13b8b0d0ee1ad8",
-      "category": "USA",
-      "published": "30.12. 00:54",
-      "publishedISO": "2026-12-30T00:54:28+01:00",
-      "title": "Hvordan folk på Cuba har det etter amerikanske streiker",
-      "summary": "BBC har snakket med cubanere i hovedstaden Havana for å finne ut noen av deres syn på angrepet. \"Det må være forandring\" og \"De vil ødelegge oss\" - Hvordan folk på Cuba føler seg etter amerikanske streiker. Video, 00:01:00'There must be change' og 'They want to destroy us' - Hvordan folk på Cuba føler seg etter at USA slår Up Next. «Slutt å være en bølle»: Amerikanere protesterer over natten mot Cuba-streikene. Video, 00:01:07'Slutt å være en mobber': Amerikanere protesterer over natten mot Cuba-angrep Hvordan reagerer Kina på amerikanske angrep på Cuba?",
-      "keyPoints": [
-        "Video, 00:01:00'There must be change' og 'They want to destroy us' - Hvordan folk på Cuba føler seg etter at USA slår Up Next. «Slutt å være en bølle»: Amerikanere protesterer over natten mot Cuba-streikene.",
-        "BBC har snakket med cubanere i hovedstaden Havana for å finne ut noen av deres syn på angrepet. \"Det må være forandring\" og \"De vil ødelegge oss\" - Hvordan folk på Cuba føler seg etter amerikanske streiker.",
-        "Video, 00:01:25How is China reacting to US strikes on Cuba?",
-        "Video, 00:01:04Bomber og avbrutt bånd: Hva skjer etter USAs angrep på Cuba?"
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2b30/live/abf89570-03d1-11f2-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/13b8b0d0ee1ad8.jpg",
-      "score": 14
-    },
-    {
-      "id": "6a47856b1d7068",
-      "category": "Økonomi",
-      "published": "30.12. 15:30",
-      "publishedISO": "2026-12-30T15:30:49+01:00",
-      "title": "Nølende start på Wall Street: Venter rentesignaler",
-      "summary": "Slik går det med de toneangivende indeksene rundt 16.00 norsk tid: Det er årets nest siste handelsdag på Wall Street. Håpet om et såkalt «julenisse-rally» har falmet etter nedgang både mandag og tirsdag. – Vi er i årets siste handelsuke, og så langt har både julenissen og børsoppgangen han noen ganger har med seg, uteblitt, sier sjefsanalytiker Tim Waterer i KCM Trade til Bloomberg. Wall Street preges av spenning rundt rentesignaler fra den amerikanske sentralbanken (Fed).",
-      "keyPoints": [
-        "Slik går det med de toneangivende indeksene rundt 16.00 norsk tid: Det er årets nest siste handelsdag på Wall Street.",
-        "Wall Street preges av spenning rundt rentesignaler fra den amerikanske sentralbanken (Fed).",
-        "Håpet om et såkalt «julenisse-rally» har falmet etter nedgang både mandag og tirsdag. – Vi er i årets siste handelsuke, og så langt har både julenissen og børsoppgangen han noen ganger har med seg, uteblitt, sier sjefsanalytiker Tim Waterer i KCM Trade til Bloomberg.",
-        "I desember ble renten satt opp til intervallet 4,0–4,25 prosent, som forventet av markedet. – Vi har fortsatt sterk inntjeningsvekst, både i USA og utenfor."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/pMpzEG/wall-street-aapner-opp-venter-rentesignaler",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/1e9f1e64-5497-3d27-b42e-b0ecfce98ce6?fit=crop&h=675&upscale=true&w=1200&s=68f9f71d3e6f1e18887689cfab32e92883a6947a",
-      "localImage": "assets/news/6a47856b1d7068.jpg",
-      "score": 20
-    },
-    {
-      "id": "1696ba37e6300f",
+      "id": "8dd8ad0654f66b",
       "category": "Økonomi",
       "published": "30.12. 09:01",
       "publishedISO": "2026-12-30T09:01:27+01:00",
-      "title": "Børsfesten bremser: – Overraskende store bevegelser",
-      "summary": "Julerallyet bremser opp i det børsen snur ned på det som er årets siste handelsdag onsdag. Porteføljeforvalter globale aksjer i Holberg-fondene. – Det er riktig observert, man ser egentlig overraskende store bevegelser, og det gir selvfølgelig muligheter for oss, sier Jeremiassen til E24. Bevegelser på 3–4 prosent er ikke nok til å gjøre store endringer, sier Jeremiassen.",
+      "title": "Oslo Børs steg 30 prosent: – Blir ikke et like bra år",
+      "summary": "Flere shippingaksjer fortsatte oppgangen på Oslo Børs onsdag etter markant oppgang tirsdag. Mens de toneangivende Wall Street-indeksene S&P 500 og Nasdaq er opp henholdsvis 7,86 og 7,2 prosent hittil i år, endte hovedindeksen på Oslo Børs opp 29,79 prosent. – Så lenge det er tosifret (avkastning, journ.anm.), så er det vanligvis et godt år. Forvalteren påpeker også at fondene hans skiller seg ut fra andre, ved å ha en kortere horisont, der timing blir veldig viktig, med taktisk allokering mer som et makrodrevet hedgefond, ifølge ham selv. – Vi tror ikke det blir et like bra år (på Oslo Børs, journ.anm.) neste år som inneværende.",
       "keyPoints": [
-        "Porteføljeforvalter globale aksjer i Holberg-fondene. – Det er riktig observert, man ser egentlig overraskende store bevegelser, og det gir selvfølgelig muligheter for oss, sier Jeremiassen til E24.",
-        "Bevegelser på 3–4 prosent er ikke nok til å gjøre store endringer, sier Jeremiassen.",
-        "Julerallyet bremser opp i det børsen snur ned på det som er årets siste handelsdag onsdag.",
-        "Porteføljeforvalter Harald Jeremiassen i Holberg-fondene, som har ansvar for globale aksjer, påpeker at det er store svingninger i det året avsluttes, og der nyttår er milepæl for årsavkastningen."
+        "Forvalteren påpeker også at fondene hans skiller seg ut fra andre, ved å ha en kortere horisont, der timing blir veldig viktig, med taktisk allokering mer som et makrodrevet hedgefond, ifølge ham selv. – Vi tror ikke det blir et like bra år (på Oslo Børs, journ.anm.) neste år som inneværende.",
+        "Mens de toneangivende Wall Street-indeksene S&P 500 og Nasdaq er opp henholdsvis 7,86 og 7,2 prosent hittil i år, endte hovedindeksen på Oslo Børs opp 29,79 prosent. – Så lenge det er tosifret (avkastning, journ.anm.), så er det vanligvis et godt år.",
+        "Flere shippingaksjer fortsatte oppgangen på Oslo Børs onsdag etter markant oppgang tirsdag.",
+        "Børsens shipping-indeks endte opp over 6,4 prosent årets siste uke, og 111,26 prosent hittil i 2026: Storebrand-forvalter Olav Chen påpeker at det har vært uvanlig store sprik mellom norske og amerikanske aksjer i år."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
       "url": "https://e24.no/boers-og-finans/i/vkOLb5/boersfesten-fortsetter",
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/95d7edc1-6538-3cb2-a3c5-4ae015d213cd?fit=crop&h=675&upscale=true&w=1200&s=037f6dd61bc14f649e3ef67d849a3a2f779a0394",
-      "localImage": "assets/news/1696ba37e6300f.jpg",
-      "score": 19
-    },
-    {
-      "id": "2a249485a5ede6",
-      "category": "AI",
-      "published": "28.12. 04:37",
-      "publishedISO": "2026-12-28T04:37:58+01:00",
-      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
-      "summary": "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale. Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion. Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
-      "keyPoints": [
-        "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale.",
-        "Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion.",
-        "Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
-        "Politiet i Singapore sa at Megaspeed er det syvende selskapet som blir siktet i landet som en del av etterforskningen som involverer Nvidia-brikker."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-      "localImage": "assets/news/2a249485a5ede6.jpg",
-      "score": 14
+      "localImage": "assets/news/8dd8ad0654f66b.jpg",
+      "score": 18
     },
     {
       "id": "98267cf173d4a4",
@@ -169,28 +127,49 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/51f8991d-3c6b-31af-a966-36acf9a5e81f?fit=crop&h=675&upscale=true&w=1200&s=692e7c7a0d41ffae57b72ef9ed562a4b12ce0e19",
       "localImage": "assets/news/98267cf173d4a4.jpg",
-      "score": 16
+      "score": 15
     },
     {
-      "id": "5ccbabc55277ce",
-      "category": "Norge",
-      "published": "30.12. 01:31",
-      "publishedISO": "2026-12-30T01:31:00+01:00",
-      "title": "Angrep mot Ukraina kort tid før våpenhvile",
-      "summary": "Angrepet startet rundt klokken 00.15 lokal tid, da fire ballistiske missiler traff hovedstaden, ifølge avisen. Ukrainas redningstjeneste har lagt ut dette bildet som skal vise skader på en bygning i Kyiv etter et russisk angrep natt til onsdag Foto: Ukrainsk redningstjeneste / Telegram Samtidig meldes det om ukrainske droneangrep mot Kursk-regionen i Russland. Foto: Efrem Lukatsky / AP / NTB 223 gruvearbeidere ble fanget under jorden uten strøm etter et russisk angrep mot byen Kryvyj Rih, Zelenskyjs hjemby.",
+      "id": "2a249485a5ede6",
+      "category": "AI",
+      "published": "28.12. 04:37",
+      "publishedISO": "2026-12-28T04:37:58+01:00",
+      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+      "summary": "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale. Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion. Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
       "keyPoints": [
-        "Angrepet startet rundt klokken 00.15 lokal tid, da fire ballistiske missiler traff hovedstaden, ifølge avisen.",
-        "Ukrainas redningstjeneste har lagt ut dette bildet som skal vise skader på en bygning i Kyiv etter et russisk angrep natt til onsdag Foto: Ukrainsk redningstjeneste / Telegram Samtidig meldes det om ukrainske droneangrep mot Kursk-regionen i Russland.",
-        "Foto: Efrem Lukatsky / AP / NTB 223 gruvearbeidere ble fanget under jorden uten strøm etter et russisk angrep mot byen Kryvyj Rih, Zelenskyjs hjemby.",
-        "Det statlige strømselskapet Ukrenergo opplyser onsdag at nattens angrep førte til nødutkoblinger av strømmen i Kyiv og ni andre regioner."
+        "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale.",
+        "Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion.",
+        "Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
+        "Politiet i Singapore sa at Megaspeed er det syvende selskapet som blir siktet i landet som en del av etterforskningen som involverer Nvidia-brikker."
       ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/angrep-mot-ukraina-kort-tid-for-vapenhvile-1537205",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/J3WfqPP8Y6BLG11NpmRS7g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8439))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830174740~hmac=afd75224f1325e17fabfe7bca666cec6b87e6edeba685a1c029b5500c79fbb8d",
-      "localImage": "assets/news/5ccbabc55277ce.jpg",
-      "score": 15
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "localImage": "assets/news/2a249485a5ede6.jpg",
+      "score": 12
+    },
+    {
+      "id": "78dc4bd5c216c9",
+      "category": "Verden",
+      "published": "30.12. 19:33",
+      "publishedISO": "2026-12-30T19:33:47+01:00",
+      "title": "Ukrainere håper på pusterom før nyttår våpenhvile",
+      "summary": "Ukrainere håper på pusterom før nyttår våpenhvile. Video, 00:01:12 Ukrainere håper på pusterom før nyttårsvåpenhvilen Up Next. Video, 00:01:25'Tausheten skremmer oss': Våpenhvile gir ukrainere urolig julero. Dødelig streik i Kiev skader hjem og skole før våpenhvilen.",
+      "keyPoints": [
+        "Ukrainere håper på pusterom før nyttår våpenhvile.",
+        "Video, 00:01:25'Tausheten skremmer oss': Våpenhvile gir ukrainere urolig julero. Dødelig streik i Kiev skader hjem og skole før våpenhvilen.",
+        "Dette kommer ettersom en to-dagers våpenhvile skal tre i kraft for å markere det nye året.",
+        "Video, 00:01:11Dødelig streik på Kiev skader hjem og skole før våpenhvilen Cuba burde ha «demokrati for enhver pris», sier Fidel Castros eksildatter til BBC."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/78dc4bd5c216c9.jpg",
+      "score": 17
     },
     {
       "id": "2c1b322ddba51b",
@@ -211,7 +190,28 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/c00464b8-5ae3-3579-8f57-4a667cbc1451?fit=crop&h=675&upscale=true&w=1200&s=45b44f197c9065fc2bb342db032e95006af60d78",
       "localImage": "assets/news/2c1b322ddba51b.jpg",
-      "score": 15
+      "score": 14
+    },
+    {
+      "id": "cf9458bab3d7f3",
+      "category": "Norge",
+      "published": "30.12. 22:15",
+      "publishedISO": "2026-12-30T22:15:33+01:00",
+      "title": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
+      "summary": "Det er stengt for togtrafikk mellom Moelv og Lillehammer som følge av en feil på sporet. Pressevakt Steinar Olsen sier til Adresseavisen at ett tog i hver retning er rammet av skinnebruddet. Den samlede lengde av verdens jernbaner var i 2015 beregnet til drøyt 1 millioner km. (SNL) Er du der det skjer eller vet noe vi burde vite?",
+      "keyPoints": [
+        "Det er stengt for togtrafikk mellom Moelv og Lillehammer som følge av en feil på sporet.",
+        "Pressevakt Steinar Olsen sier til Adresseavisen at ett tog i hver retning er rammet av skinnebruddet.",
+        "Den samlede lengde av verdens jernbaner var i 2015 beregnet til drøyt 1 millioner km. (SNL) Er du der det skjer eller vet noe vi burde vite?",
+        "I nær 200 år har togtrafikk på jernbane vært et viktig transportmiddel for mennesker og gods."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095",
+      "source": "nrk.no",
+      "image": "https://static.nrk.no/nrkno/serum/2.0.532/common/img/default.jpg",
+      "localImage": "assets/news/cf9458bab3d7f3.jpg",
+      "score": 13
     }
   ]
 }
