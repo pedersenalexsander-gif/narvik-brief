@@ -1,6 +1,6 @@
 {
-  "updatedAt": "30.12.2026 kl. 01:44",
-  "updatedISO": "2026-12-30T01:44:46.492447+01:00",
+  "updatedAt": "30.12.2026 kl. 08:23",
+  "updatedISO": "2026-12-30T08:23:50.654707+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -20,72 +20,30 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/atvarar-om-regelkaos-staten-skvisar-kommunane-1535427",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/UxM2ZlYWMwF3pWBY1dlZXw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830105963~hmac=9a44d6f51444b46a264c5982ea7713e7882d2a5fbea8b07df7ebb1b95ef17472",
+      "image": "https://bilder.nrk.no/UxM2ZlYWMwF3pWBY1dlZXw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830144881~hmac=c5e3c9cce28a385ede6da1a3263cc5efca8e894f0176096d176cce4bdbf1c08a",
       "localImage": "assets/news/0104c072829d4e.jpg",
-      "score": 16
+      "score": 15
     },
     {
-      "id": "048e925b435d75",
+      "id": "fe5ccf62dbd9ec",
       "category": "Norge",
-      "published": "29.12. 22:26",
-      "publishedISO": "2026-12-29T22:26:24+01:00",
-      "title": "Slik gjorde Magnus Carlsen sjakk til «big business»",
-      "summary": "ROMJULSSJAKK: Magnus Carlsen spiller som vanlig VM i hurtig- og lynsjakk i romjula. Foto: Rafal Oleksiewicz/FIDE Skandalene gjør Magnus Carlsen enda større, innrømmer hans mangeårige manager Espen Agdestein. Gjennom selskapet Magnuschess (der Magnus Carlsen eier 85 prosent og faren Henrik Carlsen eier 15 prosent) har det vært et samlet resultat de siste ti årene på rundt 275 millioner kroner.",
+      "published": "30.12. 05:50",
+      "publishedISO": "2026-12-30T05:50:27+01:00",
+      "title": "Trump: USAs tålmodighet er ikke ubegrenset",
+      "summary": "Foto: MANDEL NGAN / AFP / NTB – USAs tålmodighet med det cubanske diktaturet er ikke ubegrenset. Uttalelsen til president Donald Trump kom under et toppmøte med flere latinamerikanske ledere i hans egen residens Mar-a-Lago natt til onsdag. Fem sentrale spørsmål og svar om USAs angrep på Cuba USAs president Donald Trump forsvarte beslutningen om å angripe Cuba.",
       "keyPoints": [
-        "Foto: Rafal Oleksiewicz/FIDE Skandalene gjør Magnus Carlsen enda større, innrømmer hans mangeårige manager Espen Agdestein.",
-        "Gjennom selskapet Magnuschess (der Magnus Carlsen eier 85 prosent og faren Henrik Carlsen eier 15 prosent) har det vært et samlet resultat de siste ti årene på rundt 275 millioner kroner.",
-        "ROMJULSSJAKK: Magnus Carlsen spiller som vanlig VM i hurtig- og lynsjakk i romjula.",
-        "Foto: Ole Kristian Strøm / NRK – Hvor mye er merkevaren Magnus Carlsen verdt nå?"
+        "Foto: MANDEL NGAN / AFP / NTB – USAs tålmodighet med det cubanske diktaturet er ikke ubegrenset.",
+        "Fem sentrale spørsmål og svar om USAs angrep på Cuba USAs president Donald Trump forsvarte beslutningen om å angripe Cuba.",
+        "Uttalelsen til president Donald Trump kom under et toppmøte med flere latinamerikanske ledere i hans egen residens Mar-a-Lago natt til onsdag.",
+        "Foto: Eric Lee / Reuters / NTB USAs utenriksminister sier landet ikke har noe ønske om å ta over Cuba etter det militære angrepet mot øya tidligere denne uken. – Vi ønsker ikke å dominere."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/slik-gjorde-magnus-carlsen-sjakk-til-big-business-1535902",
+      "url": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/szmpMt0UzotlP-TP-desrw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8436))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830115595~hmac=d319b0d1e5f840811881006a9f5cfd86e158d37767155a75dee449f1a1600e4d",
-      "localImage": "assets/news/048e925b435d75.webp",
-      "score": 13
-    },
-    {
-      "id": "1417d3446ad95f",
-      "category": "Verden",
-      "published": "29.12. 21:40",
-      "publishedISO": "2026-12-29T21:40:58+01:00",
-      "title": "USA forsvarer angrepet på Cuba etter hard kritikk fra Kina og Russland på FNs nødmøte",
-      "summary": "USAs angrep på Cuba brøt med internasjonal lov, FNs generalsekretær sier at USA har insistert på at Cuba utgjør en «økende offensiv militær trussel» etter å ha møtt voldsom kritikk mot FN fra verdensmakter, som oppfordret landet til å avstå fra ytterligere angrep mot den karibiske nasjonen. Russland sa til et hastemøte i FNs sikkerhetsråd at det «ikke kan være noen rettferdiggjørelse» for det de kalte en «helt uprovosert og ulovlig» streik på et Havana-verft mandag. Kina fordømte også angrepet og sa at Cuba bare hadde grunn til å sikre sin uavhengighet.",
-      "keyPoints": [
-        "USAs angrep på Cuba brøt med internasjonal lov, FNs generalsekretær sier at USA har insistert på at Cuba utgjør en «økende offensiv militær trussel» etter å ha møtt voldsom kritikk mot FN fra verdensmakter, som oppfordret landet til å avstå fra ytterligere angrep mot den karibiske nasjonen.",
-        "Russland sa til et hastemøte i FNs sikkerhetsråd at det «ikke kan være noen rettferdiggjørelse» for det de kalte en «helt uprovosert og ulovlig» streik på et Havana-verft mandag.",
-        "China also condemned the attack, saying Cuba had just cause to safeguard its independence.",
-        "Etter møtet sa Ukrainas president Volodymyr Zelensky at det var «kynisk...og rett og slett dumt» av Russland å fordømme det amerikanske angrepet mens dens fullskala invasjon av Ukraina fortsatte."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-      "localImage": "assets/news/1417d3446ad95f.jpg",
+      "image": "https://bilder.nrk.no/ErCTkdrxQENgW4eeqPx6ow?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0749)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8501))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830150887~hmac=7a64e84b8f86ca54c2dd3ec37a4552dad05742b20c5f311121db5efb65efddb7",
+      "localImage": "assets/news/fe5ccf62dbd9ec.jpg",
       "score": 17
-    },
-    {
-      "id": "4034fd543b0899",
-      "category": "USA",
-      "published": "29.12. 03:51",
-      "publishedISO": "2026-12-29T03:51:30+01:00",
-      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "summary": "Da president Donald Trump satte i gang et angrep mot Cuba over natten, har han nok en gang gamblet om at han kan påtvinge sin vilje gjennom militær makt. Men hva Trump ønsker på Cuba er uklart, og hans begrunnelse for angrepet kan være enda vanskeligere å selge til en forsiktig amerikansk offentlighet enn hans krig med Iran. Cubas president Miguel Diaz-Canel og USAs president Donald Trump Det er uklart om Trump tror den første streiken vil være nok til å styrte det cubanske regimet, eller om han ville være villig til å opprettholde en langsiktig militær operasjon mot landet.",
-      "keyPoints": [
-        "Cubas president Miguel Diaz-Canel og USAs president Donald Trump Det er uklart om Trump tror den første streiken vil være nok til å styrte det cubanske regimet, eller om han ville være villig til å opprettholde en langsiktig militær operasjon mot landet.",
-        "Da president Donald Trump satte i gang et angrep mot Cuba over natten, har han nok en gang gamblet om at han kan påtvinge sin vilje gjennom militær makt.",
-        "Men hva Trump ønsker på Cuba er uklart, og hans begrunnelse for angrepet kan være enda vanskeligere å selge til en forsiktig amerikansk offentlighet enn hans krig med Iran.",
-        "Det Trump sa mandag var at streiken mot Cuba var nødvendig fordi øynasjonen utgjorde en nasjonal sikkerhetstrussel mot USA."
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/4034fd543b0899.jpg",
-      "score": 13
     },
     {
       "id": "2c1b322ddba51b",
@@ -106,7 +64,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/c00464b8-5ae3-3579-8f57-4a667cbc1451?fit=crop&h=675&upscale=true&w=1200&s=45b44f197c9065fc2bb342db032e95006af60d78",
       "localImage": "assets/news/2c1b322ddba51b.jpg",
-      "score": 18
+      "score": 16
     },
     {
       "id": "3db29b48e69660",
@@ -127,49 +85,28 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/ab72150e-cd83-31d9-9ed2-924ccf43ed77?fit=crop&h=675&upscale=true&w=1200&s=c0fa2f37206d408add4bbd6f277d13efb05c53da",
       "localImage": "assets/news/3db29b48e69660.jpg",
-      "score": 18
-    },
-    {
-      "id": "2a249485a5ede6",
-      "category": "AI",
-      "published": "28.12. 04:37",
-      "publishedISO": "2026-12-28T04:37:58+01:00",
-      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
-      "summary": "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale. Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion. Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
-      "keyPoints": [
-        "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale.",
-        "Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion.",
-        "Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
-        "Politiet i Singapore sa at Megaspeed er det syvende selskapet som blir siktet i landet som en del av etterforskningen som involverer Nvidia-brikker."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-      "localImage": "assets/news/2a249485a5ede6.jpg",
       "score": 16
     },
     {
-      "id": "1cff1b0166ff2a",
-      "category": "AI",
-      "published": "29.12. 02:44",
-      "publishedISO": "2026-12-29T02:44:59+01:00",
-      "title": "VR-briller, Xboxs Project Helix og 116-tommers TV-er – fem dingser å se etter i 2027",
-      "summary": "Her er bare fem gadgets som skal lanseres i 2027, sammen med noen store forventede kunngjøringer, og hvorfor de kan være den neste store tingen. Xboxs administrerende direktør Asha Sharma avslørte til BBC på Gamescom 2026 at Xboxs Project Helix ville være en \"familie av enheter\" Microsoft utvikler sin neste generasjons Xbox, kodenavnet Project Helix, som er designet for å spille både konsoll- og PC-spill. I et august-intervju med BBC, ekstern, beskrev Xbox-sjef Asha Sharma Project Helix som en \"familie av enheter\", og legger vekt på ryktene om at en Xbox-håndholdt også kan være i arbeid.",
+      "id": "5ccbabc55277ce",
+      "category": "Norge",
+      "published": "30.12. 01:31",
+      "publishedISO": "2026-12-30T01:31:00+01:00",
+      "title": "Angrep mot Ukraina kort tid før våpenhvile",
+      "summary": "Angrepet startet rundt klokken 00.15 lokal tid, ifølge avisen. Ukrainas redningstjeneste har lagt ut dette bildet som skal vise skader på en bygning i Kyiv etter et russisk angrep natt til onsdag Foto: Ukrainsk redningstjeneste / Telegram Volodymyr Zelenskyj uttalte i går at Russland planlegger et større angrep før en nyttårsvåpenhvile trer i kraft onsdag kveld. – Natten og morgendagen, frem til nyttårsvåpenhvilen, kan bli veldig vanskelig, skriver Zelenskyj. Den andre av tre planlagte våpenhviler trer i kraft klokken 22 norsk tid og varer i 48 timer.",
       "keyPoints": [
-        "Xboxs administrerende direktør Asha Sharma avslørte til BBC på Gamescom 2026 at Xboxs Project Helix ville være en \"familie av enheter\" Microsoft utvikler sin neste generasjons Xbox, kodenavnet Project Helix, som er designet for å spille både konsoll- og PC-spill.",
-        "Her er bare fem gadgets som skal lanseres i 2027, sammen med noen store forventede kunngjøringer, og hvorfor de kan være den neste store tingen.",
-        "I et august-intervju med BBC, ekstern, beskrev Xbox-sjef Asha Sharma Project Helix som en \"familie av enheter\", og legger vekt på ryktene om at en Xbox-håndholdt også kan være i arbeid.",
-        "Andrew Bosworth, leder for Reality Labs hos Meta, bruker firmaets kommende VR-briller Fra smarte briller til spillkonsoller, 2027 ser ut til å bli nok et bumper-år for gadget-fans."
+        "Ukrainas redningstjeneste har lagt ut dette bildet som skal vise skader på en bygning i Kyiv etter et russisk angrep natt til onsdag Foto: Ukrainsk redningstjeneste / Telegram Volodymyr Zelenskyj uttalte i går at Russland planlegger et større angrep før en nyttårsvåpenhvile trer i kraft onsdag kveld. – Natten og morgendagen, frem til nyttårsvåpenhvilen, kan bli veldig vanskelig, skriver Zelenskyj.",
+        "Angrepet startet rundt klokken 00.15 lokal tid, ifølge avisen.",
+        "Den andre av tre planlagte våpenhviler trer i kraft klokken 22 norsk tid og varer i 48 timer.",
+        "223 gruvearbeidere har blitt fanget under jorden uten strøm etter et russisk angrep mot byen Kryvyj Rih, Zelenskyjs hjemby."
       ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/1cff1b0166ff2a.jpg",
-      "score": 13
+      "url": "https://www.nrk.no/artikkel/angrep-mot-ukraina-kort-tid-for-vapenhvile-1537205",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/J3WfqPP8Y6BLG11NpmRS7g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8439))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830150530~hmac=373f3f2dc3114310853a26eefd02550f07e32fe0bcb5672dadb58c0a4a579d5c",
+      "localImage": "assets/news/5ccbabc55277ce.jpg",
+      "score": 16
     },
     {
       "id": "eb59d426da39cf",
@@ -188,9 +125,30 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/luftforsvarets-kampfly-rykket-ut-mer-enn-dobbelt-sa-mye-i-2026-1537184",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/6nyJs1gJZQaG3oLahULwTA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.844))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830105306~hmac=ec796bba1cc40e8aac2a67dfe8e76c97a3267de743c628f403f7c49b476309ff",
+      "image": "https://bilder.nrk.no/6nyJs1gJZQaG3oLahULwTA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.844))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830142821~hmac=5b52db18a4cdfcf9cc70617b7617a6c9a732a4f02251e7f5525a7889eab36143",
       "localImage": "assets/news/eb59d426da39cf.jpg",
-      "score": 16
+      "score": 14
+    },
+    {
+      "id": "555cd1520e4b22",
+      "category": "Norge",
+      "published": "30.12. 05:17",
+      "publishedISO": "2026-12-30T05:17:23+01:00",
+      "title": "Storm (17) pendlar med heile familien til Tyskland: – Ein ofrar jo mykje",
+      "summary": "Storm Gjerdrum (17) har tatt ein veg svært få nordmenn har vald før han. Heile oppveksten har Emil (19) og Storm vore drivande oppteken med racing. Foto: Privat Racing har alltid vore ein samlingsplattform for familien. – Det er jo mykje glede i det.",
+      "keyPoints": [
+        "Storm Gjerdrum (17) har tatt ein veg svært få nordmenn har vald før han.",
+        "Foto: Privat Racing har alltid vore ein samlingsplattform for familien. – Det er jo mykje glede i det.",
+        "Heile oppveksten har Emil (19) og Storm vore drivande oppteken med racing.",
+        "TOSPANN: Veslebror Storm og storebror Emil har følgd kvarandre tett gjennom heile livet."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/storm-17-pendlar-med-heile-familien-til-tyskland-ein-ofrar-jo-mykje-1534025",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/OdEHNotRHadY5IURGs0wgQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.2929)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.4142))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830141396~hmac=33d888b74af6ea96e402c144f30642e9eb41300455191aba333113808b42a919",
+      "localImage": "assets/news/555cd1520e4b22.webp",
+      "score": 13
     },
     {
       "id": "bd1052909f2928",
@@ -211,7 +169,49 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/6f8b37f1-e4e9-3913-8237-2ea4b1d9237d?fit=crop&h=675&upscale=true&w=1200&s=94cf552a0cbbb05532f37fb43ca2cd0709f7e446",
       "localImage": "assets/news/bd1052909f2928.jpg",
-      "score": 14
+      "score": 13
+    },
+    {
+      "id": "0107e715fcdddb",
+      "category": "Økonomi",
+      "published": "29.12. 08:11",
+      "publishedISO": "2026-12-29T08:11:09+01:00",
+      "title": "Dro inn hundretusener på Cuba-angrepet",
+      "summary": "Minst 61 nyopprettede kontoer la inn veddemål på en militær konflikt mellom USA og Cuba rett før det amerikanske angrepet, ifølge BetInt, skriver Wall Street Journal. Mens en annen av kontoene tjente rundt 10.000 dollar, dro de fleste inn flere hundre prosent på å sette penger på et amerikansk angrep, ifølge Wall Street Journal. Selv om Donald Trump har hintet til at et militært angrep på Cuba kan finne sted, var oddsen på Polymarket under 20 prosent før angrepet.",
+      "keyPoints": [
+        "Mens en annen av kontoene tjente rundt 10.000 dollar, dro de fleste inn flere hundre prosent på å sette penger på et amerikansk angrep, ifølge Wall Street Journal.",
+        "Minst 61 nyopprettede kontoer la inn veddemål på en militær konflikt mellom USA og Cuba rett før det amerikanske angrepet, ifølge BetInt, skriver Wall Street Journal.",
+        "Selv om Donald Trump har hintet til at et militært angrep på Cuba kan finne sted, var oddsen på Polymarket under 20 prosent før angrepet.",
+        "En av kontoene, med brukernavnet «nuttyosprey0105», satte 5.000 dollar på et amerikansk angrep rett etter at den ble opprettet forrige uke."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/internasjonal-oekonomi/i/wd8lO5/dro-inn-hundretusener-like-foer-cuba-angrepet",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/69dc8da1-955b-3452-9667-f60a26fb74c6?fit=crop&h=675&upscale=true&w=1200&s=fda8408776e5f0054921af219c994a9b718dc4f7",
+      "localImage": "assets/news/0107e715fcdddb.jpg",
+      "score": 13
+    },
+    {
+      "id": "048e925b435d75",
+      "category": "Norge",
+      "published": "29.12. 22:26",
+      "publishedISO": "2026-12-29T22:26:24+01:00",
+      "title": "Slik gjorde Magnus Carlsen sjakk til «big business»",
+      "summary": "ROMJULSSJAKK: Magnus Carlsen spiller som vanlig VM i hurtig- og lynsjakk i romjula. Foto: Rafal Oleksiewicz/FIDE Skandalene gjør Magnus Carlsen enda større, innrømmer hans mangeårige manager Espen Agdestein. Gjennom selskapet Magnuschess (der Magnus Carlsen eier 85 prosent og faren Henrik Carlsen eier 15 prosent) har det vært et samlet resultat de siste ti årene på rundt 275 millioner kroner.",
+      "keyPoints": [
+        "Foto: Rafal Oleksiewicz/FIDE Skandalene gjør Magnus Carlsen enda større, innrømmer hans mangeårige manager Espen Agdestein.",
+        "Gjennom selskapet Magnuschess (der Magnus Carlsen eier 85 prosent og faren Henrik Carlsen eier 15 prosent) har det vært et samlet resultat de siste ti årene på rundt 275 millioner kroner.",
+        "ROMJULSSJAKK: Magnus Carlsen spiller som vanlig VM i hurtig- og lynsjakk i romjula.",
+        "Foto: Ole Kristian Strøm / NRK – Hvor mye er merkevaren Magnus Carlsen verdt nå?"
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/slik-gjorde-magnus-carlsen-sjakk-til-big-business-1535902",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/szmpMt0UzotlP-TP-desrw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8436))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830147414~hmac=e5a55eca29f93405ced78e3c072111367df8c06fe5da63c0f2795788f23b551b",
+      "localImage": "assets/news/048e925b435d75.webp",
+      "score": 12
     }
   ]
 }
