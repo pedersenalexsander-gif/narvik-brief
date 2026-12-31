@@ -1,6 +1,6 @@
 {
-  "updatedAt": "31.12.2026 kl. 18:18",
-  "updatedISO": "2026-12-31T18:18:58.421979+01:00",
+  "updatedAt": "31.12.2026 kl. 23:48",
+  "updatedISO": "2026-12-31T23:48:38.549234+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -20,9 +20,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/narvik-vm-med-i-forskningsprosjekt-skal-gjore-skisporten-mer-barekraftig-1537313",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/lJpvHfdKWHH3lbj06nEs_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830252236~hmac=b951d1cb7ab7e2554223be065edefc04fa30d7176a1b2e3c9f63b275f68c6fb6",
+      "image": "https://bilder.nrk.no/lJpvHfdKWHH3lbj06nEs_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274173~hmac=3bb62938b7aa96be68abcc5c57417def86cdffcba23da5d6d5b5e4f90808b131",
       "localImage": "assets/news/351d50b592e61d.jpg",
-      "score": 19
+      "score": 18
     },
     {
       "id": "e9bafab3bb8523",
@@ -41,51 +41,72 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/norge-overtar-lederskapet-i-osse-1537337",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/UKR0KnohPYZ6pdUBG-bk4Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830271157~hmac=7bf1f8647939b00ce3b9c197ae59a2be606bf2fd19fbfd0f8c780f1ed11c78af",
+      "image": "https://bilder.nrk.no/UKR0KnohPYZ6pdUBG-bk4Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274136~hmac=8903ac7e651c09d65652fa53a338ea0387c97824b9fcde941dd9ddb91621d692",
       "localImage": "assets/news/e9bafab3bb8523.jpg",
-      "score": 17
+      "score": 16
     },
     {
-      "id": "59f9bf767f3ba6",
+      "id": "567d6dec8a4bb9",
+      "category": "Verden",
+      "published": "31.12. 23:01",
+      "publishedISO": "2026-12-31T23:01:34+01:00",
+      "title": "Nyttårsaften: Fyrverkeri og bjeller markerer feiringen",
+      "summary": "Nyttårsfeiringen over store deler av Asia, Midtøsten og Afrika var preget av enorme oppvisninger av fyrverkeri og droner på nattehimmelen. Fyrverkeri, droner og ringeklokke ved nyttårsfeiringer over hele verden. Video, 00:00:44Fyrverkeri, droner og ringeklokke ved nyttårsfeiringer over hele verden Up Next. \"Det er mye å spise\": Tonganere feirer nyttår.",
+      "keyPoints": [
+        "Fyrverkeri, droner og ringeklokke ved nyttårsfeiringer over hele verden.",
+        "Nyttårsfeiringen over store deler av Asia, Midtøsten og Afrika var preget av enorme oppvisninger av fyrverkeri og droner på nattehimmelen.",
+        "Video, 00:00:46'Det er en hel masse å spise': Tonganere feirer nyttår 'Fredelige tider og ro': Hva russerne håper for 2027.",
+        "Video, 00:00:55Møt teamet bak Edinburghs berømte Hogmanay-fyrverkeri Se: På bakken på Cuba etter amerikanske streiker."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg",
+      "localImage": "assets/news/567d6dec8a4bb9.jpg",
+      "score": 13
+    },
+    {
+      "id": "ca8bd9333f892d",
+      "category": "Økonomi",
+      "published": "31.12. 20:20",
+      "publishedISO": "2026-12-31T20:20:05+01:00",
+      "title": "Krig og kjærlighet i markedene: – Et helt ekstremt år",
+      "summary": "Utroskap, droneangrep, og enorme investeringer i kunstig intelligens har preget verdensøkonomien gjennom kaosåret 2026. – Når vi ser på fasiten i ettertid, så ser det ut som et grått og kjedelig år. Men dette året inneholdt mye mer enn fasiten for avkastningen på fondene dine 31. januar 2026, sier Næss. – Det har vært et helt ekstremt år. I 2026 har det rett og slett tatt helt av, sier Næss. – I USA skal det investeres tre prosent av BNP i KI.",
+      "keyPoints": [
+        "Men dette året inneholdt mye mer enn fasiten for avkastningen på fondene dine 31. januar 2026, sier Næss. – Det har vært et helt ekstremt år.",
+        "I 2026 har det rett og slett tatt helt av, sier Næss. – I USA skal det investeres tre prosent av BNP i KI.",
+        "Utroskap, droneangrep, og enorme investeringer i kunstig intelligens har preget verdensøkonomien gjennom kaosåret 2026. – Når vi ser på fasiten i ettertid, så ser det ut som et grått og kjedelig år.",
+        "Andreassen sier at prisene aldri ble spesielt høye i historisk perspektiv, og at de aldri skapte alvorlige problemer for verdensøkonomien. – Justerer man den gjennomsnittlige oljeprisen de siste 20 årene for inflasjon, har den ligget på rundt 107 dollar fatet."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/boers-og-finans/i/z0radr/krig-og-kjaerlighet-i-markedene-et-helt-ekstremt-aar",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/00a1ef6a-d0fc-3a2a-86cb-0f129c47519a?fit=crop&h=675&upscale=true&w=1200&s=56adb4201439660850617ce3474bbb201ac0aef0",
+      "localImage": "assets/news/ca8bd9333f892d.jpg",
+      "score": 29
+    },
+    {
+      "id": "794908456150bb",
       "category": "Økonomi",
       "published": "31.12. 15:30",
       "publishedISO": "2026-12-31T15:30:58+01:00",
-      "title": "Årets siste handelsdag på Wall Street – rykker nedover",
-      "summary": "Wall Street ligger an til å bli knust av Oslo Børs i 2026. Slik er bildet i 17-tiden: Samlet for året lå S&P 500 an til en oppgang på 7,1 prosent før åpning. Før åpning ved årets siste handelsdag var Nasdaq opp 6,43 prosent i 2026.",
+      "title": "Wall Street falt markant på årets siste handelsdag",
+      "summary": "Slik var bildet ved handelsslutt: Samlet for året steg S&P 500 6,14 prosent. Nasdaq endte opp 5,38 prosent, og Dow Jones steg 3,03 prosent. Før åpning ved årets siste handelsdag var Nasdaq opp 6,43 prosent i 2026.",
       "keyPoints": [
         "Før åpning ved årets siste handelsdag var Nasdaq opp 6,43 prosent i 2026.",
-        "Wall Street ligger an til å bli knust av Oslo Børs i 2026.",
-        "Slik er bildet i 17-tiden: Samlet for året lå S&P 500 an til en oppgang på 7,1 prosent før åpning.",
-        "30. mars stengte den amerikanske teknologiindeksen Nasdaq ned 10,51 prosent fra årsstart."
+        "Nasdaq endte opp 5,38 prosent, og Dow Jones steg 3,03 prosent.",
+        "Slik var bildet ved handelsslutt: Samlet for året steg S&P 500 6,14 prosent.",
+        "Året var det verste siden 2022, skriver Financial Times."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
       "url": "https://e24.no/boers-og-finans/i/j3zowo/aarets-siste-handelsdag-paa-wall-street-rykker-nedover-fra-start",
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/0047b719-e926-3124-8b30-74251e99f4c9?fit=crop&h=675&upscale=true&w=1200&s=0a8603e5fbdd6b86294438b07650ecf69f56dc9f",
-      "localImage": "assets/news/59f9bf767f3ba6.jpg",
-      "score": 17
-    },
-    {
-      "id": "8dd8ad0654f66b",
-      "category": "Økonomi",
-      "published": "30.12. 09:01",
-      "publishedISO": "2026-12-30T09:01:27+01:00",
-      "title": "Oslo Børs steg 30 prosent: – Blir ikke et like bra år",
-      "summary": "Flere shippingaksjer fortsatte oppgangen på Oslo Børs onsdag etter markant oppgang tirsdag. Mens de toneangivende Wall Street-indeksene S&P 500 og Nasdaq er opp henholdsvis 7,86 og 7,2 prosent hittil i år, endte hovedindeksen på Oslo Børs opp 29,79 prosent. – Så lenge det er tosifret (avkastning, journ.anm.), så er det vanligvis et godt år. Forvalteren påpeker også at fondene hans skiller seg ut fra andre, ved å ha en kortere horisont, der timing blir veldig viktig, med taktisk allokering mer som et makrodrevet hedgefond, ifølge ham selv. – Vi tror ikke det blir et like bra år (på Oslo Børs, journ.anm.) neste år som inneværende.",
-      "keyPoints": [
-        "Forvalteren påpeker også at fondene hans skiller seg ut fra andre, ved å ha en kortere horisont, der timing blir veldig viktig, med taktisk allokering mer som et makrodrevet hedgefond, ifølge ham selv. – Vi tror ikke det blir et like bra år (på Oslo Børs, journ.anm.) neste år som inneværende.",
-        "Mens de toneangivende Wall Street-indeksene S&P 500 og Nasdaq er opp henholdsvis 7,86 og 7,2 prosent hittil i år, endte hovedindeksen på Oslo Børs opp 29,79 prosent. – Så lenge det er tosifret (avkastning, journ.anm.), så er det vanligvis et godt år.",
-        "Flere shippingaksjer fortsatte oppgangen på Oslo Børs onsdag etter markant oppgang tirsdag.",
-        "Børsens shipping-indeks endte opp over 6,4 prosent årets siste uke, og 111,26 prosent hittil i 2026: Storebrand-forvalter Olav Chen påpeker at det har vært uvanlig store sprik mellom norske og amerikanske aksjer i år."
-      ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
-      "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/vkOLb5/boersfesten-fortsetter",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/95d7edc1-6538-3cb2-a3c5-4ae015d213cd?fit=crop&h=675&upscale=true&w=1200&s=037f6dd61bc14f649e3ef67d849a3a2f779a0394",
-      "localImage": "assets/news/8dd8ad0654f66b.jpg",
-      "score": 14
+      "localImage": "assets/news/794908456150bb.jpg",
+      "score": 16
     },
     {
       "id": "5c3027cd0979f7",
@@ -104,30 +125,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/hjelpetjenestene-har-fatt-farre-henvendelser-i-julen-1537226",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/157rKpuz9h4xR7ogp6D84A?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830242715~hmac=9ee1d0ffe2b760a25be5bae73967af99598b557e036ea685df4e819e05f5b933",
+      "image": "https://bilder.nrk.no/157rKpuz9h4xR7ogp6D84A?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274246~hmac=5c7bdb686cca83f546d0467772067f2fb5dd440588428e5a3056abd47f24f224",
       "localImage": "assets/news/5c3027cd0979f7.jpg",
-      "score": 17
-    },
-    {
-      "id": "68aac00413fcfb",
-      "category": "Norge",
-      "published": "31.12. 08:19",
-      "publishedISO": "2026-12-31T08:19:05+01:00",
-      "title": "Storbylegevaktene blir nedringt – KI får skylda",
-      "summary": "De som svarer på telefon på legevaktsentralen i Oslo, blir mer nedringt enn noen gang. I et brev til helseminister Jan Christian Vestre (Ap) gir Ulseth langt på vei kunstig intelligens (KI) skylda. «Da den betydelige økningen i telefonhenvendelser startet samtidig med at store søkemotorer tok i bruk KI-genererte svar, antar vi at det kan være en sammenheng mellom hendelsene, selv om dette ikke er dokumentert.» – Det har vært en stor økning i henvendelser til legevakten gjennom året. I Oslo var andelen svar innen fristen helt nede i 16 og 17 prosent i oktober og november. – Er ikke KI en dårlig unnskyldning for at dere selv ikke greier å få ned svartiden? – Det er ingen tvil om at vi har utfordringer når det gjelder svartiden på legevakten, erkjenner Ulseth.",
-      "keyPoints": [
-        "I et brev til helseminister Jan Christian Vestre (Ap) gir Ulseth langt på vei kunstig intelligens (KI) skylda. «Da den betydelige økningen i telefonhenvendelser startet samtidig med at store søkemotorer tok i bruk KI-genererte svar, antar vi at det kan være en sammenheng mellom hendelsene, selv om dette ikke er dokumentert.» – Det har vært en stor økning i henvendelser til legevakten gjennom året.",
-        "De som svarer på telefon på legevaktsentralen i Oslo, blir mer nedringt enn noen gang.",
-        "I Oslo var andelen svar innen fristen helt nede i 16 og 17 prosent i oktober og november. – Er ikke KI en dårlig unnskyldning for at dere selv ikke greier å få ned svartiden? – Det er ingen tvil om at vi har utfordringer når det gjelder svartiden på legevakten, erkjenner Ulseth.",
-        "Bergen legevakt melder om 30 til 45 prosent større pågang på telefon siden august. – Vi har de samme utfordringene som Oslo legevakt og har måttet øke kapasiteten vår som følge av dette, sier medisinsk fagsjef Arild Iversen til NRK."
-      ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/storbylegevaktene-blir-nedringt-ki-far-skylda-1536137",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/jFG9-JNCUQ2PcPHC8_Jjmw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0174)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9649))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830242715~hmac=9c7495f92d4321c9ef7467c16a85f9a2af89d70145c9f65d0ea043e3d937894a",
-      "localImage": "assets/news/68aac00413fcfb.jpg",
-      "score": 17
+      "score": 16
     },
     {
       "id": "6fafdcfa5c6cc0",
@@ -146,71 +146,71 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/fullt-snokaos-og-kraftig-vind-flytter-tour-de-ski-sikkerhet-er-det-viktigste-1537315",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/NNe0m5RuBlXnXegR9RIIwQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0784)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8431))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830263037~hmac=d00c02ad1e3adcd1d6c07139978b9a8de55788575ca936f10009d755ef7bf26d",
+      "image": "https://bilder.nrk.no/NNe0m5RuBlXnXegR9RIIwQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0784)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8431))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274136~hmac=34f67d36582d6807b58f34a38ee1fe222494c9663ae7ccdbedb9dccf6a9669a3",
       "localImage": "assets/news/6fafdcfa5c6cc0.jpg",
-      "score": 16
+      "score": 15
     },
     {
-      "id": "a7bfa99cfc38da",
+      "id": "68aac00413fcfb",
       "category": "Norge",
-      "published": "31.12. 17:08",
-      "publishedISO": "2026-12-31T17:08:07+01:00",
-      "title": "Årets idrettsøyeblikk – hva husker du best?",
-      "summary": "Foto: Lise Åserud / Fabrice Coffrini / NTB / AFP / NRK Norge er et lite land, men idrettsøyeblikkene har vært store i 2026. Sammen har Therese Johaug, Andrine Hegerberg, Mia Hundvin og Jan Petter Saltvedt kommet frem til hva de mener er årets aller beste øyeblikk. Italia falt for norske fotballføtter allerede i VM-kvalifiseringen i 2025, men den norske dominansen skulle vare inn i 2026.Aller best representert av Johannes Høsflot Klæbos herjing i OL.",
+      "published": "31.12. 08:19",
+      "publishedISO": "2026-12-31T08:19:05+01:00",
+      "title": "Storbylegevaktene blir nedringt – KI får skylda",
+      "summary": "De som svarer på telefon på legevaktsentralen i Oslo, blir mer nedringt enn noen gang. I et brev til helseminister Jan Christian Vestre (Ap) gir Ulseth langt på vei kunstig intelligens (KI) skylda. «Da den betydelige økningen i telefonhenvendelser startet samtidig med at store søkemotorer tok i bruk KI-genererte svar, antar vi at det kan være en sammenheng mellom hendelsene, selv om dette ikke er dokumentert.» – Det har vært en stor økning i henvendelser til legevakten gjennom året. I Oslo var andelen svar innen fristen helt nede i 16 og 17 prosent i oktober og november. – Er ikke KI en dårlig unnskyldning for at dere selv ikke greier å få ned svartiden? – Det er ingen tvil om at vi har utfordringer når det gjelder svartiden på legevakten, erkjenner Ulseth.",
       "keyPoints": [
-        "Sammen har Therese Johaug, Andrine Hegerberg, Mia Hundvin og Jan Petter Saltvedt kommet frem til hva de mener er årets aller beste øyeblikk.",
-        "Italia falt for norske fotballføtter allerede i VM-kvalifiseringen i 2025, men den norske dominansen skulle vare inn i 2026.Aller best representert av Johannes Høsflot Klæbos herjing i OL.",
-        "Foto: Lise Åserud / Fabrice Coffrini / NTB / AFP / NRK Norge er et lite land, men idrettsøyeblikkene har vært store i 2026.",
-        "Og i et år der Norge har vært blant de beste på stort sett alle arenaer, da er det klart at de beste øyeblikkene også må kåres."
+        "I et brev til helseminister Jan Christian Vestre (Ap) gir Ulseth langt på vei kunstig intelligens (KI) skylda. «Da den betydelige økningen i telefonhenvendelser startet samtidig med at store søkemotorer tok i bruk KI-genererte svar, antar vi at det kan være en sammenheng mellom hendelsene, selv om dette ikke er dokumentert.» – Det har vært en stor økning i henvendelser til legevakten gjennom året.",
+        "De som svarer på telefon på legevaktsentralen i Oslo, blir mer nedringt enn noen gang.",
+        "I Oslo var andelen svar innen fristen helt nede i 16 og 17 prosent i oktober og november. – Er ikke KI en dårlig unnskyldning for at dere selv ikke greier å få ned svartiden? – Det er ingen tvil om at vi har utfordringer når det gjelder svartiden på legevakten, erkjenner Ulseth.",
+        "Bergen legevakt melder om 30 til 45 prosent større pågang på telefon siden august. – Vi har de samme utfordringene som Oslo legevakt og har måttet øke kapasiteten vår som følge av dette, sier medisinsk fagsjef Arild Iversen til NRK."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/arets-idrettsoyeblikk-hva-husker-du-best-1535862",
+      "url": "https://www.nrk.no/artikkel/storbylegevaktene-blir-nedringt-ki-far-skylda-1536137",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/V1lbxBSkhf8NDdtBgfn1Gw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.078)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.844))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830272384~hmac=5793e4c7959f5e904c09a547def1018efcd92626d7593a2cf7ed9595da9ffc32",
-      "localImage": "assets/news/a7bfa99cfc38da.webp",
-      "score": 13
+      "image": "https://bilder.nrk.no/jFG9-JNCUQ2PcPHC8_Jjmw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0174)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9649))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274141~hmac=0efea77ab3ba60f5324cc713872da9077493a6aa41a07bb726fe310cee6f605c",
+      "localImage": "assets/news/68aac00413fcfb.jpg",
+      "score": 15
     },
     {
-      "id": "ccb17a4a97f7c3",
+      "id": "df226599bae92b",
       "category": "Norge",
-      "published": "31.12. 17:06",
-      "publishedISO": "2026-12-31T17:06:41+01:00",
-      "title": "Hjerneforskar avlivar myte om dårleg hukommelse",
-      "summary": "HUGSAR LITE: Erik Sæther er glad hjernen ikkje lagrar alt frå året som har gått. – Ein treng ikkje å hugse alt, seier han. Så det skjer meir på eit år enn kva ein trur, seier Sæther. – Det er akkurat det som skjer, seier hjerneforskar Bjarte Bye Løfaldli. Ikkje alt er borte: Hjerneforskar Bjarte Bye Løfaldli samanliknar hjernen med ein muskel – og meiner det er heilt naturleg å gløyme.",
+      "published": "31.12. 19:31",
+      "publishedISO": "2026-12-31T19:31:52+01:00",
+      "title": "Nyttårstale om takksemd",
+      "summary": "Kong Haakon VIII held sin første nyttårstale som konge. NYTTÅRSTALE: Kongen fokuserte på takksemd i årets tale. Foto: Terje Bendiksby / NTB Idet kong Harald V gjekk bort 28. august, blei kong Haakon VIII landets nye konge. – Då faren min heldt sin aller siste nyttårstale i fjor, avslutta han med ei oppfordring til oss alle.",
       "keyPoints": [
-        "Så det skjer meir på eit år enn kva ein trur, seier Sæther. – Det er akkurat det som skjer, seier hjerneforskar Bjarte Bye Løfaldli.",
-        "Ikkje alt er borte: Hjerneforskar Bjarte Bye Løfaldli samanliknar hjernen med ein muskel – og meiner det er heilt naturleg å gløyme.",
-        "HUGSAR LITE: Erik Sæther er glad hjernen ikkje lagrar alt frå året som har gått. – Ein treng ikkje å hugse alt, seier han.",
-        "Du er langt ifrå aleine om det – og godt er det, meiner hjerneforskar."
+        "Foto: Terje Bendiksby / NTB Idet kong Harald V gjekk bort 28. august, blei kong Haakon VIII landets nye konge. – Då faren min heldt sin aller siste nyttårstale i fjor, avslutta han med ei oppfordring til oss alle.",
+        "NYTTÅRSTALE: Kongen fokuserte på takksemd i årets tale.",
+        "Foto: Cornelius Poppe / NTB, Terje Bendiksby / NTB Også Kjell Terje Ringdal, førstelektor i retorikk ved Høyskolen Kristiania, peikar på ein fersk konge. – Dette er første gong vi høyrer kongen halde nyttårstale.",
+        "Men nøyaktig kva kongen er takksam for i 2026 ventar han med å fortelje."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/hjerneforskar-avlivar-myte-om-darleg-hukommelse-1537328",
+      "url": "https://www.nrk.no/artikkel/nyttarstale-om-takksemd-1537336",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/1FV4Bp1WwYwwPqRbyK5HOQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0782)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8436))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830272666~hmac=b2a478c557af24edf7ca7df33ee71245172f55a660de96bed3c5820bc704c970",
-      "localImage": "assets/news/ccb17a4a97f7c3.jpg",
+      "image": "https://bilder.nrk.no/E1HLrcH5Xsig34-dhEtAJA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830281049~hmac=9c332a679328e5f95b4fdbdd02df964cf2597487630610ac6d9cd16169d474e4",
+      "localImage": "assets/news/df226599bae92b.webp",
       "score": 13
     },
     {
-      "id": "ac7b8e5d4e3ada",
-      "category": "Økonomi",
-      "published": "31.12. 15:43",
-      "publishedISO": "2026-12-31T15:43:05+01:00",
-      "title": "Lave forventninger",
-      "summary": "Sentralbanksjef Ida Wolden Bache advarte nylig i E24-podden mot forventninger om en styringsrente på nivå med det vi hadde i tiåret før pandemien. SSB nedjusterte i midten av desember sine forventninger til lønnsveksten, og når man tar forventningene til prisstigning med i bildet, venter byrået en reallønnsvekst på 1 prosent neste år. Det er kanskje forventningene og ikke økonomien som trenger en justering, og går vi inn i 2027 med lave forventninger, kan vi jo bli positivt overrasket.",
+      "id": "177530712c2fa4",
+      "category": "Verden",
+      "published": "31.12. 18:53",
+      "publishedISO": "2026-12-31T18:53:40+01:00",
+      "title": "Minst 31 døde og dusinvis savnet etter et snøskred begravde landsbyen Kashmir",
+      "summary": "Redningsarbeid er i gang etter at en liten landsby i Kashmir ble truffet av et alvorlig snøskred. Minst 31 mennesker har omkommet og 25 flere er savnet etter at et massivt snøskred traff en avsidesliggende landsby i indisk-administrerte Kashmir, sier tjenestemenn. Skredet begravde en rekke hjem i GG Sheikh-landsbyen i den naturskjønne Gurez-dalen, et populært turistmål nær kontrolllinjen som skiller Kashmir som er administrert av India og Pakistan. Jammu og Kashmirs informasjonsavdeling fortalte BBC at noen nødteam fra Bandipora-distriktet og nabolandsbyer hadde nådd overlevende. \"Hele landsbyen har kommet under et snøskred - det er ingen informasjon om noen er i live,\" sa Nazir Ahmad Khan, lovgiver for Gurez, til NDTV-kanalen.",
       "keyPoints": [
-        "Det er kanskje forventningene og ikke økonomien som trenger en justering, og går vi inn i 2027 med lave forventninger, kan vi jo bli positivt overrasket.",
-        "SSB nedjusterte i midten av desember sine forventninger til lønnsveksten, og når man tar forventningene til prisstigning med i bildet, venter byrået en reallønnsvekst på 1 prosent neste år.",
-        "Sentralbanksjef Ida Wolden Bache advarte nylig i E24-podden mot forventninger om en styringsrente på nivå med det vi hadde i tiåret før pandemien.",
-        "Det er høyt for en hel generasjon som er vant til å ha lave renter på boliglånet."
+        "Redningsarbeid er i gang etter at en liten landsby i Kashmir ble truffet av et alvorlig snøskred. Minst 31 mennesker har omkommet og 25 flere er savnet etter at et massivt snøskred traff en avsidesliggende landsby i indisk-administrerte Kashmir, sier tjenestemenn.",
+        "Jammu og Kashmirs informasjonsavdeling fortalte BBC at noen nødteam fra Bandipora-distriktet og nabolandsbyer hadde nådd overlevende. \"Hele landsbyen har kommet under et snøskred - det er ingen informasjon om noen er i live,\" sa Nazir Ahmad Khan, lovgiver for Gurez, til NDTV-kanalen.",
+        "Skredet begravde en rekke hjem i GG Sheikh-landsbyen i den naturskjønne Gurez-dalen, et populært turistmål nær kontrolllinjen som skiller Kashmir som er administrert av India og Pakistan.",
+        "Se: Redningsarbeid i gang etter et dødelig snøskred i landsbyen Kashmir. Politiet sa at det pågår forsøk på å flytte de skadde til en helikopterplass i Usangam slik at de kan flys til Bandipora for behandling."
       ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/norsk-oekonomi/i/kM35lA/lave-forventninger",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/2e9308a6-6a25-3075-a5f0-cd26f55b7798?fit=crop&h=675&upscale=true&w=1200&s=5bae427369016044ccdf10e92b994c608a3f2056",
-      "localImage": "assets/news/ac7b8e5d4e3ada.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/177530712c2fa4.jpg",
       "score": 13
     }
   ]
