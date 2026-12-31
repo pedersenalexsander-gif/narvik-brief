@@ -1,48 +1,69 @@
 {
-  "updatedAt": "31.12.2026 kl. 03:00",
-  "updatedISO": "2026-12-31T03:00:03.807560+01:00",
+  "updatedAt": "31.12.2026 kl. 10:14",
+  "updatedISO": "2026-12-31T10:14:55.239836+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "95c041ee0f2c3c",
-      "category": "Norge",
-      "published": "30.12. 22:18",
-      "publishedISO": "2026-12-30T22:18:33+01:00",
-      "title": "Dovrebana open att",
-      "summary": "Bane Nor skriv på nettsidene sine klokka 23.37 onsdag kveld at feilen er løyst. – Feilen mellom Moelv og Lillehammer er retta. Det var litt etter klokka 21.30 at Bane Nor melde at togtrafikken stod på Dovrebana. Feilen skjedde rundt klokka 19.15, ifølgje pressevakt i Vy, Elin Myrmel-Johansen. – Der vart raskt sett opp buss for tog mellom Lillehammer og Moelv, og vi har kunderettleiarar på plass både på Moelv og i Lillehammer, sa Myrmel-Johansen til NRK onsdag kveld.",
+      "id": "5c3027cd0979f7",
+      "category": "Nord-Norge",
+      "published": "31.12. 09:44",
+      "publishedISO": "2026-12-31T09:44:35+01:00",
+      "title": "Hjelpetjenestene har fått færre henvendelser i julen",
+      "summary": "Fra 22. til 28. desember har Mental Helse mottatt litt over 5300 henvendelser. Det er en nedgang fra henholdsvis 6000 og 4600 henvendelser fra juleuken i fjor. NRK har tidligere skrevet om at flere hjelpetjenester opplever færre henvendelser: Mental Helse mistenker at KI gir færre henvendelser Hjelpetjenesten tror likevel at man vil få en bedre opplevelse av å snakke med et menneske. – Hos oss får man snakke med et ekte menneske og det tror vi er viktig for den psykiske helsen.",
       "keyPoints": [
-        "Det var litt etter klokka 21.30 at Bane Nor melde at togtrafikken stod på Dovrebana.",
-        "Feilen skjedde rundt klokka 19.15, ifølgje pressevakt i Vy, Elin Myrmel-Johansen. – Der vart raskt sett opp buss for tog mellom Lillehammer og Moelv, og vi har kunderettleiarar på plass både på Moelv og i Lillehammer, sa Myrmel-Johansen til NRK onsdag kveld.",
-        "Bane Nor skriv på nettsidene sine klokka 23.37 onsdag kveld at feilen er løyst. – Feilen mellom Moelv og Lillehammer er retta.",
-        "Klokka 22.30 vert mellom 20 og 30 passasjerar tekne hand om på kvar av dei to stasjonane."
+        "NRK har tidligere skrevet om at flere hjelpetjenester opplever færre henvendelser: Mental Helse mistenker at KI gir færre henvendelser Hjelpetjenesten tror likevel at man vil få en bedre opplevelse av å snakke med et menneske. – Hos oss får man snakke med et ekte menneske og det tror vi er viktig for den psykiske helsen.",
+        "Fra 22. til 28. desember har Mental Helse mottatt litt over 5300 henvendelser.",
+        "Det er en nedgang fra henholdsvis 6000 og 4600 henvendelser fra juleuken i fjor.",
+        "Kristin Bergersen forteller at Mental Helse har stor pågang uansett, men at de har sett en gradvis nedgang i hele 2026. – Vi antar at flere benytter seg av kunstig intelligens istedenfor telefontjenester og chattetjenester, sier hun."
+      ],
+      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/hjelpetjenestene-har-fatt-farre-henvendelser-i-julen-1537226",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/157rKpuz9h4xR7ogp6D84A?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830242726~hmac=42e4b7ac11909d52135a6b4805aa83b8eb3a5190b5976bf8f013119fe4e7d78f",
+      "localImage": "assets/news/5c3027cd0979f7.jpg",
+      "score": 18
+    },
+    {
+      "id": "68aac00413fcfb",
+      "category": "Norge",
+      "published": "31.12. 08:19",
+      "publishedISO": "2026-12-31T08:19:05+01:00",
+      "title": "Storbylegevaktene blir nedringt – KI får skylda",
+      "summary": "De som svarer på telefon på legevaktsentralen i Oslo, blir mer nedringt enn noen gang. I et brev til helseminister Jan Christian Vestre (Ap) gir Ulseth langt på vei kunstig intelligens (KI) skylda. «Da den betydelige økningen i telefonhenvendelser startet samtidig med at store søkemotorer tok i bruk KI-genererte svar, antar vi at det kan være en sammenheng mellom hendelsene, selv om dette ikke er dokumentert.» – Det har vært en stor økning i henvendelser til legevakten gjennom året. I Oslo var andelen svar innen fristen helt nede i 16 og 17 prosent i oktober og november. – Er ikke KI en dårlig unnskyldning for at dere selv ikke greier å få ned svartiden? – Det er ingen tvil om at vi har utfordringer når det gjelder svartiden på legevakten, erkjenner Ulseth.",
+      "keyPoints": [
+        "I et brev til helseminister Jan Christian Vestre (Ap) gir Ulseth langt på vei kunstig intelligens (KI) skylda. «Da den betydelige økningen i telefonhenvendelser startet samtidig med at store søkemotorer tok i bruk KI-genererte svar, antar vi at det kan være en sammenheng mellom hendelsene, selv om dette ikke er dokumentert.» – Det har vært en stor økning i henvendelser til legevakten gjennom året.",
+        "De som svarer på telefon på legevaktsentralen i Oslo, blir mer nedringt enn noen gang.",
+        "I Oslo var andelen svar innen fristen helt nede i 16 og 17 prosent i oktober og november. – Er ikke KI en dårlig unnskyldning for at dere selv ikke greier å få ned svartiden? – Det er ingen tvil om at vi har utfordringer når det gjelder svartiden på legevakten, erkjenner Ulseth.",
+        "Bergen legevakt melder om 30 til 45 prosent større pågang på telefon siden august. – Vi har de samme utfordringene som Oslo legevakt og har måttet øke kapasiteten vår som følge av dette, sier medisinsk fagsjef Arild Iversen til NRK."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/dovrebana-open-att-1537283",
+      "url": "https://www.nrk.no/artikkel/storbylegevaktene-blir-nedringt-ki-far-skylda-1536137",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/tIRToRZqFtF7xlnU1oDX3g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0468)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9064))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830212153~hmac=5193ff592883cd5eee7a431268e3516e1aa16a403cb0ae4af07f18a44aceab6a",
-      "localImage": "assets/news/95c041ee0f2c3c.webp",
-      "score": 13
+      "image": "https://bilder.nrk.no/jFG9-JNCUQ2PcPHC8_Jjmw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0174)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9649))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830242715~hmac=9c7495f92d4321c9ef7467c16a85f9a2af89d70145c9f65d0ea043e3d937894a",
+      "localImage": "assets/news/68aac00413fcfb.jpg",
+      "score": 18
     },
     {
-      "id": "a96256ad65c21e",
+      "id": "dcde74f6a7d25c",
       "category": "Verden",
-      "published": "30.12. 22:03",
-      "publishedISO": "2026-12-30T22:03:27+01:00",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "En våpenhvile mellom Moskva og Kiev har trådt i kraft og skal vare frem til kvelden 1. januar. En første 48 timers våpenhvile fant sted forrige uke 24. og 25. desember, og holdt stort sett uten store brudd. Russland og Ukraina gjennomfører dødelige angrep før nyttår våpenhvile Ukrainere i \"plaget by\" ser livet snudd av russiske angrep Hva vi vet om Ukrainas nye ballistiske missil",
+      "published": "31.12. 07:49",
+      "publishedISO": "2026-12-31T07:49:42+01:00",
+      "title": "Russia-Ukraine war: New year ceasefire between appears to hold",
+      "summary": "Den siste våpenhvilen mellom Russland og Ukraina ser ut til å vare etter en fredelig natt i Kiev og over hele Ukraina, uten luftangrepssirener eller rapporter om frontlinjekonfrontasjoner. Zaporizhzhia har sett russiske angrep gjennom hele desember, inkludert mellom jule- og nyttårsvåpenhvilen. En første 48-timers våpenhvile fant sted forrige uke den 24. og 25. desember, og stort sett holdt uten store brudd. I timene før den midlertidige våpenhvilen holdt Russlands president Vladimir Putin og USAs president Donald Trump en telefonsamtale – den åttende i år – og diskuterte å holde en ny forhandlingsrunde i Abu Dhabi i januar om å få slutt på krigen i Ukraina.",
       "keyPoints": [
-        "En våpenhvile mellom Moskva og Kiev har trådt i kraft og skal vare frem til kvelden 1. januar.",
-        "Russland og Ukraina gjennomfører dødelige angrep før nyttår våpenhvile Ukrainere i \"plaget by\" ser livet snudd av russiske angrep Hva vi vet om Ukrainas nye ballistiske missil",
-        "En første 48 timers våpenhvile fant sted forrige uke 24. og 25. desember, og holdt stort sett uten store brudd.",
-        "Noen ukrainere begynner imidlertid å stille spørsmål ved fordelene disse våpenhvilene kan gi – 48 timer med relativ ro, som følge av dager med mer intense angrep. «Vi var i fred til jul», sa Myroslava Terychna, 18, men så snart våpenhvilen var over, «startet de bombingen igjen». – Jeg vet ikke hvordan jeg skal håpe på det beste."
+        "Zaporizhzhia har sett russiske angrep gjennom hele desember, inkludert mellom jule- og nyttårsvåpenhvilen. En første 48-timers våpenhvile fant sted forrige uke den 24. og 25. desember, og stort sett holdt uten store brudd.",
+        "Den siste våpenhvilen mellom Russland og Ukraina ser ut til å vare etter en fredelig natt i Kiev og over hele Ukraina, uten luftangrepssirener eller rapporter om frontlinjekonfrontasjoner.",
+        "I timene før den midlertidige våpenhvilen holdt Russlands president Vladimir Putin og USAs president Donald Trump en telefonsamtale – den åttende i år – og diskuterte å holde en ny forhandlingsrunde i Abu Dhabi i januar om å få slutt på krigen i Ukraina.",
+        "Russland og Ukraina gjennomfører dødelige angrep før nyttår våpenhvile Ukrainere i \"plaget by\" ser livet snudd av russiske angrep Hva vi vet om Ukrainas nye ballistiske missil"
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "localImage": "assets/news/a96256ad65c21e.jpg",
+      "localImage": "assets/news/dcde74f6a7d25c.jpg",
       "score": 17
     },
     {
@@ -51,9 +72,9 @@
       "published": "30.12. 08:34",
       "publishedISO": "2026-12-30T08:34:28+01:00",
       "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "summary": "Se: Trump sier at utenriksminister Marco Rubio har \"ekstremt gode samtaler\" med Cubas president Donald Trump har sagt at USA kommuniserer regelmessig med cubanske tjenestemenn, to dager etter amerikanske angrep på øya som har vakt voldsom internasjonal kritikk. Trump sa utenriksminister Marco Rubio hadde «ekstremt gode samtaler» med cubanske personer på «daglig basis, timebasis». Han sa at Rubio ville diskutere amerikanske vilkår, uten å gi ytterligere detaljer. \"Vi ønsker å se et fritt Cuba,\" sa Trump, og la til at det \"kommer til å skje - forhåpentligvis raskt\". «Hvis det ikke er raskt, spiller det ingen rolle.",
+      "summary": "Se: Trump sier at utenriksminister Marco Rubio har \"ekstremt gode samtaler\" med Cubas president Donald Trump har sagt at USA kommuniserer regelmessig med Cuba, to dager etter amerikanske angrep på øya som har vakt voldsom internasjonal kritikk. Trump sa utenriksminister Marco Rubio hadde «ekstremt gode samtaler» med cubanske personer på «daglig basis, timebasis». Han sa at Rubio ville diskutere amerikanske vilkår, uten å gi ytterligere detaljer. \"Vi ønsker å se et fritt Cuba,\" sa Trump, og la til at det \"kommer til å skje - forhåpentligvis raskt\". «Hvis det ikke er raskt, spiller det ingen rolle.",
       "keyPoints": [
-        "Se: Trump sier at utenriksminister Marco Rubio har \"ekstremt gode samtaler\" med Cubas president Donald Trump har sagt at USA kommuniserer regelmessig med cubanske tjenestemenn, to dager etter amerikanske angrep på øya som har vakt voldsom internasjonal kritikk.",
+        "Se: Trump sier at utenriksminister Marco Rubio har \"ekstremt gode samtaler\" med Cubas president Donald Trump har sagt at USA kommuniserer regelmessig med Cuba, to dager etter amerikanske angrep på øya som har vakt voldsom internasjonal kritikk.",
         "Trump sa utenriksminister Marco Rubio hadde «ekstremt gode samtaler» med cubanske personer på «daglig basis, timebasis».",
         "He said Rubio would discuss US terms, without giving further details. \"We want to see a free Cuba,\" Trump said, adding it is \"going to happen – hopefully quickly\". \"If it's not quickly, it doesn't matter.",
         "Under et møte med latinamerikanske ledere som er en del av den USA-ledede Shield of the Americas-koalisjonen, sa Trump at Cuba bevæpnet og bevæpnet angrepsdroner, og sammenlignet dem med de som ble brukt av Ukraina."
@@ -64,7 +85,7 @@
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
       "localImage": "assets/news/737dfbb1742706.jpg",
-      "score": 14
+      "score": 12
     },
     {
       "id": "8dd8ad0654f66b",
@@ -85,7 +106,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/95d7edc1-6538-3cb2-a3c5-4ae015d213cd?fit=crop&h=675&upscale=true&w=1200&s=037f6dd61bc14f649e3ef67d849a3a2f779a0394",
       "localImage": "assets/news/8dd8ad0654f66b.jpg",
-      "score": 17
+      "score": 15
     },
     {
       "id": "98267cf173d4a4",
@@ -106,111 +127,90 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/51f8991d-3c6b-31af-a966-36acf9a5e81f?fit=crop&h=675&upscale=true&w=1200&s=692e7c7a0d41ffae57b72ef9ed562a4b12ce0e19",
       "localImage": "assets/news/98267cf173d4a4.jpg",
-      "score": 14
+      "score": 13
     },
     {
-      "id": "2a249485a5ede6",
-      "category": "AI",
-      "published": "28.12. 04:37",
-      "publishedISO": "2026-12-28T04:37:58+01:00",
-      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
-      "summary": "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale. Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion. Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
-      "keyPoints": [
-        "Megaspeed var et lite kjent firma med base i Singapore. Singapore har reist straffeanklager mot Megaspeed, teknologifirmaet i sentrum av Nvidias utfoldende skandale.",
-        "Megaspeed var et lite kjent firma med base i Singapore frem til oktober, da det kom frem at Nvidias administrerende direktør Jensen Huang hadde en affære med en tidligere Megaspeed-sjef, en mistenkt kinesisk regjeringsspion.",
-        "Mandag ble Megaspeed overrakt to siktelser knyttet til bevegelse av Nvidia-brikker i henhold til en antikorrupsjonslov – noe som gjør det til det første landet i verden som tar ut siktelse mot selskapet.",
-        "Politiet i Singapore sa at Megaspeed er det syvende selskapet som blir siktet i landet som en del av etterforskningen som involverer Nvidia-brikker."
-      ],
-      "whyItMatters": "Kan endre konkurransebildet i teknologi, arbeidsliv, investeringer, sikkerhet eller regulering globalt.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-      "localImage": "assets/news/2a249485a5ede6.jpg",
-      "score": 12
-    },
-    {
-      "id": "8ad15d9d39bdc9",
+      "id": "a726aae7274cbb",
       "category": "Verden",
-      "published": "31.12. 00:17",
-      "publishedISO": "2026-12-31T00:17:53+01:00",
-      "title": "2026: De 'stille' indiske filmene som markerte seg i år",
-      "summary": "Den største av dem var Hanuman Ansh, en biografi av en indisk guru laget på et stramt budsjett som ble en jungeltelegraf. Handelsanalytiker Taran Adarsh ​​beskriver det som en \"enorm prestasjon\" for en film laget med et budsjett på 20 millioner rupier ($213.600; £167.840) å tjene mer enn 3 milliarder rupier i billettkontoret. \"Hvis filmen er bra, hvis filmen er verdt det, vil den definitivt slå an,\" sier han. I BKU, når det sentrale paret bryter opp midlertidig, bryter helten sammen foran broren sin, men retter ikke noe sinne mot kjæresten. \"Det har vært en drøm som har gått i oppfyllelse å se filmer med små og mellomstore budsjetter motta den typen kjærlighet og billettgodkjenning de har [i 2026],\" sier kritiker Subha J Rao som dekker tamilske og kannadafilmer.",
+      "published": "31.12. 10:06",
+      "publishedISO": "2026-12-31T10:06:05+01:00",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "summary": "Kashmir har vært vitne til kraftig snøfall den siste uken. Dusinvis av mennesker fryktes omkommet etter at et massivt snøskred traff en avsidesliggende landsby i det indisk-administrerte Kashmir, har regionens sjefsminister sagt. Skredet begravde en rekke hjem torsdag i landsbyen GG Sheikh i den pittoreske Gurez-dalen, et populært turistmål som har sett eksepsjonelt mye snøfall de siste dagene. Minst 23 mennesker, inkludert fire indiske soldater, har omkommet i værrelaterte hendelser over Jammu og Kashmir og nabolandet Ladakh før torsdagens snøskred.",
       "keyPoints": [
-        "Den største av dem var Hanuman Ansh, en biografi av en indisk guru laget på et stramt budsjett som ble en jungeltelegraf.",
-        "Handelsanalytiker Taran Adarsh ​​beskriver det som en \"enorm prestasjon\" for en film laget med et budsjett på 20 millioner rupier ($213.600; £167.840) å tjene mer enn 3 milliarder rupier i billettkontoret. \"Hvis filmen er bra, hvis filmen er verdt det, vil den definitivt slå an,\" sier han.",
-        "I BKU, når det sentrale paret bryter opp midlertidig, bryter helten sammen foran broren sin, men retter ikke noe sinne mot kjæresten. \"Det har vært en drøm som har gått i oppfyllelse å se filmer med små og mellomstore budsjetter motta den typen kjærlighet og billettgodkjenning de har [i 2026],\" sier kritiker Subha J Rao som dekker tamilske og kannadafilmer.",
-        "Men en rekke roligere filmer ga en annen visjon om maskulinitet – en som ga rom for sårbarhet, ømhet og avlæring av fordommer."
+        "Kashmir har vært vitne til kraftig snøfall den siste uken. Dusinvis av mennesker fryktes omkommet etter at et massivt snøskred traff en avsidesliggende landsby i det indisk-administrerte Kashmir, har regionens sjefsminister sagt.",
+        "Minst 23 mennesker, inkludert fire indiske soldater, har omkommet i værrelaterte hendelser over Jammu og Kashmir og nabolandet Ladakh før torsdagens snøskred.",
+        "Skredet begravde en rekke hjem torsdag i landsbyen GG Sheikh i den pittoreske Gurez-dalen, et populært turistmål som har sett eksepsjonelt mye snøfall de siste dagene.",
+        "Landsbyen hadde vært avskåret av kraftig snø i omtrent en uke før skredet gikk, sa en lokal tjenestemann til Reuters."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png",
-      "localImage": "assets/news/8ad15d9d39bdc9.png",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+      "localImage": "assets/news/a726aae7274cbb.jpg",
       "score": 13
     },
     {
-      "id": "77c29fc2db3485",
-      "category": "USA",
-      "published": "30.12. 22:31",
-      "publishedISO": "2026-12-30T22:31:57+01:00",
-      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-      "summary": "California blir rammet av en kraftig vinterstorm som beveger seg gjennom staten, og forårsaker kraftige flom. Kraftig storm rammer California, oversvømmer gater og senker kjøretøyer. Video, 00:00:59Kraftfull storm rammer California, oversvømmer gater og senker kjøretøyer Up Next.",
-      "keyPoints": [
-        "Powerful storm pummels California, flooding streets and submerging vehicles.",
-        "California blir rammet av en kraftig vinterstorm som beveger seg gjennom staten, og forårsaker kraftige flom.",
-        "Video, 00:01:26En ukrainers dobbeltliv som sceneregissør og luftforsvarsfrivillig Cuba burde ha «demokrati for enhver pris», sier Fidel Castros eksildatter til BBC.",
-        "Video, 00:02:03Cuba burde ha \"demokrati for enhver pris\", forteller Fidel Castros eksildatter til BBC. Cuba motreaksjon på FN-møte setter avstand mellom amerikanske og europeiske allierte."
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/77c29fc2db3485.jpg",
-      "score": 13
-    },
-    {
-      "id": "06d75de7efefa2",
-      "category": "USA",
-      "published": "30.12. 22:25",
-      "publishedISO": "2026-12-30T22:25:52+01:00",
-      "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
-      "summary": "To F-16 jagerfly kolliderte på en taksebane ved Tucson internasjonale lufthavn i Arizona tirsdag, noe som førte til brann og tykke røyk. Se: To jagerfly tar fyr etter kollisjon ved asfalt på flyplassen i Arizona. Video, 00:00:28Se: To jagerfly tar fyr etter kollisjon ved asfalten Up Next på flyplassen i Arizona.",
-      "keyPoints": [
-        "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac.",
-        "Two F-16 fighter jets collided on a taxiway at Tucson International Airport in Arizona on Tuesday, leading to a fire and thick plumes of smoke.",
-        "De to jetflyene ble kjøpt av Taiwans luftvåpen fra USA og var under treningsøvelser, bekreftet landet onsdag.",
-        "Video, 00:01:26En ukrainers dobbeltliv som sceneregissør og luftforsvarsfrivillig Cuba burde ha «demokrati for enhver pris», sier Fidel Castros eksildatter til BBC."
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/cmq880kd3g8go",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a33/live/4c356580-0496-11f2-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/06d75de7efefa2.jpg",
-      "score": 13
-    },
-    {
-      "id": "cf9458bab3d7f3",
+      "id": "947833419a1825",
       "category": "Norge",
-      "published": "30.12. 22:15",
-      "publishedISO": "2026-12-30T22:15:33+01:00",
-      "title": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
-      "summary": "Det er stengt for togtrafikk mellom Moelv og Lillehammer som følge av en feil på sporet. Pressevakt Steinar Olsen sier til Adresseavisen at ett tog i hver retning er rammet av skinnebruddet. Den samlede lengde av verdens jernbaner var i 2015 beregnet til drøyt 1 millioner km. (SNL) Er du der det skjer eller vet noe vi burde vite?",
+      "published": "31.12. 09:35",
+      "publishedISO": "2026-12-31T09:35:52+01:00",
+      "title": "Er det slutt på «svenske tilstander»?",
+      "summary": "Politi og krimteknikere arbeider på en drapssak i Stockholm i 2023 Foto: Nils Petter Nilsson / TT / AP / NTB Med noen timer igjen av året blir tre menn i 20-årsalderen skutt i Vällingby vest for Stockholm. Den nye svenske regjeringen tok fatt på mange utfordringer da den startet i 2022. På minst syv områder er likevel det svenske samfunnet betydelig endret siden 2022.",
       "keyPoints": [
-        "Det er stengt for togtrafikk mellom Moelv og Lillehammer som følge av en feil på sporet.",
-        "Pressevakt Steinar Olsen sier til Adresseavisen at ett tog i hver retning er rammet av skinnebruddet.",
-        "Den samlede lengde av verdens jernbaner var i 2015 beregnet til drøyt 1 millioner km. (SNL) Er du der det skjer eller vet noe vi burde vite?",
-        "I nær 200 år har togtrafikk på jernbane vært et viktig transportmiddel for mennesker og gods."
+        "Den nye svenske regjeringen tok fatt på mange utfordringer da den startet i 2022.",
+        "På minst syv områder er likevel det svenske samfunnet betydelig endret siden 2022.",
+        "Politi og krimteknikere arbeider på en drapssak i Stockholm i 2023 Foto: Nils Petter Nilsson / TT / AP / NTB Med noen timer igjen av året blir tre menn i 20-årsalderen skutt i Vällingby vest for Stockholm.",
+        "Skytingen i Vällingby fant sted på nyttårsaften 2022 Foto: Fredrik Sandberg / TT / NTB I 2026 skjedde det 18 drap med skytevåpen i Sverige."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095",
+      "url": "https://www.nrk.no/artikkel/er-det-slutt-pa-svenske-tilstander-1537222",
       "source": "nrk.no",
-      "image": "https://static.nrk.no/nrkno/serum/2.0.532/common/img/default.jpg",
-      "localImage": "assets/news/cf9458bab3d7f3.jpg",
+      "image": "https://bilder.nrk.no/Z4XiSQDkSZdRDTO-D9hj9w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830242712~hmac=b0c40bebf5da9b9a7cb6e1d26eca398aaac18b9e42139fd3420667784cfd8061",
+      "localImage": "assets/news/947833419a1825.webp",
+      "score": 13
+    },
+    {
+      "id": "f2a9214877bffc",
+      "category": "Verden",
+      "published": "31.12. 09:35",
+      "publishedISO": "2026-12-31T09:35:33+01:00",
+      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+      "summary": "Iliana Sarabia Ramírez er blant cubanere som krever et regjeringsskifte. Miguel Ramírez og vennen hans, Alexis Otero, sitter på bryggekanten i Havana havn og fisker med hjemmelagde stenger og snører, og er utslitte etter det 2026 har brakt til Cuba. Begge fiskerne er desperate etter at livene deres på Cuba snart skal bli bedre, men er enige om at Trump-administrasjonens militære aksjon mot marineverftet over bukten var meningsløs i den forbindelse. Cuba «vil ikke knele foran imperiet», sier president Díaz-Canel at Trump sier at USA snakker med Cuba «på daglig basis» etter angrep Trump sa at Cubas droner og våpen var en trussel – hva tror analytikere?",
+      "keyPoints": [
+        "Iliana Sarabia Ramírez er blant cubanere som krever et regjeringsskifte. Miguel Ramírez og vennen hans, Alexis Otero, sitter på bryggekanten i Havana havn og fisker med hjemmelagde stenger og snører, og er utslitte etter det 2026 har brakt til Cuba.",
+        "Begge fiskerne er desperate etter at livene deres på Cuba snart skal bli bedre, men er enige om at Trump-administrasjonens militære aksjon mot marineverftet over bukten var meningsløs i den forbindelse.",
+        "Cuba «vil ikke knele foran imperiet», sier president Díaz-Canel at Trump sier at USA snakker med Cuba «på daglig basis» etter angrep Trump sa at Cubas droner og våpen var en trussel – hva tror analytikere?",
+        "Jeg vil bare dra, legger han til, og sier at hvis han har sjansen, vil han bli med i utvandringen av utvandring."
+      ],
+      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg",
+      "localImage": "assets/news/f2a9214877bffc.jpg",
+      "score": 13
+    },
+    {
+      "id": "3812558dde94db",
+      "category": "Norge",
+      "published": "31.12. 07:48",
+      "publishedISO": "2026-12-31T07:48:55+01:00",
+      "title": "Kjære landsmenn!",
+      "summary": "Jeg håper 2027 blir året der så mange som mulig forstår at vi hver morgen faktisk kan ta noen helt egne valg. Om surefjeset skal vinne over smilet. «Jeg håper 2027 blir året der vi får litt mer innestemme» Still deg foran baderomsspeilet, se deg selv i øynene og si: Hva skal mitt bidrag til samfunnet være i dag? Og jeg håper 2027 blir året der jeg blir tilgitt en ørliten justering av en kjent barnesang: Kjære Norge, jeg har det godtTakk for alt som jeg har fåttDu er god, du holder av megKjære Norge, gå aldri fra meg Lyst til å skrive?",
+      "keyPoints": [
+        "Og jeg håper 2027 blir året der jeg blir tilgitt en ørliten justering av en kjent barnesang: Kjære Norge, jeg har det godtTakk for alt som jeg har fåttDu er god, du holder av megKjære Norge, gå aldri fra meg Lyst til å skrive?",
+        "Om surefjeset skal vinne over smilet. «Jeg håper 2027 blir året der vi får litt mer innestemme» Still deg foran baderomsspeilet, se deg selv i øynene og si: Hva skal mitt bidrag til samfunnet være i dag?",
+        "Jeg håper 2027 blir året der så mange som mulig forstår at vi hver morgen faktisk kan ta noen helt egne valg.",
+        "For mens nyttårstaler flest gjør et forsøk på å oppsummere året som er gått, har jeg heller lyst til å se på hva vi kan få til i 2027."
+      ],
+      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/kjare-landsmenn-1535737",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/plaeKt_3nStXae2amOMU0w?im=Crop%2Crect%3D(0%2C0%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830242712~hmac=051a4a65b33e73739db61c6f4b90b84f7d2639b12dae16a1b61362958ad07917",
+      "localImage": "assets/news/3812558dde94db.webp",
       "score": 13
     }
   ]
