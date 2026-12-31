@@ -1,49 +1,28 @@
 {
-  "updatedAt": "30.12.2026 kl. 22:38",
-  "updatedISO": "2026-12-30T22:38:03.666434+01:00",
+  "updatedAt": "31.12.2026 kl. 03:00",
+  "updatedISO": "2026-12-31T03:00:03.807560+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "82a7e85ee95f6a",
-      "category": "Nord-Norge",
-      "published": "30.12. 14:45",
-      "publishedISO": "2026-12-30T14:45:37+01:00",
-      "title": "Mann gikk berserk på Nav-kontor: – Han var veldig sint",
-      "summary": "Ifølge politiet har en mann knust en dør på Nav i Narvik etter å ha vært svært utagerende. Fremme på stedet kom politiet i kontakt med en mann som var svært verbalt utagerende. Politiet snakker med dem og undersøker hva som var bakgrunnen for hendelsen. – Han var veldig sint da vi kom til stedet, men hvorfor han var så sint vet vi ikke. – Nei, det er ikke så ofte, men det skjer jo fra tid til annen at det er noen som ikke er helt fornøyd med forholdene.",
-      "keyPoints": [
-        "Politiet snakker med dem og undersøker hva som var bakgrunnen for hendelsen. – Han var veldig sint da vi kom til stedet, men hvorfor han var så sint vet vi ikke. – Nei, det er ikke så ofte, men det skjer jo fra tid til annen at det er noen som ikke er helt fornøyd med forholdene.",
-        "Ifølge politiet har en mann knust en dør på Nav i Narvik etter å ha vært svært utagerende.",
-        "Fremme på stedet kom politiet i kontakt med en mann som var svært verbalt utagerende.",
-        "Han ble påsatt håndjern og kjørt i arrest, sier operasjonsleder Thomas Jarnæs Coe til NRK."
-      ],
-      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/mann-gikk-berserk-pa-nav-kontor-han-var-veldig-sint-1537257",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/DPYTJ9AN581xlT9tP-SOeA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1209)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.7591))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830174735~hmac=0858b53efb2c77345e58f7855ec8e6f55a71826656dbfb41beffadb5cd48e0c2",
-      "localImage": "assets/news/82a7e85ee95f6a.jpg",
-      "score": 12
-    },
-    {
-      "id": "fe5ccf62dbd9ec",
+      "id": "95c041ee0f2c3c",
       "category": "Norge",
-      "published": "30.12. 05:50",
-      "publishedISO": "2026-12-30T05:50:27+01:00",
-      "title": "Trump: USAs tålmodighet er ikke ubegrenset",
-      "summary": "Foto: MANDEL NGAN / AFP / NTB – USAs tålmodighet med det cubanske diktaturet er ikke ubegrenset. Uttalelsen til president Donald Trump kom under et toppmøte med flere latinamerikanske ledere i hans egen residens Mar-a-Lago natt til onsdag. Fem sentrale spørsmål og svar om USAs angrep på Cuba USAs president Donald Trump forsvarte beslutningen om å angripe Cuba.",
+      "published": "30.12. 22:18",
+      "publishedISO": "2026-12-30T22:18:33+01:00",
+      "title": "Dovrebana open att",
+      "summary": "Bane Nor skriv på nettsidene sine klokka 23.37 onsdag kveld at feilen er løyst. – Feilen mellom Moelv og Lillehammer er retta. Det var litt etter klokka 21.30 at Bane Nor melde at togtrafikken stod på Dovrebana. Feilen skjedde rundt klokka 19.15, ifølgje pressevakt i Vy, Elin Myrmel-Johansen. – Der vart raskt sett opp buss for tog mellom Lillehammer og Moelv, og vi har kunderettleiarar på plass både på Moelv og i Lillehammer, sa Myrmel-Johansen til NRK onsdag kveld.",
       "keyPoints": [
-        "Foto: MANDEL NGAN / AFP / NTB – USAs tålmodighet med det cubanske diktaturet er ikke ubegrenset.",
-        "Fem sentrale spørsmål og svar om USAs angrep på Cuba USAs president Donald Trump forsvarte beslutningen om å angripe Cuba.",
-        "Uttalelsen til president Donald Trump kom under et toppmøte med flere latinamerikanske ledere i hans egen residens Mar-a-Lago natt til onsdag.",
-        "Foto: Eric Lee / Reuters / NTB USAs utenriksminister sier landet ikke har noe ønske om å ta over Cuba etter det militære angrepet mot øya tidligere denne uken. – Vi ønsker ikke å dominere."
+        "Det var litt etter klokka 21.30 at Bane Nor melde at togtrafikken stod på Dovrebana.",
+        "Feilen skjedde rundt klokka 19.15, ifølgje pressevakt i Vy, Elin Myrmel-Johansen. – Der vart raskt sett opp buss for tog mellom Lillehammer og Moelv, og vi har kunderettleiarar på plass både på Moelv og i Lillehammer, sa Myrmel-Johansen til NRK onsdag kveld.",
+        "Bane Nor skriv på nettsidene sine klokka 23.37 onsdag kveld at feilen er løyst. – Feilen mellom Moelv og Lillehammer er retta.",
+        "Klokka 22.30 vert mellom 20 og 30 passasjerar tekne hand om på kvar av dei to stasjonane."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
+      "url": "https://www.nrk.no/artikkel/dovrebana-open-att-1537283",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/ErCTkdrxQENgW4eeqPx6ow?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0749)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8501))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830174736~hmac=97b904a3123be0f2ac44577fba453be29a833fc2528ca4bb73eb6c65733466de",
-      "localImage": "assets/news/fe5ccf62dbd9ec.jpg",
-      "score": 14
+      "image": "https://bilder.nrk.no/tIRToRZqFtF7xlnU1oDX3g?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0468)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9064))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830212153~hmac=5193ff592883cd5eee7a431268e3516e1aa16a403cb0ae4af07f18a44aceab6a",
+      "localImage": "assets/news/95c041ee0f2c3c.webp",
+      "score": 13
     },
     {
       "id": "a96256ad65c21e",
@@ -85,7 +64,7 @@
       "source": "bbc.co.uk",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
       "localImage": "assets/news/737dfbb1742706.jpg",
-      "score": 15
+      "score": 14
     },
     {
       "id": "8dd8ad0654f66b",
@@ -106,7 +85,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/95d7edc1-6538-3cb2-a3c5-4ae015d213cd?fit=crop&h=675&upscale=true&w=1200&s=037f6dd61bc14f649e3ef67d849a3a2f779a0394",
       "localImage": "assets/news/8dd8ad0654f66b.jpg",
-      "score": 18
+      "score": 17
     },
     {
       "id": "98267cf173d4a4",
@@ -127,7 +106,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/51f8991d-3c6b-31af-a966-36acf9a5e81f?fit=crop&h=675&upscale=true&w=1200&s=692e7c7a0d41ffae57b72ef9ed562a4b12ce0e19",
       "localImage": "assets/news/98267cf173d4a4.jpg",
-      "score": 15
+      "score": 14
     },
     {
       "id": "2a249485a5ede6",
@@ -151,46 +130,67 @@
       "score": 12
     },
     {
-      "id": "78dc4bd5c216c9",
+      "id": "8ad15d9d39bdc9",
       "category": "Verden",
-      "published": "30.12. 19:33",
-      "publishedISO": "2026-12-30T19:33:47+01:00",
-      "title": "Ukrainere håper på pusterom før nyttår våpenhvile",
-      "summary": "Ukrainere håper på pusterom før nyttår våpenhvile. Video, 00:01:12 Ukrainere håper på pusterom før nyttårsvåpenhvilen Up Next. Video, 00:01:25'Tausheten skremmer oss': Våpenhvile gir ukrainere urolig julero. Dødelig streik i Kiev skader hjem og skole før våpenhvilen.",
+      "published": "31.12. 00:17",
+      "publishedISO": "2026-12-31T00:17:53+01:00",
+      "title": "2026: De 'stille' indiske filmene som markerte seg i år",
+      "summary": "Den største av dem var Hanuman Ansh, en biografi av en indisk guru laget på et stramt budsjett som ble en jungeltelegraf. Handelsanalytiker Taran Adarsh ​​beskriver det som en \"enorm prestasjon\" for en film laget med et budsjett på 20 millioner rupier ($213.600; £167.840) å tjene mer enn 3 milliarder rupier i billettkontoret. \"Hvis filmen er bra, hvis filmen er verdt det, vil den definitivt slå an,\" sier han. I BKU, når det sentrale paret bryter opp midlertidig, bryter helten sammen foran broren sin, men retter ikke noe sinne mot kjæresten. \"Det har vært en drøm som har gått i oppfyllelse å se filmer med små og mellomstore budsjetter motta den typen kjærlighet og billettgodkjenning de har [i 2026],\" sier kritiker Subha J Rao som dekker tamilske og kannadafilmer.",
       "keyPoints": [
-        "Ukrainere håper på pusterom før nyttår våpenhvile.",
-        "Video, 00:01:25'Tausheten skremmer oss': Våpenhvile gir ukrainere urolig julero. Dødelig streik i Kiev skader hjem og skole før våpenhvilen.",
-        "Dette kommer ettersom en to-dagers våpenhvile skal tre i kraft for å markere det nye året.",
-        "Video, 00:01:11Dødelig streik på Kiev skader hjem og skole før våpenhvilen Cuba burde ha «demokrati for enhver pris», sier Fidel Castros eksildatter til BBC."
+        "Den største av dem var Hanuman Ansh, en biografi av en indisk guru laget på et stramt budsjett som ble en jungeltelegraf.",
+        "Handelsanalytiker Taran Adarsh ​​beskriver det som en \"enorm prestasjon\" for en film laget med et budsjett på 20 millioner rupier ($213.600; £167.840) å tjene mer enn 3 milliarder rupier i billettkontoret. \"Hvis filmen er bra, hvis filmen er verdt det, vil den definitivt slå an,\" sier han.",
+        "I BKU, når det sentrale paret bryter opp midlertidig, bryter helten sammen foran broren sin, men retter ikke noe sinne mot kjæresten. \"Det har vært en drøm som har gått i oppfyllelse å se filmer med små og mellomstore budsjetter motta den typen kjærlighet og billettgodkjenning de har [i 2026],\" sier kritiker Subha J Rao som dekker tamilske og kannadafilmer.",
+        "Men en rekke roligere filmer ga en annen visjon om maskulinitet – en som ga rom for sårbarhet, ømhet og avlæring av fordommer."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/78dc4bd5c216c9.jpg",
-      "score": 17
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png",
+      "localImage": "assets/news/8ad15d9d39bdc9.png",
+      "score": 13
     },
     {
-      "id": "2c1b322ddba51b",
-      "category": "Økonomi",
-      "published": "29.12. 06:43",
-      "publishedISO": "2026-12-29T06:43:39+01:00",
-      "title": "Bred børsoppgang: – Cuba er ikke Iran",
-      "summary": "Cuba har brutt de diplomatiske forbindelsene med USA etter angrepet mot et verft i Havanna. Tirsdag morgen er det derimot bred oppgang på asiatiske børser, og forsiktig oppgang for teknologiaksjer i den amerikanske natthandelen. Cuba er ikke Iran, sier investeringsrådgiver i Pictet Asset Management, Christopher Dembik, til Bloomberg.",
+      "id": "77c29fc2db3485",
+      "category": "USA",
+      "published": "30.12. 22:31",
+      "publishedISO": "2026-12-30T22:31:57+01:00",
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "summary": "California blir rammet av en kraftig vinterstorm som beveger seg gjennom staten, og forårsaker kraftige flom. Kraftig storm rammer California, oversvømmer gater og senker kjøretøyer. Video, 00:00:59Kraftfull storm rammer California, oversvømmer gater og senker kjøretøyer Up Next.",
       "keyPoints": [
-        "Cuba er ikke Iran, sier investeringsrådgiver i Pictet Asset Management, Christopher Dembik, til Bloomberg.",
-        "Tirsdag morgen er det derimot bred oppgang på asiatiske børser, og forsiktig oppgang for teknologiaksjer i den amerikanske natthandelen.",
-        "Cuba har brutt de diplomatiske forbindelsene med USA etter angrepet mot et verft i Havanna.",
-        "I Taipei stiger Taiex-indeksen 2,4 prosent, mens Kospi i Seoul stiger 1,8 prosent."
+        "Powerful storm pummels California, flooding streets and submerging vehicles.",
+        "California blir rammet av en kraftig vinterstorm som beveger seg gjennom staten, og forårsaker kraftige flom.",
+        "Video, 00:01:26En ukrainers dobbeltliv som sceneregissør og luftforsvarsfrivillig Cuba burde ha «demokrati for enhver pris», sier Fidel Castros eksildatter til BBC.",
+        "Video, 00:02:03Cuba burde ha \"demokrati for enhver pris\", forteller Fidel Castros eksildatter til BBC. Cuba motreaksjon på FN-møte setter avstand mellom amerikanske og europeiske allierte."
       ],
-      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/internasjonal-oekonomi/i/yz7oeg/bred-boersoppgang-cuba-er-ikke-iran",
-      "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/c00464b8-5ae3-3579-8f57-4a667cbc1451?fit=crop&h=675&upscale=true&w=1200&s=45b44f197c9065fc2bb342db032e95006af60d78",
-      "localImage": "assets/news/2c1b322ddba51b.jpg",
-      "score": 14
+      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/77c29fc2db3485.jpg",
+      "score": 13
+    },
+    {
+      "id": "06d75de7efefa2",
+      "category": "USA",
+      "published": "30.12. 22:25",
+      "publishedISO": "2026-12-30T22:25:52+01:00",
+      "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
+      "summary": "To F-16 jagerfly kolliderte på en taksebane ved Tucson internasjonale lufthavn i Arizona tirsdag, noe som førte til brann og tykke røyk. Se: To jagerfly tar fyr etter kollisjon ved asfalt på flyplassen i Arizona. Video, 00:00:28Se: To jagerfly tar fyr etter kollisjon ved asfalten Up Next på flyplassen i Arizona.",
+      "keyPoints": [
+        "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac.",
+        "Two F-16 fighter jets collided on a taxiway at Tucson International Airport in Arizona on Tuesday, leading to a fire and thick plumes of smoke.",
+        "De to jetflyene ble kjøpt av Taiwans luftvåpen fra USA og var under treningsøvelser, bekreftet landet onsdag.",
+        "Video, 00:01:26En ukrainers dobbeltliv som sceneregissør og luftforsvarsfrivillig Cuba burde ha «demokrati for enhver pris», sier Fidel Castros eksildatter til BBC."
+      ],
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/videos/cmq880kd3g8go",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a33/live/4c356580-0496-11f2-857b-116d6e26972c.jpg",
+      "localImage": "assets/news/06d75de7efefa2.jpg",
+      "score": 13
     },
     {
       "id": "cf9458bab3d7f3",
