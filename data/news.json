@@ -1,6 +1,6 @@
 {
-  "updatedAt": "31.12.2026 kl. 23:48",
-  "updatedISO": "2026-12-31T23:48:38.549234+01:00",
+  "updatedAt": "01.01.2027 kl. 04:34",
+  "updatedISO": "2027-01-01T04:34:14.915452+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
@@ -22,7 +22,7 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/lJpvHfdKWHH3lbj06nEs_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274173~hmac=3bb62938b7aa96be68abcc5c57417def86cdffcba23da5d6d5b5e4f90808b131",
       "localImage": "assets/news/351d50b592e61d.jpg",
-      "score": 18
+      "score": 17
     },
     {
       "id": "e9bafab3bb8523",
@@ -43,28 +43,49 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/UKR0KnohPYZ6pdUBG-bk4Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274136~hmac=8903ac7e651c09d65652fa53a338ea0387c97824b9fcde941dd9ddb91621d692",
       "localImage": "assets/news/e9bafab3bb8523.jpg",
-      "score": 16
+      "score": 15
     },
     {
-      "id": "567d6dec8a4bb9",
+      "id": "11e87a47f98e29",
       "category": "Verden",
-      "published": "31.12. 23:01",
-      "publishedISO": "2026-12-31T23:01:34+01:00",
-      "title": "Nyttårsaften: Fyrverkeri og bjeller markerer feiringen",
-      "summary": "Nyttårsfeiringen over store deler av Asia, Midtøsten og Afrika var preget av enorme oppvisninger av fyrverkeri og droner på nattehimmelen. Fyrverkeri, droner og ringeklokke ved nyttårsfeiringer over hele verden. Video, 00:00:44Fyrverkeri, droner og ringeklokke ved nyttårsfeiringer over hele verden Up Next. \"Det er mye å spise\": Tonganere feirer nyttår.",
+      "published": "01.01. 00:49",
+      "publishedISO": "2027-01-01T00:49:15+01:00",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "President Donald Trump har hevet amerikanske tollsatser på kanadiske kjøretøyer med ytterligere 10 %, som markerer en eskalering i en handelskrig mellom de to landene. Trump har tidligere truet med å heve autotollene til 50 % etter at handelssamtalene mellom Canada og USA kollapset i august. Canada og USA har vært i en handelskrig siden Trump kom tilbake til Det hvite hus, da presidenten lanserte en tollordning på de fleste amerikanske handelspartnere.",
       "keyPoints": [
-        "Fyrverkeri, droner og ringeklokke ved nyttårsfeiringer over hele verden.",
-        "Nyttårsfeiringen over store deler av Asia, Midtøsten og Afrika var preget av enorme oppvisninger av fyrverkeri og droner på nattehimmelen.",
-        "Video, 00:00:46'Det er en hel masse å spise': Tonganere feirer nyttår 'Fredelige tider og ro': Hva russerne håper for 2027.",
-        "Video, 00:00:55Møt teamet bak Edinburghs berømte Hogmanay-fyrverkeri Se: På bakken på Cuba etter amerikanske streiker."
+        "President Donald Trump har hevet amerikanske tollsatser på kanadiske kjøretøyer med ytterligere 10 %, som markerer en eskalering i en handelskrig mellom de to landene.",
+        "Trump har tidligere truet med å heve autotollene til 50 % etter at handelssamtalene mellom Canada og USA kollapset i august.",
+        "Canada og USA har vært i en handelskrig siden Trump kom tilbake til Det hvite hus, da presidenten lanserte en tollordning på de fleste amerikanske handelspartnere.",
+        "Kanadiske kjernebildeler vil også møte en avgift på 35 %. \"President Trump tar grep for å beskytte vår nasjonale sikkerhet og adressere Canadas gjengjeldelsestariffer rettet mot den amerikanske bilindustrien,\" sa Det hvite hus i en uttalelse."
       ],
       "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg",
-      "localImage": "assets/news/567d6dec8a4bb9.jpg",
-      "score": 13
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "localImage": "assets/news/11e87a47f98e29.jpg",
+      "score": 21
+    },
+    {
+      "id": "743b828f7dac91",
+      "category": "USA",
+      "published": "01.01. 02:46",
+      "publishedISO": "2027-01-01T02:46:16+01:00",
+      "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+      "summary": "En føderal planleggingskommisjon har godkjent kontroversielle planer fra USAs president Donald Trump om å konvertere en offentlig golfbane og park til en golfbane på mesterskapsnivå. Her er hvilke prosjekter som diskuteres og hva du kan forvente: Trump, som eier flere luksuriøse golfbaner rundt om i verden, har foreslått å bygge om East Potomac Golf Links, et offentlig anlegg på land som administreres av National Park Service. Hvordan en golfbane fikk Trump i en rotete juridisk tvist Trump-administrasjonen ønsker å bygge en promenade mellom den vestlige siden av Lincoln Memorial (siden som vender bort fra Reflecting Pool) og Potomac-elven.",
+      "keyPoints": [
+        "En føderal planleggingskommisjon har godkjent kontroversielle planer fra USAs president Donald Trump om å konvertere en offentlig golfbane og park til en golfbane på mesterskapsnivå.",
+        "Her er hvilke prosjekter som diskuteres og hva du kan forvente: Trump, som eier flere luksuriøse golfbaner rundt om i verden, har foreslått å bygge om East Potomac Golf Links, et offentlig anlegg på land som administreres av National Park Service.",
+        "Hvordan en golfbane fikk Trump i en rotete juridisk tvist Trump-administrasjonen ønsker å bygge en promenade mellom den vestlige siden av Lincoln Memorial (siden som vender bort fra Reflecting Pool) og Potomac-elven.",
+        "Trump har sagt at den renoverte banen \"vil være åpen for publikum, samtidig som den er designet for det høyeste nivået av golf og i stand til å holde turneringer i verdensklasse\". \"Trash Island\" eller DC landemerke?"
+      ],
+      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo",
+      "source": "bbc.co.uk",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
+      "localImage": "assets/news/743b828f7dac91.jpg",
+      "score": 17
     },
     {
       "id": "ca8bd9333f892d",
@@ -85,7 +106,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/00a1ef6a-d0fc-3a2a-86cb-0f129c47519a?fit=crop&h=675&upscale=true&w=1200&s=56adb4201439660850617ce3474bbb201ac0aef0",
       "localImage": "assets/news/ca8bd9333f892d.jpg",
-      "score": 29
+      "score": 28
     },
     {
       "id": "794908456150bb",
@@ -106,7 +127,7 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/0047b719-e926-3124-8b30-74251e99f4c9?fit=crop&h=675&upscale=true&w=1200&s=0a8603e5fbdd6b86294438b07650ecf69f56dc9f",
       "localImage": "assets/news/794908456150bb.jpg",
-      "score": 16
+      "score": 15
     },
     {
       "id": "5c3027cd0979f7",
@@ -125,9 +146,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/hjelpetjenestene-har-fatt-farre-henvendelser-i-julen-1537226",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/157rKpuz9h4xR7ogp6D84A?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274246~hmac=5c7bdb686cca83f546d0467772067f2fb5dd440588428e5a3056abd47f24f224",
+      "image": "https://bilder.nrk.no/157rKpuz9h4xR7ogp6D84A?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.125)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274357~hmac=ed60594697666e58052288c4d6d9b3fc01dd3e716ddee8344fa4b999a4e5e1f8",
       "localImage": "assets/news/5c3027cd0979f7.jpg",
-      "score": 16
+      "score": 15
     },
     {
       "id": "6fafdcfa5c6cc0",
@@ -146,9 +167,9 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/fullt-snokaos-og-kraftig-vind-flytter-tour-de-ski-sikkerhet-er-det-viktigste-1537315",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/NNe0m5RuBlXnXegR9RIIwQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0784)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8431))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274136~hmac=34f67d36582d6807b58f34a38ee1fe222494c9663ae7ccdbedb9dccf6a9669a3",
+      "image": "https://bilder.nrk.no/NNe0m5RuBlXnXegR9RIIwQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0784)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8431))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274147~hmac=c729f255155bb3cf2d21e646a83d1ef8678e94d04a2f0c90e190800366031a61",
       "localImage": "assets/news/6fafdcfa5c6cc0.jpg",
-      "score": 15
+      "score": 14
     },
     {
       "id": "68aac00413fcfb",
@@ -169,48 +190,27 @@
       "source": "nrk.no",
       "image": "https://bilder.nrk.no/jFG9-JNCUQ2PcPHC8_Jjmw?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0174)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.9649))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830274141~hmac=0efea77ab3ba60f5324cc713872da9077493a6aa41a07bb726fe310cee6f605c",
       "localImage": "assets/news/68aac00413fcfb.jpg",
-      "score": 15
+      "score": 14
     },
     {
-      "id": "df226599bae92b",
-      "category": "Norge",
-      "published": "31.12. 19:31",
-      "publishedISO": "2026-12-31T19:31:52+01:00",
-      "title": "Nyttårstale om takksemd",
-      "summary": "Kong Haakon VIII held sin første nyttårstale som konge. NYTTÅRSTALE: Kongen fokuserte på takksemd i årets tale. Foto: Terje Bendiksby / NTB Idet kong Harald V gjekk bort 28. august, blei kong Haakon VIII landets nye konge. – Då faren min heldt sin aller siste nyttårstale i fjor, avslutta han med ei oppfordring til oss alle.",
+      "id": "b5bf847a7083d8",
+      "category": "Økonomi",
+      "published": "01.01. 02:36",
+      "publishedISO": "2027-01-01T02:36:19+01:00",
+      "title": "Får jeg energibetalingen på £100, og når mottar jeg den?",
+      "summary": "De som bor i eiendommer som er i kommuneskatteområdet A til D i England vil få betalingen, har regjeringen sagt. De som ikke betaler med direkte belastning vil bli kontaktet av kommunen deres og få valget mellom å motta £100 direkte på bankkontoen sin eller som kreditt på kommuneskatteregningen. Studenter som bor i haller vil ikke få betalingen fordi studenthaller ikke er i kommuneskatteklasse A til D.",
       "keyPoints": [
-        "Foto: Terje Bendiksby / NTB Idet kong Harald V gjekk bort 28. august, blei kong Haakon VIII landets nye konge. – Då faren min heldt sin aller siste nyttårstale i fjor, avslutta han med ei oppfordring til oss alle.",
-        "NYTTÅRSTALE: Kongen fokuserte på takksemd i årets tale.",
-        "Foto: Cornelius Poppe / NTB, Terje Bendiksby / NTB Også Kjell Terje Ringdal, førstelektor i retorikk ved Høyskolen Kristiania, peikar på ein fersk konge. – Dette er første gong vi høyrer kongen halde nyttårstale.",
-        "Men nøyaktig kva kongen er takksam for i 2026 ventar han med å fortelje."
+        "De som bor i eiendommer som er i kommuneskatteområdet A til D i England vil få betalingen, har regjeringen sagt.",
+        "Studenter som bor i haller vil ikke få betalingen fordi studenthaller ikke er i kommuneskatteklasse A til D.",
+        "De som ikke betaler med direkte belastning vil bli kontaktet av kommunen deres og få valget mellom å motta £100 direkte på bankkontoen sin eller som kreditt på kommuneskatteregningen.",
+        "Millioner av husstander i England, Skottland og Wales mottar 100 pund fra myndighetene for å hjelpe med energiregningen denne vinteren."
       ],
-      "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/nyttarstale-om-takksemd-1537336",
-      "source": "nrk.no",
-      "image": "https://bilder.nrk.no/E1HLrcH5Xsig34-dhEtAJA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830281049~hmac=9c332a679328e5f95b4fdbdd02df964cf2597487630610ac6d9cd16169d474e4",
-      "localImage": "assets/news/df226599bae92b.webp",
-      "score": 13
-    },
-    {
-      "id": "177530712c2fa4",
-      "category": "Verden",
-      "published": "31.12. 18:53",
-      "publishedISO": "2026-12-31T18:53:40+01:00",
-      "title": "Minst 31 døde og dusinvis savnet etter et snøskred begravde landsbyen Kashmir",
-      "summary": "Redningsarbeid er i gang etter at en liten landsby i Kashmir ble truffet av et alvorlig snøskred. Minst 31 mennesker har omkommet og 25 flere er savnet etter at et massivt snøskred traff en avsidesliggende landsby i indisk-administrerte Kashmir, sier tjenestemenn. Skredet begravde en rekke hjem i GG Sheikh-landsbyen i den naturskjønne Gurez-dalen, et populært turistmål nær kontrolllinjen som skiller Kashmir som er administrert av India og Pakistan. Jammu og Kashmirs informasjonsavdeling fortalte BBC at noen nødteam fra Bandipora-distriktet og nabolandsbyer hadde nådd overlevende. \"Hele landsbyen har kommet under et snøskred - det er ingen informasjon om noen er i live,\" sa Nazir Ahmad Khan, lovgiver for Gurez, til NDTV-kanalen.",
-      "keyPoints": [
-        "Redningsarbeid er i gang etter at en liten landsby i Kashmir ble truffet av et alvorlig snøskred. Minst 31 mennesker har omkommet og 25 flere er savnet etter at et massivt snøskred traff en avsidesliggende landsby i indisk-administrerte Kashmir, sier tjenestemenn.",
-        "Jammu og Kashmirs informasjonsavdeling fortalte BBC at noen nødteam fra Bandipora-distriktet og nabolandsbyer hadde nådd overlevende. \"Hele landsbyen har kommet under et snøskred - det er ingen informasjon om noen er i live,\" sa Nazir Ahmad Khan, lovgiver for Gurez, til NDTV-kanalen.",
-        "Skredet begravde en rekke hjem i GG Sheikh-landsbyen i den naturskjønne Gurez-dalen, et populært turistmål nær kontrolllinjen som skiller Kashmir som er administrert av India og Pakistan.",
-        "Se: Redningsarbeid i gang etter et dødelig snøskred i landsbyen Kashmir. Politiet sa at det pågår forsøk på å flytte de skadde til en helikopterplass i Usangam slik at de kan flys til Bandipora for behandling."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
       "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-      "localImage": "assets/news/177530712c2fa4.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c06e/live/66b0c920-d2ed-11f1-8d86-83eebc838351.jpg",
+      "localImage": "assets/news/b5bf847a7083d8.jpg",
       "score": 13
     }
   ]
