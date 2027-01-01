@@ -1,91 +1,49 @@
 {
-  "updatedAt": "01.01.2027 kl. 12:54",
-  "updatedISO": "2027-01-01T12:54:32.348987+01:00",
+  "updatedAt": "01.01.2027 kl. 20:33",
+  "updatedISO": "2027-01-01T20:33:13.402866+01:00",
   "qualityMode": "strict-relevance-norwegian-local-images",
   "stories": [
     {
-      "id": "2e7bad446dc624",
+      "id": "7f2d93cc303c0c",
       "category": "Nord-Norge",
-      "published": "01.01. 10:57",
-      "publishedISO": "2027-01-01T10:57:13+01:00",
-      "title": "Flere universiteter krever at rektor kan sikkerhetsklareres",
-      "summary": "Flere norske universiteter krever at rektor kan sikkerhetsklareres. Men blant kvalifikasjonene i stillingsutlysningen er det også et krav som handler om rikets sikkerhet. «Det er en forutsetning for ansettelse at rektor kan sikkerhetsklareres på nivå HEMMELIG og autoriseres i henhold til gjeldende regelverk», heter det i stillingsutlysningen. Ved UiB er flere andre ledere sikkerhetsklarert på nivå «hemmelig». – Dersom den beste rektorkandidaten ikke kan sikkerhetsklareres, vil det derfor være andre i organisasjonen som kan håndtere informasjon som krever sikkerhetsklarering.",
+      "published": "01.01. 17:00",
+      "publishedISO": "2027-01-01T17:00:20+01:00",
+      "title": "Magne (91) brukte over 60 år på å fortelle sin historie – i går fortalte kongen den til hele Norge",
+      "summary": "I talen fortalte kongen om noen av menneskene han og dronning Mette-Marit har møtt gjennom sine mange reiser i Norge, og som de fortsatt bærer med seg. Han hadde passert 70 år før han klarte å fortelle sin egen familie om det han hadde opplevd den natta. – Det som skjedde er så grusomt at det tok over 60 år før jeg i det hele tatt kunne snakke om det, fortalte han til NRK i 2018. Magne (91) opplevde et av de mørkeste kapitlene i norsk krigshistorie – i dag kom kongen I februar i fjor ble han tildelt Hærens fortjenstmedalje for innsatsen som tidsvitne og formidlingen av krigshistorien fra Bjerkvik.",
       "keyPoints": [
-        "Flere norske universiteter krever at rektor kan sikkerhetsklareres.",
-        "Ved UiB er flere andre ledere sikkerhetsklarert på nivå «hemmelig». – Dersom den beste rektorkandidaten ikke kan sikkerhetsklareres, vil det derfor være andre i organisasjonen som kan håndtere informasjon som krever sikkerhetsklarering.",
-        "Men blant kvalifikasjonene i stillingsutlysningen er det også et krav som handler om rikets sikkerhet. «Det er en forutsetning for ansettelse at rektor kan sikkerhetsklareres på nivå HEMMELIG og autoriseres i henhold til gjeldende regelverk», heter det i stillingsutlysningen.",
-        "Den som skal overta som rektor ved Nord universitet, må kunne sikkerhetsklareres på det nest høyeste nivået i Norge."
+        "Han hadde passert 70 år før han klarte å fortelle sin egen familie om det han hadde opplevd den natta. – Det som skjedde er så grusomt at det tok over 60 år før jeg i det hele tatt kunne snakke om det, fortalte han til NRK i 2018.",
+        "I talen fortalte kongen om noen av menneskene han og dronning Mette-Marit har møtt gjennom sine mange reiser i Norge, og som de fortsatt bærer med seg.",
+        "Magne (91) opplevde et av de mørkeste kapitlene i norsk krigshistorie – i dag kom kongen I februar i fjor ble han tildelt Hærens fortjenstmedalje for innsatsen som tidsvitne og formidlingen av krigshistorien fra Bjerkvik.",
+        "Etter kongebesøket sa Magne at det var en stor ære for en 91-åring å få besøk av kongen."
       ],
       "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/flere-universiteter-krever-at-rektor-kan-sikkerhetsklareres-1537324",
+      "url": "https://www.nrk.no/artikkel/magne-91-brukte-over-60-ar-pa-a-fortelle-sin-historie-i-gar-fortalte-kongen-den-til-hele-norge-1537387",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/5kc79pHliHZOncKRxcpugA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830335546~hmac=422d0c07af6d338752a4c2c3f972e20b87a758ad6147b34cd1394e0e44739618",
-      "localImage": "assets/news/2e7bad446dc624.webp",
+      "image": "https://bilder.nrk.no/sm1cetYR1t-jnCYFDn3Z_A?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830355222~hmac=2063c9d828b9147a1774c1c513544d66d13d96a41eb82e598c2b5cc53018301b",
+      "localImage": "assets/news/7f2d93cc303c0c.jpg",
       "score": 17
     },
     {
-      "id": "e9bafab3bb8523",
+      "id": "5d0bbeb07d1e31",
       "category": "Norge",
-      "published": "31.12. 17:07",
-      "publishedISO": "2026-12-31T17:07:10+01:00",
-      "title": "Norge overtar lederskapet i OSSE",
-      "summary": "Foto: Krister Sørbø / NRK Organisasjonen for sikkerhet og samarbeid i Europa (OSSE) består av 57 deltakerstater. Nå er det bestemt at Norge tar over lederskapet fra og med 1. januar 2027. Østerrike tar over stafettpinnen i 2029, mens Armenia skal lede den i 2030. – Det er svært gledelig at det nå er endelig besluttet hvem som skal lede OSSE i 2027 og de etterfølgende tre årene.",
+      "published": "01.01. 19:21",
+      "publishedISO": "2027-01-01T19:21:18+01:00",
+      "title": "Støre skroter «eldrebølgen»: – Jeg vil heller kalle det «eldrekraften»",
+      "summary": "Foto: Ole Berg-Rusten / NTB I årets nyttårstale sier statsminister Jonas Gahr Støre (Ap) at et av de sterkeste møtene han hadde i 2026 var med 14 år gamle Jakob Lillejordet. Derfor synes jeg vi skal slutte å kalle den utviklingen for «eldrebølgen». Så jeg vil heller kalle det «eldrekraften» og den bidrar hver dag – med livserfaring, kunnskap og tid til andre.",
       "keyPoints": [
-        "Nå er det bestemt at Norge tar over lederskapet fra og med 1. januar 2027.",
-        "Foto: Krister Sørbø / NRK Organisasjonen for sikkerhet og samarbeid i Europa (OSSE) består av 57 deltakerstater.",
-        "Østerrike tar over stafettpinnen i 2029, mens Armenia skal lede den i 2030. – Det er svært gledelig at det nå er endelig besluttet hvem som skal lede OSSE i 2027 og de etterfølgende tre årene.",
-        "NY SJEFSJOBB: Utenriksminister Espen Barth Eide (Ap) skal lede OSSE."
+        "Så jeg vil heller kalle det «eldrekraften» og den bidrar hver dag – med livserfaring, kunnskap og tid til andre.",
+        "Derfor synes jeg vi skal slutte å kalle den utviklingen for «eldrebølgen».",
+        "Foto: Ole Berg-Rusten / NTB I årets nyttårstale sier statsminister Jonas Gahr Støre (Ap) at et av de sterkeste møtene han hadde i 2026 var med 14 år gamle Jakob Lillejordet.",
+        "Foto: Javad Parsa / NTB Støre i sterkt møte med Jakob (14): – Fjeset ditt bærer en historie Støre trekker også frem at verdiene som skapes av norske bedrifter er med på å holde ambulanse, legevakt og sykehus klare til å hjelpe."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/norge-overtar-lederskapet-i-osse-1537337",
+      "url": "https://www.nrk.no/artikkel/store-skroter-eldrebolgen-jeg-vil-heller-kalle-det-eldrekraften-1537385",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/UKR0KnohPYZ6pdUBG-bk4Q?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0783)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830332149~hmac=46375327ddaf0f4631d7dfd006df4d966e374db8bcb33a416a2f7177a661f109",
-      "localImage": "assets/news/e9bafab3bb8523.jpg",
-      "score": 14
-    },
-    {
-      "id": "11e87a47f98e29",
-      "category": "Verden",
-      "published": "01.01. 05:10",
-      "publishedISO": "2027-01-01T05:10:27+01:00",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary": "President Donald Trump har hevet amerikanske tollsatser på kanadiske kjøretøyer med ytterligere 10 %, som markerer en eskalering i en handelskrig mellom landene. Trump har tidligere truet med å heve autotollene til 50 % etter at handelssamtalene mellom Canada og USA kollapset i august. Canada og USA har vært i en handelskrig siden Trump kom tilbake til Det hvite hus, da presidenten lanserte en tollordning på de fleste amerikanske handelspartnere.",
-      "keyPoints": [
-        "President Donald Trump har hevet amerikanske tollsatser på kanadiske kjøretøyer med ytterligere 10 %, som markerer en eskalering i en handelskrig mellom landene.",
-        "Trump har tidligere truet med å heve autotollene til 50 % etter at handelssamtalene mellom Canada og USA kollapset i august.",
-        "Canada og USA har vært i en handelskrig siden Trump kom tilbake til Det hvite hus, da presidenten lanserte en tollordning på de fleste amerikanske handelspartnere.",
-        "Kanadiske kjernebildeler vil også møte en avgift på 35 %. \"President Trump tar grep for å beskytte vår nasjonale sikkerhet og adressere Canadas gjengjeldelsestariffer rettet mot den amerikanske bilindustrien,\" sa Det hvite hus i en uttalelse."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "localImage": "assets/news/11e87a47f98e29.jpg",
-      "score": 20
-    },
-    {
-      "id": "743b828f7dac91",
-      "category": "USA",
-      "published": "01.01. 02:46",
-      "publishedISO": "2027-01-01T02:46:16+01:00",
-      "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
-      "summary": "En føderal planleggingskommisjon har godkjent kontroversielle planer fra USAs president Donald Trump om å konvertere en offentlig golfbane og park til en golfbane på mesterskapsnivå. Her er hvilke prosjekter som diskuteres og hva du kan forvente: Trump, som eier flere luksuriøse golfbaner rundt om i verden, har foreslått å bygge om East Potomac Golf Links, et offentlig anlegg på land som administreres av National Park Service. Hvordan en golfbane fikk Trump i en rotete juridisk tvist Trump-administrasjonen ønsker å bygge en promenade mellom den vestlige siden av Lincoln Memorial (siden som vender bort fra Reflecting Pool) og Potomac-elven.",
-      "keyPoints": [
-        "En føderal planleggingskommisjon har godkjent kontroversielle planer fra USAs president Donald Trump om å konvertere en offentlig golfbane og park til en golfbane på mesterskapsnivå.",
-        "Her er hvilke prosjekter som diskuteres og hva du kan forvente: Trump, som eier flere luksuriøse golfbaner rundt om i verden, har foreslått å bygge om East Potomac Golf Links, et offentlig anlegg på land som administreres av National Park Service.",
-        "Hvordan en golfbane fikk Trump i en rotete juridisk tvist Trump-administrasjonen ønsker å bygge en promenade mellom den vestlige siden av Lincoln Memorial (siden som vender bort fra Reflecting Pool) og Potomac-elven.",
-        "Trump har sagt at den renoverte banen \"vil være åpen for publikum, samtidig som den er designet for det høyeste nivået av golf og i stand til å holde turneringer i verdensklasse\". \"Trash Island\" eller DC landemerke?"
-      ],
-      "whyItMatters": "Utviklingen i USA kan påvirke global politikk, sikkerhet, teknologi og finansmarkeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
-      "localImage": "assets/news/743b828f7dac91.jpg",
-      "score": 15
+      "image": "https://bilder.nrk.no/QKflEGJOlAkFtIcESq0vEA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830366343~hmac=c731ceddb465132dbfa84d1c6ad6171734ba141da3bf9cf73363b5c8ef21e441",
+      "localImage": "assets/news/5d0bbeb07d1e31.jpg",
+      "score": 13
     },
     {
       "id": "ca8bd9333f892d",
@@ -106,28 +64,49 @@
       "source": "e24.no",
       "image": "https://akamai.vgc.no/v2/images/00a1ef6a-d0fc-3a2a-86cb-0f129c47519a?fit=crop&h=675&upscale=true&w=1200&s=56adb4201439660850617ce3474bbb201ac0aef0",
       "localImage": "assets/news/ca8bd9333f892d.jpg",
-      "score": 26
+      "score": 25
     },
     {
-      "id": "794908456150bb",
+      "id": "1a21252216e2cd",
       "category": "Økonomi",
-      "published": "31.12. 15:30",
-      "publishedISO": "2026-12-31T15:30:58+01:00",
-      "title": "Wall Street falt markant på årets siste handelsdag",
-      "summary": "Slik var bildet ved handelsslutt: Samlet for året steg S&P 500 6,14 prosent. Nasdaq endte opp 5,38 prosent, og Dow Jones steg 3,03 prosent. Før åpning ved årets siste handelsdag var Nasdaq opp 6,43 prosent i 2026.",
+      "published": "01.01. 13:48",
+      "publishedISO": "2027-01-01T13:48:10+01:00",
+      "title": "Trump varsler nye tollsatser",
+      "summary": "USAs president Donald Trump tok seg ikke helt fri på nyttårsaften. Da Trump kunngjorde toll på norske varer i april 2025, sa finansminister Jens stoltenberg at norske mottiltak ville ha veldig liten effekt. Men satsen kan øke mer hvis USA konkluderer med at Norge har såkalt strukturell overkapasitet, altså at landet produserer mer enn markedet trenger. – Norge er blant landene som kan rammes, og vi snakker potensielt om 10–15 prosentpoeng på toppen av eksisterende tollsatser, skrev EY-partner Øystein Arff Gulseth i en e-post til E24 i november.",
       "keyPoints": [
-        "Før åpning ved årets siste handelsdag var Nasdaq opp 6,43 prosent i 2026.",
-        "Nasdaq endte opp 5,38 prosent, og Dow Jones steg 3,03 prosent.",
-        "Slik var bildet ved handelsslutt: Samlet for året steg S&P 500 6,14 prosent.",
-        "Året var det verste siden 2022, skriver Financial Times."
+        "Da Trump kunngjorde toll på norske varer i april 2025, sa finansminister Jens stoltenberg at norske mottiltak ville ha veldig liten effekt.",
+        "USAs president Donald Trump tok seg ikke helt fri på nyttårsaften.",
+        "Men satsen kan øke mer hvis USA konkluderer med at Norge har såkalt strukturell overkapasitet, altså at landet produserer mer enn markedet trenger. – Norge er blant landene som kan rammes, og vi snakker potensielt om 10–15 prosentpoeng på toppen av eksisterende tollsatser, skrev EY-partner Øystein Arff Gulseth i en e-post til E24 i november.",
+        "Satsen for enkelte norske sofaer og lenestoler øker til 30 prosent."
       ],
       "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
       "summaryMethod": "local-extractive",
-      "url": "https://e24.no/boers-og-finans/i/j3zowo/aarets-siste-handelsdag-paa-wall-street-rykker-nedover-fra-start",
+      "url": "https://e24.no/internasjonal-oekonomi/i/g30gK9/trump-varsler-nye-tollsatser-dette-gjelder-for-biler-moebler-og-kobber",
       "source": "e24.no",
-      "image": "https://akamai.vgc.no/v2/images/0047b719-e926-3124-8b30-74251e99f4c9?fit=crop&h=675&upscale=true&w=1200&s=0a8603e5fbdd6b86294438b07650ecf69f56dc9f",
-      "localImage": "assets/news/794908456150bb.jpg",
-      "score": 13
+      "image": "https://akamai.vgc.no/v2/images/05926bc3-fcc4-3f05-98c1-4069d311f168?fit=crop&h=675&upscale=true&w=1200&s=feddea754a66653cb583ff1f02da1e4cb34527a8",
+      "localImage": "assets/news/1a21252216e2cd.jpg",
+      "score": 16
+    },
+    {
+      "id": "2e7bad446dc624",
+      "category": "Nord-Norge",
+      "published": "01.01. 10:57",
+      "publishedISO": "2027-01-01T10:57:13+01:00",
+      "title": "Flere universiteter krever at rektor kan sikkerhetsklareres",
+      "summary": "Flere norske universiteter krever at rektor kan sikkerhetsklareres. Men blant kvalifikasjonene i stillingsutlysningen er det også et krav som handler om rikets sikkerhet. «Det er en forutsetning for ansettelse at rektor kan sikkerhetsklareres på nivå HEMMELIG og autoriseres i henhold til gjeldende regelverk», heter det i stillingsutlysningen. Ved UiB er flere andre ledere sikkerhetsklarert på nivå «hemmelig». – Dersom den beste rektorkandidaten ikke kan sikkerhetsklareres, vil det derfor være andre i organisasjonen som kan håndtere informasjon som krever sikkerhetsklarering.",
+      "keyPoints": [
+        "Flere norske universiteter krever at rektor kan sikkerhetsklareres.",
+        "Ved UiB er flere andre ledere sikkerhetsklarert på nivå «hemmelig». – Dersom den beste rektorkandidaten ikke kan sikkerhetsklareres, vil det derfor være andre i organisasjonen som kan håndtere informasjon som krever sikkerhetsklarering.",
+        "Men blant kvalifikasjonene i stillingsutlysningen er det også et krav som handler om rikets sikkerhet. «Det er en forutsetning for ansettelse at rektor kan sikkerhetsklareres på nivå HEMMELIG og autoriseres i henhold til gjeldende regelverk», heter det i stillingsutlysningen.",
+        "Den som skal overta som rektor ved Nord universitet, må kunne sikkerhetsklareres på det nest høyeste nivået i Norge."
+      ],
+      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/flere-universiteter-krever-at-rektor-kan-sikkerhetsklareres-1537324",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/5kc79pHliHZOncKRxcpugA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830353135~hmac=efb2e1f1cd16fdbd0cb456d86dc5be4ff0d4abb697e1ec6fc56d33608eda33bd",
+      "localImage": "assets/news/2e7bad446dc624.webp",
+      "score": 16
     },
     {
       "id": "351d50b592e61d",
@@ -146,72 +125,93 @@
       "summaryMethod": "local-extractive",
       "url": "https://www.nrk.no/artikkel/narvik-vm-med-i-forskningsprosjekt-skal-gjore-skisporten-mer-barekraftig-1537313",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/lJpvHfdKWHH3lbj06nEs_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830332231~hmac=0262177fc086b8e09f20444d52f2f9b6607ff7caa2348f57902bc6bcb5ab6093",
+      "image": "https://bilder.nrk.no/lJpvHfdKWHH3lbj06nEs_w?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0781)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830353707~hmac=b7607d3f38348f09f4cd573a8d9925e66c9153f6d47130b414550fbc2ee89c69",
       "localImage": "assets/news/351d50b592e61d.jpg",
-      "score": 16
+      "score": 14
     },
     {
-      "id": "58187146ee3626",
-      "category": "Verden",
-      "published": "01.01. 12:03",
-      "publishedISO": "2027-01-01T12:03:29+01:00",
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "summary": "Tretten palestinere er drept av israelske angrep i Gaza, opplyser redningsmenn i territoriet. Syv personer, inkludert to barn, ble drept av israelsk bombing mot et hjem i Gaza by, sa sivilforsvarstjenesten, som opererer under den Hamas-ledede regjeringen. Tirsdag sa Gazas Hamas-drevne helsedepartement, hvis tall anses som pålitelige av FN, at mer enn 75 000 palestinere, hovedsakelig sivile, var blitt drept av det israelske militæret i Gaza.",
-      "keyPoints": [
-        "Tretten palestinere er drept av israelske angrep i Gaza, opplyser redningsmenn i territoriet.",
-        "Tirsdag sa Gazas Hamas-drevne helsedepartement, hvis tall anses som pålitelige av FN, at mer enn 75 000 palestinere, hovedsakelig sivile, var blitt drept av det israelske militæret i Gaza.",
-        "Syv personer, inkludert to barn, ble drept av israelsk bombing mot et hjem i Gaza by, sa sivilforsvarstjenesten, som opererer under den Hamas-ledede regjeringen.",
-        "Den palestinske gruppen har gått med på å gi fra seg våpnene sine i bytte mot en gradvis israelsk tilbaketrekning fra mer enn 60 % av Gaza som for tiden er okkupert av dens styrker, men Israel insisterer på at den palestinske gruppen må fullstendig avvæpne før den trekker styrkene ut."
-      ],
-      "whyItMatters": "En internasjonal utvikling med mulig betydning for geopolitikk, økonomi eller markeder.",
-      "summaryMethod": "local-extractive",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-      "source": "bbc.co.uk",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "localImage": "assets/news/58187146ee3626.jpg",
-      "score": 13
-    },
-    {
-      "id": "df4ec5981abd46",
+      "id": "9a5d60c80c6d34",
       "category": "Norge",
-      "published": "01.01. 11:51",
-      "publishedISO": "2027-01-01T11:51:04+01:00",
-      "title": "10 personar fekk augeskadar på nyttårsaftan",
-      "summary": "Blant dei skadde er ei kvinne og eit barn under 15 år som var tilskodarar. – Ti skader er det vi har hatt dei siste åra, men i år ser vi at to av dei alvorleg skadde er tilskodarar, seier han. Sidan den gong har mellom 10 og 15 personar i snitt blitt skadde kvart einaste år, som regel menn som har drukke alkohol. Med ytterlegare ti skadde denne nyttårsaftan er totalen no komen opp i 311 registrerte augeskadar sidan 2005.",
+      "published": "01.01. 19:04",
+      "publishedISO": "2027-01-01T19:04:25+01:00",
+      "title": "Redningsaksjon på Voss: To personer fast i fjellet",
+      "summary": "To personer sliter med å komme seg ned fra fjellet Lønahorgi på Voss. Foto: Gro Fauskanger Politiet fikk fredag ettermiddag flere tips om lys i fjellet Lønahorgi på Voss. Like før klokka 20.30 forlot helikopteret området og satte kursen mot Bømoen flyplass på Voss. – Det er bratt og ulendt der de står, sier operasjonsleder Knut Dahl-Michelsen i Vest politidistirkt.",
       "keyPoints": [
-        "Med ytterlegare ti skadde denne nyttårsaftan er totalen no komen opp i 311 registrerte augeskadar sidan 2005.",
-        "Blant dei skadde er ei kvinne og eit barn under 15 år som var tilskodarar. – Ti skader er det vi har hatt dei siste åra, men i år ser vi at to av dei alvorleg skadde er tilskodarar, seier han.",
-        "Sidan den gong har mellom 10 og 15 personar i snitt blitt skadde kvart einaste år, som regel menn som har drukke alkohol.",
-        "Foto: Helse Bergen To av dei fire personane med alvorlege augeskadar brukte vernebriller."
+        "To personer sliter med å komme seg ned fra fjellet Lønahorgi på Voss.",
+        "Foto: Gro Fauskanger Politiet fikk fredag ettermiddag flere tips om lys i fjellet Lønahorgi på Voss.",
+        "Like før klokka 20.30 forlot helikopteret området og satte kursen mot Bømoen flyplass på Voss. – Det er bratt og ulendt der de står, sier operasjonsleder Knut Dahl-Michelsen i Vest politidistirkt.",
+        "De er uskadde, men står fast. – HRS er varslet og vi jobber med å avklare beste måten å hjelpe de ned på, skriver politiet."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/10-personar-fekk-augeskadar-pa-nyttarsaftan-1537330",
+      "url": "https://www.nrk.no/artikkel/redningsaksjon-pa-voss-to-personer-fast-i-fjellet-1537391",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/HFXZ2EJ2_1f_V1PXvBemDQ?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0796)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8417))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830339040~hmac=867c7caf8fe97260c5bbf67f051170336287ed6c4781f96819fe5e360d28914c",
-      "localImage": "assets/news/df4ec5981abd46.jpg",
+      "image": "https://bilder.nrk.no/ULl6JRwOcX8j3ty91Gr2Kg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.3417)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.3164))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830367842~hmac=423ccf7566e4f5b23dca455f7d01270154bb69f729e062beea61e82bf1280a77",
+      "localImage": "assets/news/9a5d60c80c6d34.jpg",
       "score": 13
     },
     {
-      "id": "4f27603f2a60cd",
-      "category": "Norge",
-      "published": "01.01. 11:22",
-      "publishedISO": "2027-01-01T11:22:10+01:00",
-      "title": "Nyttårsbarnet født klokken 00.01",
-      "summary": "NYTTÅRSBARNET: Fabian ble født klokken 00.01, 01.01.27 på St. I 2027 ble Fabian nyttårsbarnet, da han kom til verden rett over midnatt. Klokken 00.35 kom det til verden ifølge TV 2. – Det første barnet i Vestre Viken ble født på Kongsberg sykehus kl.",
+      "id": "13452f470b6a4f",
+      "category": "Økonomi",
+      "published": "01.01. 18:01",
+      "publishedISO": "2027-01-01T18:01:58+01:00",
+      "title": "– Må stole på at voksne folk gjør jobben sin",
+      "summary": "Peder Engesæth (34) har bare tre varsler på telefonen: ringing, SMS og Nordlysvarsel. Den samme nysgjerrigheten driver ham på jobb, der han leder enheten kundetilbud i SpareBank 1 Sør-Norge. Han har skapt en psykologisk trygghet i ledergruppen som gjør at de presterer meget godt sammen.Det siste året har han ledet en omfattende omorganisering, der 16 team ble slått sammen til seks, siloer ble brutt ned og de fleste fikk ny leder og nye kolleger.",
       "keyPoints": [
-        "NYTTÅRSBARNET: Fabian ble født klokken 00.01, 01.01.27 på St.",
-        "Klokken 00.35 kom det til verden ifølge TV 2. – Det første barnet i Vestre Viken ble født på Kongsberg sykehus kl.",
-        "I 2027 ble Fabian nyttårsbarnet, da han kom til verden rett over midnatt.",
-        "Olavs hospital i Trondheim Foto: privat / NRK Hvert år er det spennende å finne ut hvor i landet årets første barn blir født."
+        "Han har skapt en psykologisk trygghet i ledergruppen som gjør at de presterer meget godt sammen.Det siste året har han ledet en omfattende omorganisering, der 16 team ble slått sammen til seks, siloer ble brutt ned og de fleste fikk ny leder og nye kolleger.",
+        "Peder Engesæth (34) har bare tre varsler på telefonen: ringing, SMS og Nordlysvarsel.",
+        "Den samme nysgjerrigheten driver ham på jobb, der han leder enheten kundetilbud i SpareBank 1 Sør-Norge.",
+        "Samtidig er Peder en leder folk presterer godt sammen med."
+      ],
+      "whyItMatters": "Kan påvirke renter, markeder, bedrifter, investeringer eller privatøkonomien.",
+      "summaryMethod": "local-extractive",
+      "url": "https://e24.no/karriere-og-ledelse/i/8PmG7w/ledertalentene-peder-engesaeth-34-maa-stole-paa-at-voksne-folk-gjoer-jobben-sin",
+      "source": "e24.no",
+      "image": "https://akamai.vgc.no/v2/images/277396f9-5daf-3852-b7c2-e3c7fc0f8b71?fit=crop&h=675&upscale=true&w=1200&s=5f395e09d82527f172583e73cadad29611790886",
+      "localImage": "assets/news/13452f470b6a4f.png",
+      "score": 13
+    },
+    {
+      "id": "a8b22d3d4d5230",
+      "category": "Nord-Norge",
+      "published": "01.01. 15:20",
+      "publishedISO": "2027-01-01T15:20:04+01:00",
+      "title": "Nå kan kommuner kreve turistskatt",
+      "summary": "Kommunene øygruppa Lofoten ligger i, kan nå kreve avgift fra turistene Foto: Rune Stoltz Bertinussen / NTB – Fra og med i dag kan kommuner med særlig stor belastning fra reiselivet endelig ta inn overnattingsavgift fra turistene. Kommunene som nå får kreve turistskatt er Tromsø, Lyngen, Senja, Vågan, Vestvågøy, Flakstad, Moskenes, Værøy, Røst og Vega i Nord-Norge og Stranda i Møre og Romsdal. Med denne kan særskilt belastede kommuner kreve en avgift på opptil 50 kroner per passasjer om bord i cruiseskip som anløper kommunens havner.",
+      "keyPoints": [
+        "Kommunene øygruppa Lofoten ligger i, kan nå kreve avgift fra turistene Foto: Rune Stoltz Bertinussen / NTB – Fra og med i dag kan kommuner med særlig stor belastning fra reiselivet endelig ta inn overnattingsavgift fra turistene.",
+        "Med denne kan særskilt belastede kommuner kreve en avgift på opptil 50 kroner per passasjer om bord i cruiseskip som anløper kommunens havner.",
+        "Kommunene som nå får kreve turistskatt er Tromsø, Lyngen, Senja, Vågan, Vestvågøy, Flakstad, Moskenes, Værøy, Røst og Vega i Nord-Norge og Stranda i Møre og Romsdal.",
+        "Fra og med 2027 kan kommuner som har fått godkjent sine planer for bruk av avgiften begynne innkreving."
+      ],
+      "whyItMatters": "Kan påvirke rammevilkår, investeringer eller utviklingen i Nord-Norge – og dermed også Narvik.",
+      "summaryMethod": "local-extractive",
+      "url": "https://www.nrk.no/artikkel/na-kan-kommuner-kreve-turistskatt-1537383",
+      "source": "nrk.no",
+      "image": "https://bilder.nrk.no/vdyivgiCH1CLx4aA9CybFg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0557)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.889))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830353135~hmac=ad00c8a0fe8d756c0c49e2a7bae325eb02971046c348eb03b5bfe6b6d45c696e",
+      "localImage": "assets/news/a8b22d3d4d5230.jpg",
+      "score": 12
+    },
+    {
+      "id": "d2756278a32021",
+      "category": "Norge",
+      "published": "01.01. 14:11",
+      "publishedISO": "2027-01-01T14:11:57+01:00",
+      "title": "Må dele garderobe med kvinnene: – Arrangørfeil",
+      "summary": "Da er det ikke ideelt at de deler samme garderobe. – Jeg synes ikke det er helt heldig at vi må dele garderobe med kvinnene, og når vi får dårlig tid til å skifte og de ikke har rukket å komme opp fra sletta så blir det stressende, sier Velta og fortsetter: – Det er trangt i utøverlandsbyen etter rennet til kvinnene. De sier det har gått fint til nå å dele garderobe, men Anna Odine Strøm sier likevel: – Vi har ikke mer enn en halvtime på å få skiftet og gått opp til toppen. I Garmisch-Partenkirchen er det brakker, men der må de ulike kjønnene fortsatt dele garderobe.",
+      "keyPoints": [
+        "Da er det ikke ideelt at de deler samme garderobe. – Jeg synes ikke det er helt heldig at vi må dele garderobe med kvinnene, og når vi får dårlig tid til å skifte og de ikke har rukket å komme opp fra sletta så blir det stressende, sier Velta og fortsetter: – Det er trangt i utøverlandsbyen etter rennet til kvinnene.",
+        "De sier det har gått fint til nå å dele garderobe, men Anna Odine Strøm sier likevel: – Vi har ikke mer enn en halvtime på å få skiftet og gått opp til toppen.",
+        "I Garmisch-Partenkirchen er det brakker, men der må de ulike kjønnene fortsatt dele garderobe.",
+        "Foto: Hopplandslaget / Geir Olsen / NTB – Når vi har renn tett på kvinnene så sliter vi med garderobekapasitet."
       ],
       "whyItMatters": "En nasjonal utvikling som kan påvirke økonomi, politikk, sikkerhet eller hverdagen i Norge.",
       "summaryMethod": "local-extractive",
-      "url": "https://www.nrk.no/artikkel/nyttarsbarnet-fodt-klokken-0001-1537370",
+      "url": "https://www.nrk.no/artikkel/ma-dele-garderobe-med-kvinnene-arrangorfeil-1537314",
       "source": "nrk.no",
-      "image": "https://bilder.nrk.no/HZor-iBkTKD_W2WDOxjqSg?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.1251)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.75))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830337240~hmac=d0c5e8f24706e9856d319ca09d44c3c8aa606219be6c626e700e2ebf4ecf39c8",
-      "localImage": "assets/news/4f27603f2a60cd.jpg",
-      "score": 13
+      "image": "https://bilder.nrk.no/-6x06QOFKcql24-1WE9adA?im=Crop%2Crect%3D(0%2C(func%3DoriginalHeight*0.0685)%2C(func%3DoriginalWidth*1)%2C(func%3DoriginalHeight*0.8438))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1830353130~hmac=10fa33d152f0149a832b122c38ced3b1acbfb0962d522bb1377c1e18cb33fbf8",
+      "localImage": "assets/news/d2756278a32021.jpg",
+      "score": 12
     }
   ]
 }
